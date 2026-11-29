@@ -1,0 +1,187 @@
+{
+  "raw": "/home/claude/d4k/raw.mp4",
+  "day": 4,
+  "label": "day 4 · krillion",
+  "layout": "crop",
+  "raw_y": 255,
+  "sfx": 0,
+  "card": {
+    "name": "krillion",
+    "sub": "dive #137",
+    "aside": [],
+    "pill": "spoiler warning · answers at the end"
+  },
+  "pieces": [
+    {
+      "s": 2.0,
+      "e": 4.0,
+      "dur": 1.5,
+      "cap": "a living|reptile."
+    },
+    {
+      "s": 4.0,
+      "e": 12.5,
+      "dur": 1.6,
+      "cap": "a living|reptile."
+    },
+    {
+      "s": 12.5,
+      "e": 14.8,
+      "dur": 1.8,
+      "cap": "komodo dragon. schooler."
+    },
+    {
+      "s": 15.0,
+      "e": 17.5,
+      "dur": 1.5,
+      "cap": "a series with at least|three movies."
+    },
+    {
+      "s": 17.5,
+      "e": 30.5,
+      "dur": 1.6,
+      "cap": "a series with at least|three movies."
+    },
+    {
+      "s": 30.5,
+      "e": 32.5,
+      "dur": 1.8,
+      "cap": "back to the future.|schooler."
+    },
+    {
+      "s": 33.0,
+      "e": 35.0,
+      "dur": 1.5,
+      "cap": "something a living person|can donate."
+    },
+    {
+      "s": 35.0,
+      "e": 44.5,
+      "dur": 1.5,
+      "cap": "something a living person|can donate."
+    },
+    {
+      "s": 44.5,
+      "e": 46.0,
+      "dur": 1.7,
+      "cap": "hair. schooler."
+    },
+    {
+      "s": 46.0,
+      "e": 48.5,
+      "dur": 1.5,
+      "cap": "a clothing retailer|in more than one country."
+    },
+    {
+      "s": 48.5,
+      "e": 63.5,
+      "dur": 1.6,
+      "cap": "a clothing retailer|in more than one country."
+    },
+    {
+      "s": 63.5,
+      "e": 65.0,
+      "dur": 1.8,
+      "cap": "foot locker. schooler.|four solid, nothing deep."
+    },
+    {
+      "s": 65.0,
+      "e": 67.8,
+      "dur": 1.5,
+      "cap": "a body of water touching|at least two countries."
+    },
+    {
+      "s": 67.8,
+      "e": 84.8,
+      "dur": 2.2,
+      "cap": "my part of the world.|this one i know."
+    },
+    {
+      "s": 84.8,
+      "e": 86.5,
+      "dur": 1.8,
+      "cap": "straits, it says,|should be strait. fine."
+    },
+    {
+      "s": 86.5,
+      "e": 90.5,
+      "dur": 1.4,
+      "cap": "strait of malacca."
+    },
+    {
+      "s": 90.5,
+      "e": 93.5,
+      "dur": 2.0,
+      "cap": "rare.|genuinely uncommon. nice pull."
+    },
+    {
+      "s": 94.0,
+      "e": 96.5,
+      "dur": 1.5,
+      "cap": "a device a smartphone|can do the job of."
+    },
+    {
+      "s": 96.5,
+      "e": 110.5,
+      "dur": 1.8,
+      "cap": "a device a smartphone|can do the job of."
+    },
+    {
+      "s": 110.5,
+      "e": 113.0,
+      "dur": 1.8,
+      "cap": "pedometer. rare."
+    },
+    {
+      "s": 113.0,
+      "e": 116.0,
+      "dur": 1.5,
+      "cap": "a person on a banknote|or an everyday coin."
+    },
+    {
+      "s": 116.0,
+      "e": 138.0,
+      "dur": 2.4,
+      "cap": "a person on a banknote|or an everyday coin."
+    },
+    {
+      "s": 138.0,
+      "e": 141.0,
+      "dur": 1.4,
+      "cap": "yusof bin ishak."
+    },
+    {
+      "s": 141.0,
+      "e": 144.0,
+      "dur": 1.8,
+      "cap": "rare. knowing my part|of the world pays."
+    },
+    {
+      "s": 146.0,
+      "e": 150.0,
+      "dur": 3.0,
+      "cap": "300. better than 55%|of today's players."
+    },
+    {
+      "s": 150.0,
+      "e": 152.9,
+      "dur": 2.5,
+      "cap": "yesterday: 220 and 16%.|home turf helps."
+    }
+  ],
+  "notes": [
+    {
+      "dur": 5.0,
+      "big": [
+        "strait: an old adjective",
+        "meaning narrow, tight."
+      ],
+      "small": [
+        "middle english streit < old french estreit < latin strictus.",
+        "it survives in straitjacket, strait-laced, dire straits.",
+        "the game wanted strait. singapore says straits:",
+        "the straits times, the straits settlements."
+      ]
+    }
+  ]
+}
