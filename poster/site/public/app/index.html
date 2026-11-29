@@ -43,7 +43,7 @@
 <main>
   <header>
     <h1>Tired Linguist Poster</h1>
-    <button id="logout" class="link hidden">Log out</button>
+    <div><a id="statsLink" class="btn hidden" href="/app/stats/">Stats</a> <button id="logout" class="link hidden">Log out</button></div>
   </header>
 
   <div id="flash" class="flash hidden"></div>
@@ -202,6 +202,7 @@ async function init() {
   show($("login"), !me.loggedIn);
   show($("dash"), me.loggedIn);
   show($("logout"), me.loggedIn);
+  show($("statsLink"), me.loggedIn);
   if (me.loggedIn) { loadChannels(); loadIgAccounts().catch(() => {}); loadPosts(); }
 }
 
