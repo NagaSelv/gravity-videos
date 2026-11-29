@@ -128,10 +128,12 @@ def header(caption, state, path):
     im = Image.new('RGB', (W, HEADER_H), CREAM)
     d = ImageDraw.Draw(im)
     d.text((66, 41), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
-    f = fraunces(62)
-    lines = caption.split('|') if caption else []
-    for i, line in enumerate(lines[:2]):
-        d.text((66, 93 + 73 * i), line, font=f, fill=NAVY)
+    lines = (caption.split('|') if caption else [])[:2]
+    size = 62   # leave room for the mascot in the top-right corner
+    while size > 44 and any(d.textlength(l, font=fraunces(size)) > 1080 - 220 - 22 - 66 - 24 for l in lines):
+        size -= 2
+    for i, line in enumerate(lines):
+        d.text((66, 93 + 73 * i + (62 - size) // 2), line, font=fraunces(size), fill=NAVY)
     d.text((66, 262), 'order so far', font=inter(30), fill=GREY)
     box_y0, box_h = 302, 200
     dia = STATES[state]
@@ -252,6 +254,10 @@ def main(spec_path, out_path):
         fh.writelines(f"file '{f}'\n" for f in files)
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/list.txt',
          '-c', 'copy', f'{OUT}/silent.mp4'])
+    if spec.get('mascot', True):
+        import mascot
+        durs = [p.get('dur') or (p['e'] - p['s']) / p.get('speed', 1) for p in spec['pieces']]
+        mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of',
                                 'csv=p=0', f'{OUT}/silent.mp4'], capture_output=True, text=True).stdout)
     run(['ffmpeg', '-v', 'error', '-y', '-i', f'{OUT}/silent.mp4', '-stream_loop', '-1', '-i', MUSIC_SRC,

@@ -4,22 +4,97 @@
   "label": "day 4 · wordle",
   "layout": "crop",
   "sfx": 0,
-  "card": {"name": "wordle", "sub": "#1989", "aside": [], "pill": "spoiler warning · answer at the end"},
+  "card": {
+    "name": "wordle",
+    "sub": "#1989",
+    "aside": [],
+    "pill": "spoiler warning · answer at the end"
+  },
   "pieces": [
-    {"s": 0.0, "e": 5.5, "dur": 3.0, "cap": "opener: react.|new one again."},
-    {"s": 5.5, "e": 14.6, "dur": 1.5, "cap": "react: e is 2nd.|the rest, out."},
-    {"s": 14.6, "e": 17.0, "cap": "sonic: o and n.|both in the wrong spot."},
-    {"s": 17.0, "e": 23.2, "dur": 1.5, "cap": "sonic: o and n.|both in the wrong spot."},
-    {"s": 23.2, "e": 27.0, "cap": "jumpy: p yellow, y green.|that's three to arrow in."},
-    {"s": 27.0, "e": 38.0, "dur": 2.0, "cap": "after that,|it got easy."},
-    {"s": 38.0, "e": 41.2, "dur": 2.0, "cap": "o-e-o-n?|no. backspace."},
-    {"s": 41.2, "e": 49.5, "dur": 2.5, "cap": "p, then the rest."},
-    {"s": 49.5, "e": 53.0, "cap": "peony. in four."},
-    {"s": 53.0, "e": 55.2, "cap": "streak: 1.|starting over is a streak too."}
+    {
+      "s": 0.0,
+      "e": 5.5,
+      "dur": 3.0,
+      "cap": "opener: react.|new one again.",
+      "react": "one eye open",
+      "react_at": 1.6
+    },
+    {
+      "s": 5.5,
+      "e": 14.6,
+      "dur": 1.5,
+      "cap": "react: e is 2nd.|the rest, out.",
+      "react": "sitting up",
+      "react_at": 0.6
+    },
+    {
+      "s": 14.6,
+      "e": 17.0,
+      "cap": "sonic: o and n.|both in the wrong spot.",
+      "react": "one eye open",
+      "react_at": 0.0
+    },
+    {
+      "s": 17.0,
+      "e": 23.2,
+      "dur": 1.5,
+      "cap": "sonic: o and n.|both in the wrong spot."
+    },
+    {
+      "s": 23.2,
+      "e": 27.0,
+      "cap": "jumpy: p yellow, y green.|that's three to arrow in.",
+      "react": "sitting up",
+      "react_at": 2.2
+    },
+    {
+      "s": 27.0,
+      "e": 38.0,
+      "dur": 2.0,
+      "cap": "after that,|it got easy."
+    },
+    {
+      "s": 38.0,
+      "e": 41.2,
+      "dur": 2.0,
+      "cap": "o-e-o-n?|no. backspace.",
+      "react": "side-eye",
+      "react_at": 1.2
+    },
+    {
+      "s": 41.2,
+      "e": 49.5,
+      "dur": 2.5,
+      "cap": "p, then the rest."
+    },
+    {
+      "s": 49.5,
+      "e": 53.0,
+      "cap": "peony. in four.",
+      "react": "jumping",
+      "react_at": 1.2
+    },
+    {
+      "s": 53.0,
+      "e": 55.2,
+      "cap": "streak: 1.|starting over is a streak too.",
+      "react": "yawn",
+      "react_at": 0.3
+    }
   ],
   "notes": [
-    {"dur": 5.0,
-     "big": ["after sonic, 13 words fit.", "the ones you'd know: lemon,", "melon, felon, demon, peony."],
-     "small": ["jumpy killed the m and put y last.", "of 14,855 words wordle accepts,", "exactly one was left standing."]}
+    {
+      "dur": 5.0,
+      "big": [
+        "after sonic, 13 words fit.",
+        "the ones you'd know: lemon,",
+        "melon, felon, demon, peony."
+      ],
+      "small": [
+        "jumpy killed the m and put y last.",
+        "of 14,855 words wordle accepts,",
+        "exactly one was left standing."
+      ]
+    }
   ]
 }

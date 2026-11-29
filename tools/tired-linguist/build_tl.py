@@ -14,6 +14,8 @@ FR = '/home/claude/tl/fonts/Fraunces.ttf'
 INTER = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 INTER_M = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 ENDCARD = '/home/claude/dl/end.png'
+MASCOT_XY = (W - 220 - 22, 20)
+MAXW = MASCOT_XY[0] - 66 - 24
 MUSIC_SRC = '/home/claude/dl/day01_krillion.mp4'   # channel track, 61 s
 
 
@@ -30,8 +32,12 @@ def run(cmd):
 def header(label, cap, path):
     im = Image.new('RGB', (W, HDR), CREAM); d = ImageDraw.Draw(im)
     d.text((66, 41), label, font=ImageFont.truetype(INTER, 35), fill=GREY)
-    for i, line in enumerate((cap.split('|') if cap else [])[:2]):
-        d.text((66, 93 + 73 * i), line, font=fr(62), fill=NAVY)
+    lines = (cap.split('|') if cap else [])[:2]
+    size = 62   # leave room for the mascot in the top-right corner
+    while size > 44 and any(d.textlength(l, font=fr(size)) > MAXW for l in lines):
+        size -= 2
+    for i, line in enumerate(lines):
+        d.text((66, 93 + 73 * i + (62 - size) // 2), line, font=fr(size), fill=NAVY)
     im.save(path)
 
 
@@ -112,6 +118,28 @@ def main(spec_path, out):
         fh.writelines(f"file '{p[0]}'\n" for p in parts)
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/list.txt', '-c', 'copy',
          f'{wd}/silent.mp4'])
+    if sp.get('mascot', True):
+        import mascot
+        t, t0, events = sp.get('open_s', 3.0), None, []
+        for p in parts[1:]:
+            if len(p) == 4:
+                if t0 is None:
+                    t0 = t; events.append((0.0, 'asleep'))
+            t += p[1]
+        t, t1, k = sp.get('open_s', 3.0), None, 0
+        for p in parts[1:]:
+            if len(p) == 4:
+                pc = sp['pieces'][k]; k += 1
+                if pc.get('react'):
+                    events.append((t - t0 + pc.get('react_at', 0.0), pc['react']))
+                t1 = t + p[1]
+            t += p[1]
+        mascot.render(events, t1 - t0, f'{wd}/mascot.mp4')
+        run(['ffmpeg', '-v', 'error', '-y', '-i', f'{wd}/silent.mp4', '-i', f'{wd}/mascot.mp4', '-filter_complex',
+             f"[1:v]setpts=PTS-STARTPTS+{t0:.3f}/TB[m];[0:v][m]overlay={MASCOT_XY[0]}:{MASCOT_XY[1]}:"
+             f"enable='between(t,{t0:.3f},{t1 - 0.02:.3f})':eof_action=pass,format=yuv420p[v]",
+             '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', f'{wd}/silent_m.mp4'])
+        os.replace(f'{wd}/silent_m.mp4', f'{wd}/silent.mp4')
     total = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0',
                                   f'{wd}/silent.mp4'], capture_output=True, text=True).stdout)
     # sound effects: only from normal-speed pieces, hushed, placed at their output time
