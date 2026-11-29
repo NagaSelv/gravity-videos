@@ -164,7 +164,7 @@ async function load(refresh) {
   const mins = Math.round((Date.now() - new Date(d.fetchedAt)) / 60000);
   $("when").textContent = `Updated ${mins < 1 ? "just now" : mins + " min ago"}${d.error ? ` · refresh failed: ${d.error}` : ""}`;
   const notes = [];
-  if (d.notes?.instagramInsights) notes.push("Instagram views, saves and shares need an extra permission (instagram_manage_insights). Likes and comments are shown.");
+  if (d.notes?.instagramInsights) notes.push(`Instagram views, saves and shares couldn't be read. Likes and comments are shown. Instagram said: <i>${esc(d.notes.instagramInsights)}</i>`);
   if (d.notes?.youtubeErrors?.length) notes.push("YouTube: " + d.notes.youtubeErrors.map(esc).join("; "));
   $("notes").innerHTML = notes.map((n) => `<div class="note">${n}</div>`).join("");
   renderChips();
