@@ -1,0 +1,30 @@
+{
+  "raw": "/home/claude/d4g/raw.mp4", "day": 4, "label": "day 4 · gravity high score challenge",
+  "layout": "scaled", "sfx": 0.3,
+  "card": {"name": "gravity", "sub": "high score challenge", "aside": ["(I made this one too.)"], "pill": "spoiler warning · score at the end"},
+  "pieces": [
+    {"s": 0.3,  "e": 2.0,  "cap": "block one: no word possible.|three days running."},
+    {"s": 2.0,  "e": 5.8,  "dur": 1.8, "cap": "block two. best: 360."},
+    {"s": 5.8,  "e": 9.0,  "cap": "ware, war, are. 360.|combo x3. best possible."},
+    {"s": 9.0,  "e": 16.8, "dur": 1.5, "cap": "block three. best: 30."},
+    {"s": 16.8, "e": 19.0, "cap": "let. 30. best possible."},
+    {"s": 19.0, "e": 22.8, "dur": 1.3, "cap": "block four. best: 30."},
+    {"s": 22.8, "e": 24.5, "cap": "din. 30. best possible.|din again. it's a habit."},
+    {"s": 24.5, "e": 26.5, "cap": "streak bonus. +300.|three in a row."},
+    {"s": 26.5, "e": 33.0, "dur": 1.5, "cap": "block five: no word possible."},
+    {"s": 33.0, "e": 36.0, "dur": 2.0, "cap": "block six. best: 30.|dropped it. nothing."},
+    {"s": 36.0, "e": 38.2, "dur": 1.2, "cap": "block seven. best: 120."},
+    {"s": 38.2, "e": 40.5, "cap": "dusk. 60.|best was 120. missed by 60."},
+    {"s": 40.5, "e": 46.8, "dur": 1.5, "cap": "block eight. best: 120."},
+    {"s": 46.8, "e": 49.5, "cap": "day, hen. 120.|combo x2. best possible."},
+    {"s": 49.5, "e": 57.0, "dur": 1.5, "cap": "block nine. best: 30."},
+    {"s": 57.0, "e": 59.0, "cap": "tee. 30. best possible.|one more for the streak."},
+    {"s": 59.0, "e": 72.0, "dur": 2.0, "cap": "last block. best: 30."},
+    {"s": 72.0, "e": 73.8, "cap": "ion. 30. best possible."},
+    {"s": 73.8, "e": 75.5, "cap": "streak bonus. +300.|two of them today."},
+    {"s": 75.5, "e": 79.9, "dur": 3.5, "cap": "1,260. try 1 of 3.|a good run, for once."}
+  ],
+  "notes": [
+    {"dur": 5.0, "big": ["ware: old english waru,", "'goods'. now it mostly", "lives inside compounds."], "small": ["software, hardware, glassware, warehouse.", "aware and beware are a different word:", "old english wær, 'watchful'.", "same spelling, no relation."]}
+  ]
+}

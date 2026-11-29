@@ -1,0 +1,20 @@
+{
+  "raw": "/home/claude/d4o/raw.mp4", "day": 4, "label": "day 4 · orbitle",
+  "layout": "scaled", "sfx": 0.3,
+  "card": {"name": "orbitle", "sub": "inside gravity", "aside": ["(I made this one too.)"], "pill": "spoiler warning · answer at the end"},
+  "pieces": [
+    {"s": 0.0,  "e": 11.5, "dur": 2.5, "cap": "guess 1. four blocks,|one hidden six-letter word."},
+    {"s": 11.5, "e": 26.0, "dur": 3.0, "cap": "guess 1.|stacking carefully."},
+    {"s": 26.0, "e": 37.5, "dur": 3.0, "cap": "guess 1.|stacking carefully."},
+    {"s": 37.5, "e": 40.0, "cap": "last block.|lest, stub, mum, bob."},
+    {"s": 40.0, "e": 43.0, "cap": "four words in one drop.|lest, stub, mum, bob."},
+    {"s": 43.0, "e": 47.5, "cap": "b docked. m and u docked.|l and e orbit. s, t, o out."},
+    {"s": 47.5, "e": 60.0, "dur": 2.5, "cap": "m, u, m, b, _, _.|l and e, somewhere."},
+    {"s": 60.0, "e": 77.5, "dur": 4.0, "cap": "guess 2.|l before e, surely."},
+    {"s": 77.5, "e": 80.5, "cap": "mumble.|two guesses."},
+    {"s": 80.5, "e": 85.0, "dur": 3.0, "cap": "three stars.|second time this week."}
+  ],
+  "notes": [
+    {"dur": 5.0, "big": ["mum, one of the four", "words, is inside", "mumble."], "small": ["mum: silent, as in keep mum.", "-le makes it repeat: the frequentative.", "sparkle, crackle, dribble, wiggle.", "mumble: keep almost-saying it."]}
+  ]
+}
