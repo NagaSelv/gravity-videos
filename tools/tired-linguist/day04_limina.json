@@ -1,0 +1,33 @@
+{
+  "day": 4, "raw": "/home/claude/d4/raw.mp4",
+  "aside": ["(I made this one.", "the weekend won again.)"],
+  "open_s": 3.0, "end_s": 2.5,
+  "diagrams": {
+    "D1": {"img": "/home/claude/d4/dg30.png", "h": 130},
+    "D2": {"img": "/home/claude/d4/dg305.png", "h": 130},
+    "D3": {"img": "/home/claude/d4/dg372.png", "h": 190}
+  },
+  "pieces": [
+    {"s": 1.0,   "e": 17.5,  "dur": 3.0, "cap": "weekend puzzle, round two.|teach, sonic. nothing.", "diag": "S0"},
+    {"s": 17.5,  "e": 21.0,  "cap": "night. nothing again.|but a free clue: u before p.", "diag": "S0"},
+    {"s": 21.0,  "e": 24.0,  "cap": "night. nothing again.|but a free clue: u before p.", "diag": "D1"},
+    {"s": 24.0,  "e": 38.0,  "dur": 1.5, "cap": "u, then p.|somewhere.", "diag": "D1"},
+    {"s": 38.0,  "e": 41.0,  "cap": "pride: p is in.|r, i, d, e are out.", "diag": "D1"},
+    {"s": 41.0,  "e": 73.0,  "dur": 2.0, "cap": "pride: p is in.|r, i, d, e are out.", "diag": "D1"},
+    {"s": 73.0,  "e": 76.5,  "cap": "clout: u is in.|c, l, o, t are out.", "diag": "D1"},
+    {"s": 76.5,  "e": 299.0, "dur": 3.0, "cap": "one guess left.|three and a half minutes of this.", "diag": "D1"},
+    {"s": 299.0, "e": 304.0, "cap": "guppy: u-p, u-y, p-y.|no g. not solved.", "diag": "D2"},
+    {"s": 304.0, "e": 346.0, "dur": 2.0, "cap": "extra time.|won't count for the streak.", "diag": "D2"},
+    {"s": 346.0, "e": 351.0, "cap": "balms. nothing.", "diag": "D2"},
+    {"s": 351.0, "e": 361.0, "dur": 1.0, "cap": "balms. nothing.", "diag": "D2"},
+    {"s": 361.0, "e": 366.0, "cap": "palms: m before p.|a, l, s out.", "diag": "D3"},
+    {"s": 366.0, "e": 385.0, "dur": 2.0, "cap": "m and u, both before p.|then y.", "diag": "D3"},
+    {"s": 385.0, "e": 392.0, "cap": "jumpy. guess nine.|extra time again.", "diag": "D3"}
+  ],
+  "cards": [],
+  "notes": [
+    {"dur": 5.0,
+     "big": ["m before p:", "the diagram found", "a sound rule."],
+     "small": ["jump, lamp, camp, impossible.", "before p and b, english nasals go to the lips,", "so n becomes m. it's called assimilation.", "say 'input' fast. you'll hear 'imput'."]}
+  ]
+}
