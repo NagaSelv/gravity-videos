@@ -1,0 +1,240 @@
+{
+ "raw": "/home/claude/d5o/raw.mp4",
+ "day": 5,
+ "label": "day 5 \u00b7 orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "thumb_t": 0.0,
+  "lines": [
+   "the answer: two small words.",
+   "I'd already played one."
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 3.1,
+   "dur": 2.0,
+   "cap": "guess 1. four blocks,|one hidden six-letter word.",
+   "reacts": [
+    [
+     0.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 3.1,
+   "e": 24.2,
+   "dur": 3.0,
+   "cap": "guess 1.|stacking words.",
+   "reacts": [
+    [
+     1.8,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 24.2,
+   "e": 26.0,
+   "cap": "gala: a docked.|l orbits. g out.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 26.0,
+   "e": 29.5,
+   "cap": "lion: l docked.|o orbits. i, n out.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 29.5,
+   "e": 32.75,
+   "cap": "foe: f orbits, e out.|and the word has two fs.",
+   "reacts": [
+    [
+     1.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 32.75,
+   "e": 89.25,
+   "dur": 3.5,
+   "cap": "l, a, then four blanks.|56 seconds before the first drop.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.9,
+     "one eye open"
+    ]
+   ]
+  },
+  {
+   "s": 89.25,
+   "e": 121.0,
+   "dur": 3.0,
+   "cap": "guess 2.|stacking words.",
+   "reacts": [
+    [
+     0.1,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 121.0,
+   "e": 126.0,
+   "cap": "twin: t and w out.|law: nothing new.",
+   "reacts": [
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 126.0,
+   "e": 201.5,
+   "dur": 5.0,
+   "cap": "guess 3.|75 seconds before the first drop.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 201.5,
+   "e": 235.5,
+   "dur": 3.0,
+   "cap": "guess 3.|stacking words.",
+   "reacts": [
+    [
+     0.1,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 235.5,
+   "e": 240.5,
+   "cap": "fey: y docked, third.|lay: nothing new.",
+   "reacts": [
+    [
+     1.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 240.5,
+   "e": 259.0,
+   "dur": 2.5,
+   "cap": "l, a, y, then three.|o, f, f still orbiting.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 259.0,
+   "e": 272.0,
+   "dur": 3.0,
+   "cap": "guess 4.|stacking words.",
+   "reacts": [
+    [
+     0.1,
+     "focused"
+    ],
+    [
+     2.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 272.0,
+   "e": 275.2,
+   "cap": "layoff. lay + off.|both halves were on screen.",
+   "reacts": [
+    [
+     2.2,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 275.2,
+   "e": 277.7,
+   "cap": "four guesses. one star.|the compound threw me.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.5,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "lay off (verb),",
+    "layoff (noun).",
+    "only one can split."
+   ],
+   "small": [
+    "the verb's particle can move:",
+    "they laid off the staff / laid the staff off.",
+    "the noun is sealed: one word, plural at the end.",
+    "he lays off (verb) vs the layoffs (noun).",
+    "the stress moves too: lay OFF vs LAYoff."
+   ]
+  }
+ ]
+}

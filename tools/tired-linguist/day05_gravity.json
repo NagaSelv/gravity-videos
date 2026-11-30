@@ -1,0 +1,284 @@
+{
+ "raw": "/home/claude/d5g/raw.mp4",
+ "day": 5,
+ "label": "day 5 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "sweating",
+  "pose_t": 0.4,
+  "thumb_t": 0.0,
+  "lines": [
+   "the last block: worth 30.",
+   "it took 22 seconds."
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.3,
+   "e": 1.3,
+   "cap": "block one: no word possible.|four days running.",
+   "reacts": [
+    [
+     0.5,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 1.3,
+   "e": 3.6,
+   "dur": 1.5,
+   "cap": "block two. best: 180.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 3.6,
+   "e": 5.0,
+   "cap": "dropped it. nothing.|best was 180.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 5.0,
+   "e": 13.7,
+   "dur": 2.0,
+   "cap": "block three. best: 360.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 13.7,
+   "e": 16.0,
+   "cap": "new. 30.|best was 360. missed by 330.",
+   "reacts": [
+    [
+     0.1,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 16.0,
+   "e": 20.2,
+   "dur": 1.5,
+   "cap": "block four. best: 180.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 20.2,
+   "e": 22.0,
+   "cap": "sat. 30.|best was 180. missed by 150.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 22.0,
+   "e": 32.7,
+   "dur": 2.0,
+   "cap": "block five. best: 30.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 32.7,
+   "e": 35.0,
+   "cap": "yen. 30. best possible.",
+   "reacts": [
+    [
+     0.1,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 35.0,
+   "e": 60.4,
+   "dur": 3.0,
+   "cap": "block six. best: 270.|26 seconds on this one.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 60.4,
+   "e": 63.0,
+   "cap": "purr. 60.|best was 270. missed by 210.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 63.0,
+   "e": 80.7,
+   "dur": 2.0,
+   "cap": "block seven. best: 120.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 80.7,
+   "e": 82.0,
+   "cap": "net. 30.|best was 120.",
+   "reacts": []
+  },
+  {
+   "s": 82.0,
+   "e": 84.0,
+   "cap": "streak bonus. +300.",
+   "reacts": [
+    [
+     0.1,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 84.0,
+   "e": 87.7,
+   "dur": 1.2,
+   "cap": "block eight: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 87.7,
+   "e": 90.3,
+   "dur": 1.2,
+   "cap": "block nine. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 90.3,
+   "e": 92.0,
+   "cap": "see. 30. best possible.",
+   "reacts": [
+    [
+     0.1,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 92.0,
+   "e": 114.0,
+   "dur": 4.0,
+   "cap": "last block. best: 30.|one three-letter word. somewhere.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.0,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 114.0,
+   "e": 115.3,
+   "cap": "rev. 30. best possible.|22 seconds for 30 points.",
+   "reacts": [
+    [
+     0.1,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 115.3,
+   "e": 119.5,
+   "dur": 3.5,
+   "cap": "540. try 1 of 3.|'new best for today.' first try.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "rev: a word",
+    "with its tail",
+    "cut off."
+   ],
+   "small": [
+    "short for revolution, as in revs per minute.",
+    "that's clipping: keep the front, drop the rest.",
+    "exam, gym, lab, ad.",
+    "then it became a verb too: rev the engine."
+   ]
+  }
+ ],
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210
+}

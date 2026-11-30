@@ -1,4 +1,9 @@
-"""Tired Linguist · Limina daily video builder (Day 2, Limina #33).
+"""Tired Linguist · Limina daily video builder.
+
+From Day 5 (safe-zone layout): nothing important above y~260 (platform top buttons) and the
+caption, order strip and mascot sit in the 260-650 band; gameplay crop starts at the guess row.
+Opens on a 1.5 s animated hook card (big mascot reaction + hook line), which is also the
+thumbnail/cover; reaction sound effects are mixed quietly under the music.
 
 Layout matches Day 1: cream header band (day label, two-line caption, "order so far" strip),
 gameplay below (raw recording cropped 1:1), opening card with logo (= thumbnail),
@@ -13,8 +18,8 @@ NAVY = (19, 32, 60)
 GREY = (72, 80, 107)
 STRIP = (230, 235, 243)
 TILE_NAVY = (27, 33, 50)
-HEADER_H = 520
-RAW_Y = 270                      # recording crop top (just under the browser bar)
+HEADER_H = 650
+RAW_Y = 800                      # recording crop top (the guess row; Day 5 recording)
 FR = '/home/claude/tl/fonts/Fraunces.ttf'
 INTER = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 OUT = '/home/claude/day02/build'
@@ -37,11 +42,13 @@ def inter(size):
 
 
 # ---------- tiles & diagrams ----------
-src = Image.open(TILEFRAME).convert('RGB')
-TY0, TY1 = 2128, 2227
-TILES = {k: src.crop((x0, TY0, x0 + 99, TY1)) for k, x0 in
-         {'A': 67, 'M': 244, 'S': 420, 'E': 596}.items()}
-ARROW = src.crop((166, TY0, 245, TY1))        # straight arrow, tile height
+TILES, ARROW = {}, None   # only used by the Day 2 hand-built diagram states
+if os.path.exists(TILEFRAME):
+    src = Image.open(TILEFRAME).convert('RGB')
+    TY0, TY1 = 2128, 2227
+    TILES = {k: src.crop((x0, TY0, x0 + 99, TY1)) for k, x0 in
+             {'A': 67, 'M': 244, 'S': 420, 'E': 596}.items()}
+    ARROW = src.crop((166, TY0, 245, TY1))        # straight arrow, tile height
 
 
 def recolour_bg(im, bg):
@@ -56,7 +63,7 @@ def recolour_bg(im, bg):
 
 
 TILES = {k: recolour_bg(v.copy(), STRIP) for k, v in TILES.items()}
-ARROW = recolour_bg(ARROW.copy(), STRIP)
+ARROW = recolour_bg(ARROW.copy(), STRIP) if ARROW else None
 
 
 def linear(letters):
@@ -113,39 +120,43 @@ def branched(nodes, edges, scale=0.72):
     return im
 
 
-STATES = {
-    'S0': None,
-    'S1': linear('AS'),
-    'S2': branched({'A': (0, 0.5), 'E': (1, 0), 'S': (1, 1)}, [('A', 'E'), ('A', 'S')]),
-    'S3': branched({'A': (0, 0.5), 'E': (1, 0), 'M': (1, 1), 'S': (2, 1)},
-                   [('A', 'E'), ('A', 'M'), ('M', 'S')]),
-    'S4': linear('AMSE'),
-}
+STATES = {'S0': None}
+if TILES:
+    STATES.update({
+        'S1': linear('AS'),
+        'S2': branched({'A': (0, 0.5), 'E': (1, 0), 'S': (1, 1)}, [('A', 'E'), ('A', 'S')]),
+        'S3': branched({'A': (0, 0.5), 'E': (1, 0), 'M': (1, 1), 'S': (2, 1)},
+                       [('A', 'E'), ('A', 'M'), ('M', 'S')]),
+        'S4': linear('AMSE'),
+    })
 
 
 # ---------- header band ----------
 def header(caption, state, path):
     im = Image.new('RGB', (W, HEADER_H), CREAM)
     d = ImageDraw.Draw(im)
-    d.text((66, 41), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
+    import mascot
+    d.text((66, 266), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
     lines = (caption.split('|') if caption else [])[:2]
-    size = 62   # leave room for the mascot in the top-right corner
-    while size > 44 and any(d.textlength(l, font=fraunces(size)) > 1080 - 220 - 22 - 66 - 24 for l in lines):
+    size = 64   # leave room for the mascot on the right
+    maxw = mascot.XY[0] - 66 - 20
+    while size > 44 and any(d.textlength(l, font=fraunces(size)) > maxw for l in lines):
         size -= 2
     for i, line in enumerate(lines):
-        d.text((66, 93 + 73 * i + (62 - size) // 2), line, font=fraunces(size), fill=NAVY)
-    d.text((66, 262), 'order so far', font=inter(30), fill=GREY)
-    box_y0, box_h = 302, 200
+        d.text((66, 318 + 76 * i + (64 - size) // 2), line, font=fraunces(size), fill=NAVY)
+    box_y0, box_h = 478, 164
     dia = STATES[state]
     if dia is None:
-        txt = 'no order found yet.'
+        txt = 'order so far: nothing yet.'
         tw = d.textlength(txt, font=inter(30))
-        d.rounded_rectangle((44, box_y0, 44 + tw + 80, box_y0 + 110), 26, fill=STRIP)
-        d.text((84, box_y0 + 36), txt, font=inter(30), fill=GREY)
+        d.rounded_rectangle((44, box_y0 + 22, 44 + tw + 80, box_y0 + 132), 26, fill=STRIP)
+        d.text((84, box_y0 + 58), txt, font=inter(30), fill=GREY)
     else:
-        bw = dia.width + 100
+        lab = 'order so far'
+        bw = dia.width + 52
         d.rounded_rectangle((44, box_y0, 44 + bw, box_y0 + box_h), 28, fill=STRIP)
-        im.paste(dia, (94, box_y0 + (box_h - dia.height) // 2))
+        d.text((70, box_y0 + 8), lab, font=inter(24), fill=GREY)
+        im.paste(dia, (70, box_y0 + 38 + (box_h - 38 - dia.height) // 2))
     im.save(path)
 
 
@@ -170,6 +181,47 @@ def opening_card(path, aside):
     d.rounded_rectangle((px0, 1190 + 230, W - px0, 1270 + 230), 40, fill=NAVY)
     centre(pt, pf, 1190 + 230 + 24, (255, 255, 255))
     im.save(path)
+
+
+HOOK_MASCOT = 500, (290, 600)   # size, top-left on the hook card
+
+
+def hook_card(path, hook):
+    """Hook card background (the big mascot is overlaid as video). Everything sits inside the
+    centre 3:4 (y 240-1680) so profile grids don't crop it, and below the top buttons."""
+    im = Image.new('RGB', (W, H), CREAM)
+    d = ImageDraw.Draw(im)
+    def centre(text, font, y, fill):
+        b = d.textbbox((0, 0), text, font=font)
+        d.text(((W - (b[2] - b[0])) / 2 - b[0], y - b[1]), text, font=font, fill=fill)
+    centre(f'day {DAY}', fraunces(150), 300, NAVY)
+    centre(GAME, fraunces(80, 500), 478, GREY)
+    for i, line in enumerate(hook['lines']):
+        centre(line, fraunces(70), 1150 + 88 * i, NAVY)
+    y = 1150 + 88 * len(hook['lines']) + 30
+    for i, line in enumerate(hook.get('aside', [])):
+        centre(line, inter(42), y + 58 * i, GREY)
+    y += 58 * len(hook.get('aside', [])) + 40
+    pf = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Medium.otf', 31); pt = 'spoiler warning · answer at the end'
+    tw = d.textlength(pt, font=pf); px0 = (W - tw) / 2 - 40
+    d.rounded_rectangle((px0, y, W - px0, y + 80), 40, fill=NAVY)
+    centre(pt, pf, y + 24, (255, 255, 255))
+    im.save(path)
+
+
+def hook_clip(hook, out):
+    """Hook card with the big mascot already mid-reaction (frame 0 = cover)."""
+    import mascot
+    sz, (x, y) = HOOK_MASCOT
+    hook_card(f'{OUT}/hook.png', hook)
+    dur = hook['dur']; t_in = hook.get('pose_t', 0.4)
+    mascot.render([], dur, f'{OUT}/hook_m.mp4', size=sz, start=hook['pose'], t_start=t_in)
+    run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-t', f'{dur}', '-i', f'{OUT}/hook.png',
+         '-i', f'{OUT}/hook_m.mp4', '-filter_complex',
+         f'[1:v]setpts=PTS-STARTPTS[m];'   # mascot frames already have cream corners
+         f'[0:v][m]overlay={x}:{y},scale=1080:1920,setsar=1,format=yuv420p[v]',
+         '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', '-t', f'{dur}', out])
+    return out
 
 
 def note_card(path, big, small):
@@ -203,7 +255,10 @@ def main(spec_path, out_path):
         im = recolour_bg(im, STRIP)
         h = d.get('h', 170); im = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
         STATES[k] = im
-    opening_card(f'{OUT}/open.png', spec['aside'])
+    if 'hook' not in spec:
+        opening_card(f'{OUT}/open.png', spec['aside'])
+    if 'hook' in spec:
+        spec['open_s'] = spec['hook']['dur']
     hdr = {}
     for i, p in enumerate(spec['pieces']):
         key = (p['cap'], p['diag'])
@@ -231,7 +286,11 @@ def main(spec_path, out_path):
              '-vf', 'scale=1080:1920,setsar=1,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast',
              '-crf', '18', '-r', '30', f])
         return f
-    files = [still(f'{OUT}/open.png', spec['open_s'], 'c_open')] + seg_files
+    if 'hook' in spec:
+        spec['open_s'] = spec['hook']['dur']
+        files = [hook_clip(spec['hook'], f'{OUT}/c_hook.mp4')] + seg_files
+    else:
+        files = [still(f'{OUT}/open.png', spec['open_s'], 'c_open')] + seg_files
     for j, c in enumerate(spec.get('cards', [])):
         im = Image.new('RGB', (W, H), CREAM); d = ImageDraw.Draw(im)
         dia = recolour_bg(Image.open(c['img']).convert('RGB'), CREAM)
@@ -257,15 +316,29 @@ def main(spec_path, out_path):
     if spec.get('mascot', True):
         import mascot
         durs = [p.get('dur') or (p['e'] - p['s']) / p.get('speed', 1) for p in spec['pieces']]
-        mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT)
+        sfx_events = mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT)
+        if spec.get('hook', {}).get('sfx', True) and 'hook' in spec:
+            sfx_events = [(0.05, spec['hook']['pose'])] + sfx_events
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of',
                                 'csv=p=0', f'{OUT}/silent.mp4'], capture_output=True, text=True).stdout)
-    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{OUT}/silent.mp4', '-stream_loop', '-1', '-i', MUSIC_SRC,
-         '-filter_complex', f'[1:a]atrim=0:{dur:.3f},afade=t=out:st={dur - 2:.3f}:d=2,aresample=44100[a]',
+    sfx = []
+    if spec.get('mascot', True) and spec.get('sfx', True):
+        mascot.sfx_track(sfx_events, dur, f'{OUT}/sfx.wav', gain=spec.get('sfx_gain', 0.22))
+        sfx = ['-i', f'{OUT}/sfx.wav']
+    amix = (f'[1:a]atrim=0:{dur:.3f},afade=t=out:st={dur - 2:.3f}:d=2,aresample=44100[mu];'
+            + (f'[2:a]aresample=44100,pan=stereo|c0=c0|c1=c0[fx];[mu][fx]amix=inputs=2:duration=first:normalize=0[a]'
+               if sfx else '[mu]anull[a]'))
+    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{OUT}/silent.mp4', '-stream_loop', '-1', '-i', MUSIC_SRC, *sfx,
+         '-filter_complex', amix,
          '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest',
          '-movflags', '+faststart', out_path])
-    # thumbnail = opening card
-    Image.open(f'{OUT}/open.png').save(out_path.replace('.mp4', '_thumb.png'))
+    # thumbnail = first frame (the hook card, mascot mid-reaction) or the old opening card
+    thumb = out_path.replace('.mp4', '_thumb.png')
+    if 'hook' in spec:
+        run(['ffmpeg', '-v', 'error', '-y', '-ss', str(spec['hook'].get('thumb_t', 0.0)), '-i', f'{OUT}/c_hook.mp4',
+             '-frames:v', '1', thumb])
+    else:
+        Image.open(f'{OUT}/open.png').save(thumb)
     print('done', out_path, round(dur, 2), 's')
 
 

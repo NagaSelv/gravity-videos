@@ -13,6 +13,7 @@ import numpy as np
 
 S = 960; OUTSZ = 220
 BG = (218, 225, 237); CREAM = (250, 245, 233); NAVY = (19, 32, 60); PALE = (190, 200, 220)
+MUSTARD = (236, 186, 72); CORAL = (232, 140, 118); MUSTARD_D = (200, 140, 30)
 FR = '/home/claude/tl/fonts/Fraunces.ttf'
 _fonts = {}
 
@@ -46,38 +47,52 @@ def star(d, x, y, r, col=NAVY):
 
 
 def face(d, eyes='closed', mouth=None, pdx=0, pdy=0, brows=False, mouth_h=1.0):
-    gap = 46
+    gap = 54
     for side, ex in ((-1, CX - gap), (1, CX + gap)):
         e = eyes
         if e == 'one':
             e = 'closed' if side < 0 else 'open'
         if e == 'closed':
-            d.arc((ex - 30, CY - 34, ex + 30, CY + 10), 25, 155, fill=CREAM, width=14)
+            d.arc((ex - 38, CY - 40, ex + 38, CY + 14), 25, 155, fill=CREAM, width=19)
         elif e == 'happy':
-            d.arc((ex - 30, CY - 14, ex + 30, CY + 34), 200, 340, fill=CREAM, width=14)
+            d.arc((ex - 38, CY - 18, ex + 38, CY + 40), 200, 340, fill=CREAM, width=19)
         elif e == 'x':
-            d.line((ex - 20, CY - 20, ex + 20, CY + 20), fill=CREAM, width=13)
-            d.line((ex - 20, CY + 20, ex + 20, CY - 20), fill=CREAM, width=13)
+            d.line((ex - 26, CY - 26, ex + 26, CY + 26), fill=CREAM, width=18)
+            d.line((ex - 26, CY + 26, ex + 26, CY - 26), fill=CREAM, width=18)
         elif e == 'side':
-            d.chord((ex - 30, CY - 32, ex + 30, CY + 34), 0, 180, fill=CREAM)
-            d.ellipse((ex - 12 + pdx, CY - 2, ex + 12 + pdx, CY + 22), fill=NAVY)
-            d.line((ex - 32, CY + 1, ex + 32, CY - 4), fill=CREAM, width=8)
+            d.chord((ex - 38, CY - 40, ex + 38, CY + 42), 0, 180, fill=CREAM)
+            d.ellipse((ex - 16 + pdx, CY - 2, ex + 16 + pdx, CY + 28), fill=NAVY)
+            d.line((ex - 42, CY + 2, ex + 40, CY - 10), fill=CREAM, width=12)
+        elif e == 'squint':      # focused: narrowed eyes, pupils peeking
+            d.ellipse((ex - 40, CY - 17, ex + 40, CY + 17), fill=CREAM)
+            d.ellipse((ex - 15 + pdx, CY - 15, ex + 15 + pdx, CY + 15), fill=NAVY)
+            d.line((ex - 44, CY - 30, ex + 40, CY - 20 if ex < CX else CY - 30), fill=CREAM, width=12)   # angled brows
+        elif e == 'half':        # unimpressed: heavy lids
+            d.chord((ex - 37, CY - 44, ex + 37, CY + 46), 0, 180, fill=CREAM)
+            d.ellipse((ex - 15 + pdx, CY + 2, ex + 15 + pdx, CY + 32), fill=NAVY)
+            d.line((ex - 40, CY + 1, ex + 40, CY + 1), fill=CREAM, width=10)
         else:  # open / wide
-            rx, ry, pr = (32, 43, 11) if e == 'wide' else (28, 38, 13)
+            rx, ry, pr = (40, 54, 14) if e == 'wide' else (35, 47, 17)
             d.ellipse((ex - rx, CY - ry, ex + rx, CY + ry), fill=CREAM)
             d.ellipse((ex - pr + pdx, CY - pr + pdy, ex + pr + pdx, CY + pr + pdy), fill=NAVY)
         if brows:
-            d.arc((ex - 30, CY - 96, ex + 30, CY - 50), 200, 340, fill=CREAM, width=8)
+            d.arc((ex - 36, CY - 112, ex + 36, CY - 58), 200, 340, fill=CREAM, width=12)
     if mouth == 'line':
-        d.line((CX - 16, CY + 92, CX + 16, CY + 92), fill=CREAM, width=12)
+        d.line((CX - 20, CY + 98, CX + 20, CY + 98), fill=CREAM, width=16)
     elif mouth == 'flat':
-        d.line((CX - 26, CY + 96, CX + 30, CY + 86), fill=CREAM, width=12)
+        d.line((CX - 34, CY + 104, CX + 38, CY + 90), fill=CREAM, width=16)
     elif mouth == 'o':
-        d.ellipse((CX - 18, CY + 76, CX + 18, CY + 120), fill=CREAM)
+        d.ellipse((CX - 24, CY + 76, CX + 24, CY + 132), fill=CREAM)
     elif mouth == 'smile':
-        d.chord((CX - 48, CY + 50, CX + 48, CY + 140), 0, 180, fill=CREAM)
+        d.chord((CX - 58, CY + 50, CX + 58, CY + 156), 0, 180, fill=CREAM)
     elif mouth == 'wave':
-        d.line([(CX - 45 + i * 15, CY + 100 + (11 if i % 2 else -11)) for i in range(7)], fill=CREAM, width=10)
+        d.line([(CX - 45 + i * 15, CY + 100 + (11 if i % 2 else -11)) for i in range(7)], fill=CREAM, width=14)
+    elif mouth == 'small':
+        d.arc((CX - 30, CY + 70, CX + 30, CY + 112), 20, 160, fill=CREAM, width=13)
+    elif mouth == 'frown':
+        d.arc((CX - 30, CY + 92, CX + 30, CY + 134), 200, 340, fill=CREAM, width=13)
+    elif mouth == 'side':
+        d.line((CX - 6, CY + 100, CX + 34, CY + 94), fill=CREAM, width=13)
     elif mouth == 'yawn':
         h = 10 + 84 * mouth_h
         d.ellipse((CX - 30, CY + 103 - h / 2, CX + 30, CY + 103 + h / 2), fill=CREAM)
@@ -103,8 +118,25 @@ def ease_in(x):
     return x * x
 
 
-def frame(pose, tp, tsw, fi=0):
-    bg = Image.new('RGB', (S, S), CREAM); db = ImageDraw.Draw(bg); db.ellipse((12, 12, S - 12, S - 12), fill=BG)
+def cue_colour(pose, tp):
+    """Circle colour: mustard flash on good news, coral on a fall, otherwise pale blue."""
+    if pose == 'hopeful':
+        a = 0.5 * max(0.0, 1 - tp / 1.0); c = MUSTARD
+        return tuple(int(BG[i] + (c[i] - BG[i]) * a) for i in range(3))
+    if pose in ('sitting up', 'jumping'):
+        a = 1.0 if tp < 0.25 else max(0.0, 1 - (tp - 0.25) / (0.9 if pose == 'sitting up' else 1.6))
+        c = MUSTARD
+    elif pose == 'falling over':
+        a = 0.0 if tp < 0.7 else max(0.0, 1 - (tp - 0.7) / 1.4); c = CORAL
+    else:
+        return BG
+    a *= 0.85
+    return tuple(int(BG[i] + (c[i] - BG[i]) * a) for i in range(3))
+
+
+def frame(pose, tp, tsw, fi=0, size=None):
+    size = size or OUTSZ
+    bg = Image.new('RGB', (S, S), CREAM); db = ImageDraw.Draw(bg); db.ellipse((12, 12, S - 12, S - 12), fill=cue_colour(pose, tp))
     front = []  # callables drawing over the character
     sx = sy = 1.0; ang = dx = dy = 0.0; pivot = BASE
     if tsw < 0.2:   # squash on switching
@@ -123,9 +155,48 @@ def frame(pose, tp, tsw, fi=0):
         layer = char_layer(eyes='closed')
         front.append(zz(tp / 1.8, X0 + TW + 20, Y0 + 150))
     elif pose == 'one eye open':
+        # idle loop (8 s): one eye watching, glances about, both eyes open, nods off and jerks awake
         sy *= 1 + 0.015 * math.sin(2 * math.pi * tp / 2.4)
-        blink = (tp % 2.6) > 2.45
-        layer = char_layer(eyes='closed' if blink else 'one', mouth='line', pdx=-7, pdy=8)
+        c = tp % 8.0
+        if c < 2.0:
+            layer = char_layer(eyes='one', mouth='line', pdx=-7, pdy=8)
+        elif c < 3.6:
+            look = -16 if c < 2.8 else 16
+            layer = char_layer(eyes='closed' if 3.3 < c < 3.42 else 'open', mouth='line', pdx=look, pdy=4)
+        elif c < 5.2:
+            layer = char_layer(eyes='half', mouth='flat', pdx=-6)
+        elif c < 6.6:                       # nodding off
+            k = min(1.0, (c - 5.2) / 1.2); ang = -10 * k; dy = 18 * k
+            layer = char_layer(eyes='closed', mouth=None)
+            front.append(zz((c - 5.2) / 1.4, X0 + TW + 20, Y0 + 150, 0.7))
+        elif c < 7.0:                       # jerks awake
+            k = (c - 6.6) / 0.4; dy = -40 * math.sin(math.pi * k)
+            layer = char_layer(eyes='wide', mouth='o')
+        else:
+            layer = char_layer(eyes='one', mouth='line', pdx=-7, pdy=8)
+    elif pose == 'thinking':
+        # eyes up and to the side, mouth pushed over, dots appear one by one, slow sway
+        ang = 4 * math.sin(2 * math.pi * tp / 3.0)
+        layer = char_layer(eyes='open', mouth='side', pdx=12, pdy=-16)
+        n = 1 + int(tp / 0.45) % 4
+        front.append(lambda d, n=n: [d.ellipse((X0 + TW + 10 + 52 * i - 17, Y0 + 70 - 17, X0 + TW + 10 + 52 * i + 17, Y0 + 70 + 17),
+                                               fill=NAVY) for i in range(min(n, 3))])
+    elif pose == 'focused':
+        # squints, leans in towards the play
+        k = min(1.0, tp / 0.3); ang = -6 * k; sx *= 1 + 0.04 * k
+        look = 10 * math.sin(2 * math.pi * tp / 2.2)
+        blink = 2.0 < tp % 3.4 < 2.12
+        layer = char_layer(eyes='closed' if blink else 'squint', mouth='flat', pdx=look)
+    elif pose == 'unimpressed':
+        # heavy lids, small frown, slow deflate
+        k = min(1.0, tp / 0.5); sy *= 1 - 0.05 * k
+        layer = char_layer(eyes='half', mouth='frown', pdx=10)
+    elif pose == 'hopeful':
+        # perks up: small hop, eyes up, little smile, one sparkle
+        dy = -45 * math.sin(math.pi * min(1.0, tp / 0.3)) if tp < 0.3 else 0
+        layer = char_layer(eyes='open', mouth='small', pdy=-10, brows=True)
+        r = 20 * (0.6 + 0.4 * abs(math.sin(tp * 6)))
+        front.append(lambda d, r=r: star(d, X0 + TW + 40, Y0 + 60, r, MUSTARD_D))
     elif pose == 'sitting up':
         if tp < 0.35:
             dy = -70 * math.sin(math.pi * tp / 0.35)
@@ -138,6 +209,7 @@ def frame(pose, tp, tsw, fi=0):
                                                     font=font(230 * k * b), fill=NAVY))
     elif pose == 'side-eye':
         k = min(1.0, tp / 0.3)
+        ang = -9 * k   # leans away from the screen
         blink = 1.2 < tp < 1.45
         layer = char_layer(eyes='closed' if blink else 'side', mouth='flat', pdx=-16 * k)
     elif pose == 'falling over':
@@ -203,16 +275,16 @@ def frame(pose, tp, tsw, fi=0):
     for fn in front:
         fn(dfront)
     out = Image.composite(bg, Image.new('RGB', (S, S), CREAM), _MASK)
-    return out.resize((OUTSZ, OUTSZ), Image.LANCZOS)
+    return out.resize((size, size), Image.LANCZOS)
 
 
 HOLD = {'sitting up': 2.0, 'side-eye': 2.0, 'falling over': 2.8, 'jumping': 2.2, 'sweating': 99, 'one eye open': 99,
-        'asleep': 99, 'yawn': 99}
+        'asleep': 99, 'yawn': 99, 'thinking': 99, 'focused': 99, 'unimpressed': 2.2, 'hopeful': 1.8}
 
 
-def track(events, total, fps=30, rest='one eye open'):
+def track(events, total, fps=30, rest='one eye open', start='asleep', t_start=0.0):
     """events: sorted [(t, pose)]. Transient poses fall back to `rest` after HOLD seconds."""
-    seq = []; cur, since, sw = 'asleep', 0.0, -9.0
+    seq = []; cur, since, sw = start, -t_start, -9.0
     ev = sorted(events); i = 0
     for n in range(int(round(total * fps))):
         t = n / fps
@@ -228,13 +300,14 @@ def track(events, total, fps=30, rest='one eye open'):
     return seq
 
 
-def render(events, total, out, fps=30):
-    seq = track(events, total, fps)
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OUTSZ}x{OUTSZ}',
+def render(events, total, out, fps=30, size=None, **kw):
+    size = size or OUTSZ
+    seq = track(events, total, fps, **kw)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{size}x{size}',
                           '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14',
                           '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     for n, (pose, tp, tsw) in enumerate(seq):
-        p.stdin.write(frame(pose, tp, tsw, n).tobytes())
+        p.stdin.write(frame(pose, tp, tsw, n, size).tobytes())
     p.stdin.close(); p.wait()
 
 
@@ -245,22 +318,85 @@ if __name__ == '__main__':
     render(ev, 24.0, sys.argv[1] if len(sys.argv) > 1 else '/home/claude/mascot/demo.mp4')
 
 
-XY = (1080 - OUTSZ - 22, 20)   # top-right of the header band
+# Safe-zone layout (from Day 5): below the platforms' top-right buttons (~290 px on Shorts),
+# right of the caption block, clear of the right-hand action rail (starts ~y 840 on TikTok).
+OUTSZ = 240
+XY = (1080 - OUTSZ - 34, 282)
+REACTIONS = ('sitting up', 'side-eye', 'falling over', 'jumping', 'sweating', 'yawn', 'unimpressed', 'hopeful')
 
 
-def apply(silent, pieces, durs, t0, wd):
+def apply(silent, pieces, durs, t0, wd, xy=None, size=None):
     """Overlay the mascot on `silent` in place. pieces = spec pieces (with optional react/react_at),
-    durs = their output durations, t0 = output time where the first piece starts."""
-    events, t = [(0.0, 'asleep')], 0.0
+    durs = their output durations, t0 = output time where the first piece starts.
+    Returns [(absolute time, pose)] for the reaction sound effects."""
+    xy = xy or XY; size = size or OUTSZ
+    events, t = [(0.0, 'asleep'), (0.35, 'one eye open')], 0.0
     for p, d in zip(pieces, durs):
         if p.get('react'):
             events.append((t + p.get('react_at', 0.0), p['react']))
+        for ra, rp in p.get('reacts', []):
+            events.append((t + ra, rp))
         t += d
-    render(events, t, f'{wd}/mascot.mp4')
+    render(events, t, f'{wd}/mascot.mp4', size=size)
     tmp = silent.replace('.mp4', '_m.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', f'{wd}/mascot.mp4', '-filter_complex',
-                    f"[1:v]setpts=PTS-STARTPTS+{t0:.3f}/TB[m];[0:v][m]overlay={XY[0]}:{XY[1]}:"
+                    f"[1:v]setpts=PTS-STARTPTS+{t0:.3f}/TB[m];[0:v][m]overlay={xy[0]}:{xy[1]}:"
                     f"enable='between(t,{t0:.3f},{t0 + t - 0.02:.3f})':eof_action=pass,format=yuv420p[v]",
                     '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', tmp],
                    check=True)
     import os; os.replace(tmp, silent)
+    return [(t0 + et, pose) for et, pose in events if pose in REACTIONS]
+
+
+# ---------- reaction sound effects (synthesised; quiet, under the music) ----------
+SR = 44100
+
+
+def _tone(f0, f1, dur, decay=8.0, shape='sine', vib=0.0):
+    t = np.arange(int(dur * SR)) / SR
+    f = f0 + (f1 - f0) * t / dur + (vib * np.sin(2 * np.pi * 18 * t) if vib else 0)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    w = np.sin(ph) if shape == 'sine' else np.sign(np.sin(ph)) * 0.3 + np.sin(ph) * 0.7
+    env = np.exp(-decay * t) * np.minimum(1, t / 0.004)
+    return w * env
+
+
+def sfx_clip(pose):
+    if pose == 'sitting up':          # pop
+        return 0.9 * _tone(380, 980, 0.09, 30)
+    if pose == 'side-eye':            # two dry wood ticks
+        a = 0.6 * _tone(1400, 1300, 0.035, 90); z = np.zeros(int(0.11 * SR))
+        return np.concatenate([a, z, 0.45 * _tone(1100, 1000, 0.035, 90)])
+    if pose == 'falling over':        # wobble, then a soft thud
+        wob = 0.35 * _tone(520, 300, 0.25, 4, vib=60)
+        gap = np.zeros(int(0.45 * SR))
+        n = int(0.3 * SR); noise = np.random.default_rng(1).normal(0, 1, n) * np.exp(-25 * np.arange(n) / SR)
+        thud = 1.0 * _tone(110, 55, 0.3, 14) + 0.15 * noise
+        return np.concatenate([wob, gap, thud])
+    if pose == 'jumping':             # three boings, matching the three hops
+        out = np.zeros(int(1.5 * SR))
+        for k in range(3):
+            b = (0.75 - 0.15 * k) * _tone(260, 620, 0.18, 9, vib=40); i0 = int(k * 0.5 * SR)
+            out[i0:i0 + len(b)] += b
+        return out
+    if pose == 'hopeful':             # small rising blip
+        return 0.5 * _tone(520, 760, 0.08, 25)
+    if pose == 'unimpressed':         # low flat 'hmph'
+        return 0.45 * _tone(210, 170, 0.18, 12)
+    if pose == 'sweating':            # little gulp
+        return 0.6 * _tone(700, 320, 0.14, 16)
+    if pose == 'yawn':                # slow sigh
+        return 0.3 * _tone(480, 230, 0.9, 2.5)
+    return np.zeros(1)
+
+
+def sfx_track(events, total, path, gain=0.22):
+    """events: [(t, pose)] -> mono wav of the reaction sounds."""
+    import wave
+    out = np.zeros(int(total * SR) + SR)
+    for t, pose in events:
+        c = sfx_clip(pose); i0 = int(t * SR); out[i0:i0 + len(c)] += c[:len(out) - i0]
+    out = np.clip(out * gain, -1, 1)
+    with wave.open(path, 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((out * 32767).astype('<i2').tobytes())

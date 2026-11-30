@@ -1,0 +1,190 @@
+{
+ "raw": "/home/claude/d5w/raw.mp4",
+ "day": 5,
+ "label": "day 5 \u00b7 wordle",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1760
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "card": {
+  "name": "wordle",
+  "sub": "#1990",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "thinking",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "four letters by guess four.",
+   "the first one took 50 seconds."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 4.6,
+   "cap": "opener: react.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.6,
+   "e": 8.0,
+   "cap": "react: r and t, wrong spots.|e, a, c out.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 8.0,
+   "e": 21.4,
+   "dur": 2.5,
+   "cap": "train? typed it, deleted it.|sonic instead.",
+   "reacts": [
+    [
+     0.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 21.4,
+   "e": 23.0,
+   "cap": "sonic: o, second.|s, n, i, c out.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 23.0,
+   "e": 34.5,
+   "dur": 2.0,
+   "cap": "sonic: o, second.|s, n, i, c out.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 34.5,
+   "e": 38.0,
+   "cap": "night: h and t, wrong spots.|n, i, g out.",
+   "reacts": [
+    [
+     1.8,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 38.0,
+   "e": 109.0,
+   "dur": 4.0,
+   "cap": "72 seconds of t-o-r, h-o-r,|and the delete key.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 109.0,
+   "e": 112.5,
+   "cap": "torch: o, r, h green. t yellow.|so: _ o r t h.",
+   "reacts": [
+    [
+     1.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 112.5,
+   "e": 163.0,
+   "dur": 4.0,
+   "cap": "just the first letter.|x? p? x again?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.0,
+     "side-eye"
+    ],
+    [
+     3.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 163.0,
+   "e": 166.0,
+   "cap": "worth. in five.",
+   "reacts": [
+    [
+     2.2,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 166.0,
+   "e": 169.4,
+   "cap": "6 played, 67%.|streak: 2. a new best, technically.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "worth: spelled 'or',",
+    "said like 'er'."
+   ],
+   "small": [
+    "after w, 'or' usually takes the 'er' sound:",
+    "word, work, world, worm, worse, worth.",
+    "worn and wore don't follow the pattern.",
+    "and w does it to 'ar' too: war, warm, ward",
+    "all sound like 'or'."
+   ]
+  }
+ ]
+}

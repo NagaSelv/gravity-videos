@@ -1,0 +1,41 @@
+{
+  "raw": "/home/claude/d5k/raw.mp4", "day": 5, "label": "day 5 · krillion",
+  "layout": "split", "crops": [[255, 1797]], "scale": 0.9, "pad": "0x050A15", "sfx": 0,
+  "card": {"name": "krillion", "sub": "dive #138", "pill": "spoiler warning · answers at the end"},
+  "hook": {"dur": 1.5, "pose": "jumping", "pose_t": 0.1, "thumb_t": 0.0,
+           "lines": ["five days in.", "my best dive yet."]},
+  "end_s": 2.5,
+  "pieces": [
+    {"s": 2.0,   "e": 8.0,   "dur": 2.0, "cap": "a country|ending in -ia.", "reacts": [[0.3, "focused"]]},
+    {"s": 8.0,   "e": 12.0,  "dur": 1.3, "cap": "tanzania."},
+    {"s": 12.0,  "e": 14.0,  "dur": 1.8, "cap": "tanzania. rare.|first prompt, first rare.", "reacts": [[0.2, "sitting up"]]},
+    {"s": 15.0,  "e": 17.0,  "dur": 1.4, "cap": "a bone or joint|in the human body.", "reacts": [[0.2, "focused"]]},
+    {"s": 17.0,  "e": 24.5,  "dur": 2.0, "cap": "ulnar. the game says:|ulna."},
+    {"s": 24.5,  "e": 26.5,  "dur": 1.6, "cap": "ulna. schooler.", "reacts": [[0.3, "unimpressed"]]},
+    {"s": 27.0,  "e": 29.0,  "dur": 1.4, "cap": "something used|to do laundry.", "reacts": [[0.2, "focused"]]},
+    {"s": 29.0,  "e": 36.0,  "dur": 1.8, "cap": "hands? no echo.|try again.", "reacts": [[1.0, "side-eye"]]},
+    {"s": 36.0,  "e": 51.5,  "dur": 2.2, "cap": "washing board. the game|says washboard.", "reacts": [[0.2, "thinking"]]},
+    {"s": 51.5,  "e": 55.5,  "dur": 1.3, "cap": "washboard."},
+    {"s": 55.5,  "e": 57.5,  "dur": 1.6, "cap": "washboard. rare.", "reacts": [[0.2, "hopeful"]]},
+    {"s": 58.0,  "e": 67.5,  "dur": 1.8, "cap": "a pet supply.|ten seconds of nothing.", "reacts": [[0.2, "thinking"]]},
+    {"s": 67.5,  "e": 74.5,  "dur": 1.8, "cap": "boots. the game says|pet boots.", "reacts": [[0.3, "focused"]]},
+    {"s": 74.5,  "e": 76.5,  "dur": 1.6, "cap": "pet boots. rare.|three rares in four.", "reacts": [[0.2, "sitting up"]]},
+    {"s": 77.0,  "e": 83.5,  "dur": 1.5, "cap": "a surgery people get|for cosmetic reasons.", "reacts": [[0.2, "thinking"]]},
+    {"s": 83.5,  "e": 90.5,  "dur": 1.8, "cap": "skin graft.", "reacts": [[0.2, "focused"]]},
+    {"s": 90.5,  "e": 93.5,  "dur": 2.4, "cap": "skin graft. deep cut. 85.|'true obscurity. few go this deep.'", "reacts": [[0.2, "jumping"]]},
+    {"s": 94.0,  "e": 99.5,  "dur": 1.4, "cap": "a part of a|musical instrument.", "reacts": [[0.2, "focused"]]},
+    {"s": 99.5,  "e": 105.5, "dur": 1.6, "cap": "mouthpiece."},
+    {"s": 105.5, "e": 107.5, "dur": 1.5, "cap": "mouthpiece. schooler.", "reacts": [[0.3, "unimpressed"]]},
+    {"s": 108.0, "e": 128.0, "dur": 2.8, "cap": "something a weather forecast|predicts. 17 seconds of nothing.", "reacts": [[0.2, "thinking"], [1.6, "sweating"]]},
+    {"s": 128.0, "e": 133.0, "dur": 2.0, "cap": "pressure. the game says|air pressure. 3 seconds left.", "reacts": [[0.3, "focused"]]},
+    {"s": 133.0, "e": 139.5, "dur": 2.4, "cap": "air pressure. rare.", "reacts": [[1.5, "jumping"]]},
+    {"s": 141.0, "e": 145.0, "dur": 2.8, "cap": "385. better than 81%|of today's players.", "reacts": [[0.3, "hopeful"]]},
+    {"s": 145.0, "e": 149.5, "dur": 2.8, "cap": "150, 310, 220, 300, 385.|best dive yet.", "reacts": [[1.6, "yawn"]]}
+  ],
+  "notes": [
+    {"dur": 5.5,
+     "big": ["tanzania: a blend.", "two names, one country."],
+     "small": ["tanganyika + zanzibar, joined in 1964,", "with -ia on the end, like the prompt asked.",
+               "same trick as brunch and smog:", "a piece of each word, glued together."]}
+  ]
+}
