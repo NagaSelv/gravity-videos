@@ -186,7 +186,7 @@ def main(spec_path, out):
         run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{s:.3f}', '-t', f'{e - s:.3f}', '-i', raw,
              '-loop', '1', '-i', headers[p['cap']], '-filter_complex',
              f"[0:v]setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,"
-             f"{split_filter(p['crops'], p['scale'], sp.get('pad', '0x0A0A16')) if p.get('crops') else gfilter}[g];[1:v]fps=30,format=yuv420p[h];"
+             f"{split_filter(p['crops'], p.get('scale', sp.get('scale', 1.0)), sp.get('pad', '0x0A0A16')) if p.get('crops') else gfilter}[g];[1:v]fps=30,format=yuv420p[h];"
              f"[h][g]vstack,trim=duration={dur:.3f},setsar=1,format=yuv420p[v]",
              '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', f])
         parts.append((f, dur, s, speed))
