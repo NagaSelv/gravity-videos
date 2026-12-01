@@ -1,0 +1,34 @@
+{
+  "day": 6, "raw": "/home/claude/d6l/raw.mp4",
+  "hook": {"dur": 1.5, "pose": "sweating", "pose_t": 0.4, "thumb_t": 0.0,
+           "lines": ["a straightforward one,", "I'd have said."],
+           "aside": ["(yes, I made this game.)"]},
+  "aside": [],
+  "end_s": 2.5,
+  "diagrams": {
+    "D1": {"img": "/home/claude/d6l/dg_10.png", "h": 100},
+    "D2": {"img": "/home/claude/d6l/dg_30.png", "h": 122},
+    "D3": {"img": "/home/claude/d6l/dg_88.png", "h": 92}
+  },
+  "pieces": [
+    {"s": 0.0,   "e": 3.5,   "cap": "opener: reach.", "diag": "S0", "reacts": [[0.3, "focused"]]},
+    {"s": 3.5,   "e": 6.5,   "cap": "reach: e and a are in,|but a comes first. r, c, h out.", "diag": "D1", "reacts": [[0.3, "hopeful"]]},
+    {"s": 6.5,   "e": 9.25,  "dur": 1.5, "cap": "sonic.", "diag": "D1", "reacts": [[0.2, "focused"]]},
+    {"s": 9.25,  "e": 11.0,  "cap": "sonic: no order found.", "diag": "D1", "reacts": [[0.3, "unimpressed"]]},
+    {"s": 11.0,  "e": 12.75, "dur": 1.0, "cap": "dumpy.", "diag": "D1", "reacts": [[0.1, "focused"]]},
+    {"s": 12.75, "e": 14.5,  "cap": "dumpy: nothing either.|three guesses left.", "diag": "D1", "reacts": [[0.3, "side-eye"]]},
+    {"s": 14.5,  "e": 22.0,  "dur": 2.5, "cap": "three guesses left.|plant?", "diag": "D1", "reacts": [[0.2, "thinking"]]},
+    {"s": 22.0,  "e": 25.5,  "cap": "plant: a before n and t,|n before t. p, l out.", "diag": "D2", "reacts": [[0.3, "sitting up"]]},
+    {"s": 25.5,  "e": 85.0,  "dur": 5.5, "cap": "a minute of typing and deleting.|mean? deta-? then glean.", "diag": "D2", "reacts": [[0.2, "thinking"], [3.0, "sweating"]]},
+    {"s": 85.0,  "e": 88.5,  "cap": "glean: a before g, g before e.|a-g-e-n-t. last guess.", "diag": "D3", "reacts": [[0.4, "hopeful"]]},
+    {"s": 88.5,  "e": 91.25, "dur": 1.5, "cap": "a-g-e-n-t. last guess.", "diag": "D3", "reacts": [[0.2, "focused"]]},
+    {"s": 91.25, "e": 96.0,  "cap": "agent. sixth and final guess.|'over the line, just!' streak: 2.", "diag": "D3", "reacts": [[0.1, "jumping"], [2.8, "yawn"]]}
+  ],
+  "cards": [],
+  "notes": [
+    {"dur": 5.5,
+     "big": ["'over the line, just!'", "just: barely, here."],
+     "small": ["the same word can mean only (just one),", "recently (just left), exactly (just right),",
+               "or fair (a just ruling).", "tacked on at the end of a sentence,", "it means barely: sixth and final guess."]}
+  ]
+}

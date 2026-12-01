@@ -1,0 +1,367 @@
+{
+ "raw": "/home/claude/d6geo/raw.mp4",
+ "day": 6,
+ "label": "day 6 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   400,
+   1790
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "thumb_t": 0.0,
+  "lines": [
+   "read the signs, again.",
+   "then hedged anyway."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 6.0,
+   "e": 28.0,
+   "dur": 2.4,
+   "cap": "round 1.|hot, green, low houses.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 28.0,
+   "e": 33.5,
+   "dur": 3.2,
+   "cap": "'awas': malay for 'caution'.|malaysia.",
+   "reacts": [
+    [
+     0.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 33.5,
+   "e": 44.5,
+   "dur": 1.8,
+   "cap": "malaysia. where in it?",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 44.5,
+   "e": 48.0,
+   "dur": 2.4,
+   "cap": "4,714.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 49.0,
+   "e": 70.0,
+   "dur": 2.6,
+   "cap": "round 2.|flat, green, a puddle.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.5,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 70.0,
+   "e": 74.75,
+   "dur": 1.6,
+   "cap": "I went with argentina.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 74.75,
+   "e": 78.5,
+   "dur": 2.6,
+   "cap": "uruguay. 3,211.|next door, at least.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 79.0,
+   "e": 98.0,
+   "dur": 2.2,
+   "cap": "round 3.|motorbikes, power lines.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 98.0,
+   "e": 104.0,
+   "dur": 3.4,
+   "cap": "'gara ô tô hưng hà':|vietnamese.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 104.0,
+   "e": 108.5,
+   "dur": 1.8,
+   "cap": "indochina has several languages.|so I hedged in the middle.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 108.5,
+   "e": 111.0,
+   "dur": 2.6,
+   "cap": "north vietnam. 3,413.|the hedge cost me.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.8,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 112.0,
+   "e": 134.0,
+   "dur": 2.4,
+   "cap": "round 4.|brick houses, brick roads.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 134.0,
+   "e": 140.0,
+   "dur": 2.4,
+   "cap": "a union jack on a car roof.|england?",
+   "reacts": [
+    [
+     0.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 140.0,
+   "e": 153.5,
+   "dur": 1.6,
+   "cap": "england, then.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 153.5,
+   "e": 157.0,
+   "dur": 2.6,
+   "cap": "netherlands. 3,950.|the car was a tourist.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 158.0,
+   "e": 165.0,
+   "dur": 2.2,
+   "cap": "round 5.|old square, a carousel.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 165.0,
+   "e": 170.0,
+   "dur": 3.4,
+   "cap": "'rue des serruriers'|and 'schlossergass' under it.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 170.0,
+   "e": 177.25,
+   "dur": 1.6,
+   "cap": "french and german. I went german.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 177.25,
+   "e": 182.0,
+   "dur": 2.6,
+   "cap": "strasbourg, france. 4,275.|close, wrong side of the rhine.",
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ],
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 184.0,
+   "e": 191.0,
+   "dur": 3.4,
+   "cap": "19,563 of 25,000.|silver again.",
+   "crops": [
+    [
+     600,
+     1990
+    ]
+   ],
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "vietnamese: the one",
+    "in latin letters."
+   ],
+   "small": [
+    "thai, lao and khmer each have their own script.",
+    "vietnamese uses latin letters, stacked with",
+    "tone and vowel marks: ư, ô, à.",
+    "so 'hưng hà' already said vietnam.",
+    "I hedged across three countries anyway."
+   ]
+  }
+ ]
+}

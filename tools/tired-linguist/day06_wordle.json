@@ -1,0 +1,203 @@
+{
+ "raw": "/home/claude/d6w/raw.mp4",
+ "day": 6,
+ "label": "day 6 \u00b7 wordle",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1760
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "card": {
+  "name": "wordle",
+  "sub": "#1991",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "thinking",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "one gap between a and ce.",
+   "linguistics, finally useful."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 2.4,
+   "cap": "opener: react.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 2.4,
+   "e": 5.5,
+   "cap": "react: c green, fourth.|e and a in, wrong spots.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 5.5,
+   "e": 15.5,
+   "dur": 2.0,
+   "cap": "creak?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 15.5,
+   "e": 19.0,
+   "cap": "creak: c, e, a still in.|r and k out.",
+   "reacts": [
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 19.0,
+   "e": 38.5,
+   "dur": 2.5,
+   "cap": "leech?",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 38.5,
+   "e": 42.0,
+   "cap": "leech: c green again. e in.|l and h out.",
+   "reacts": [
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 42.0,
+   "e": 99.0,
+   "dur": 4.0,
+   "cap": "a minute of bra-, marc-, marce.|then farce.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 99.0,
+   "e": 102.5,
+   "cap": "farce: a, c, e green.|so: _ a _ c e.",
+   "reacts": [
+    [
+     1.9,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 102.5,
+   "e": 160.0,
+   "dur": 3.0,
+   "cap": "_ a _ c e.|what goes in the gap?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 160.0,
+   "e": 192.0,
+   "dur": 4.0,
+   "cap": "x as a placeholder.|xasce? xawce? xayce? xauce.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ],
+    [
+     3.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 192.0,
+   "e": 196.0,
+   "cap": "sauce. in five.",
+   "reacts": [
+    [
+     2.6,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 196.0,
+   "e": 200.0,
+   "cap": "7 played, 71%.|streak: 3.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "a _ c e: what fits",
+    "the gap? sonority says."
+   ],
+   "small": [
+    "in a syllable, sounds rise in sonority to the vowel",
+    "and fall after it. so between a and the c",
+    "(an s sound) you want something louder than s:",
+    "a nasal (dance), a liquid (farce)",
+    "or a glide or vowel (sauce). r was out.",
+    "so: w? y? u."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "raw": "/home/claude/d6g/raw.mp4",
+ "day": 6,
+ "label": "day 6 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "thumb_t": 0.0,
+  "lines": [
+   "block five: best possible 390.",
+   "I found 30."
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.3,
+   "e": 3.6,
+   "cap": "block one: no word possible.|five days running.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 3.6,
+   "e": 5.0,
+   "cap": "block two. best: 360.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 5.0,
+   "e": 7.5,
+   "cap": "bit. 30.|best was 360. missed by 330.",
+   "reacts": [
+    [
+     1.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 7.5,
+   "e": 17.0,
+   "dur": 2.0,
+   "cap": "block three. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 17.0,
+   "e": 19.5,
+   "cap": "tis. 30. best possible.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 19.5,
+   "e": 24.5,
+   "dur": 1.5,
+   "cap": "block four. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 24.5,
+   "e": 27.0,
+   "cap": "hid. 30. best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 27.0,
+   "e": 58.6,
+   "dur": 4.5,
+   "cap": "block five. best: 390.|32 seconds looking for it.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 58.6,
+   "e": 61.5,
+   "cap": "hew. 30.|best was 390. missed by 360.",
+   "reacts": [
+    [
+     0.5,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 61.5,
+   "e": 74.7,
+   "dur": 2.0,
+   "cap": "block six. best: 90.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 74.7,
+   "e": 76.4,
+   "cap": "sew and hid. 90.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 76.4,
+   "e": 78.8,
+   "cap": "streak bonus. +300.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 78.8,
+   "e": 84.8,
+   "dur": 1.6,
+   "cap": "block seven: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 84.8,
+   "e": 87.9,
+   "dur": 1.2,
+   "cap": "block eight. best: 30.",
+   "reacts": [
+    [
+     0.1,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 87.9,
+   "e": 90.5,
+   "cap": "tis again. 30. best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 90.5,
+   "e": 103.9,
+   "dur": 2.2,
+   "cap": "block nine. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 103.9,
+   "e": 106.0,
+   "cap": "nothing. 0.|best was 30.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 106.0,
+   "e": 117.3,
+   "dur": 2.2,
+   "cap": "last block. best: 180.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 117.3,
+   "e": 120.3,
+   "cap": "mic. 30.|best was 180.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 120.3,
+   "e": 124.6,
+   "dur": 3.5,
+   "cap": "570. try 1 of 3.|'new best for today.' first try.",
+   "crops": [
+    [
+     470,
+     1420
+    ]
+   ],
+   "scale": 1.0,
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "'tis: one word,",
+    "once two."
+   ],
+   "small": [
+    "'tis = it is, with the it worn down",
+    "to a single t on the front.",
+    "now it lives in poems and carols:",
+    "'tis the season. the game still",
+    "takes it. I used it twice."
+   ]
+  }
+ ],
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210
+}

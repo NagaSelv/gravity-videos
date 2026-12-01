@@ -1,0 +1,293 @@
+{
+ "raw": "/home/claude/d6k/narrow.mp4",
+ "day": 6,
+ "label": "day 6 · krillion",
+ "layout": "split",
+ "crops": [
+  [
+   0,
+   1328
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "card": {
+  "name": "krillion",
+  "sub": "dive #139",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "thumb_t": 0.0,
+  "lines": [
+   "three rares. three planktons.",
+   "nothing in between, nearly."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 2.5,
+   "e": 8.6,
+   "dur": 1.8,
+   "cap": "a move or pose in|gymnastics, ballet or yoga.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 8.6,
+   "e": 12.0,
+   "dur": 1.4,
+   "cap": "downward dog."
+  },
+  {
+   "s": 12.0,
+   "e": 14.2,
+   "dur": 1.6,
+   "cap": "downward dog. plankton.|'the answer everyone blurts out.'",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 14.2,
+   "e": 19.6,
+   "dur": 1.6,
+   "cap": "thank you,|in any language.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 19.6,
+   "e": 22.8,
+   "dur": 1.3,
+   "cap": "nandri. tamil."
+  },
+  {
+   "s": 22.8,
+   "e": 25.0,
+   "dur": 1.7,
+   "cap": "nandri. rare.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 25.0,
+   "e": 36.0,
+   "dur": 2.2,
+   "cap": "a movie where the main|character is a teenager.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 36.0,
+   "e": 39.8,
+   "dur": 1.4,
+   "cap": "teenage werewolf. the game says:|i was a teenage werewolf."
+  },
+  {
+   "s": 39.8,
+   "e": 41.0,
+   "dur": 1.6,
+   "cap": "i was a teenage werewolf. rare.",
+   "reacts": [
+    [
+     0.2,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 41.0,
+   "e": 46.6,
+   "dur": 1.6,
+   "cap": "a city bigger than|its country's capital.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 46.6,
+   "e": 49.8,
+   "dur": 1.2,
+   "cap": "sydney."
+  },
+  {
+   "s": 49.8,
+   "e": 52.0,
+   "dur": 1.6,
+   "cap": "sydney. plankton.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 52.0,
+   "e": 60.6,
+   "dur": 2.0,
+   "cap": "a way to preserve food.|vinegar? deleted.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 60.6,
+   "e": 63.8,
+   "dur": 1.2,
+   "cap": "pickling."
+  },
+  {
+   "s": 63.8,
+   "e": 66.0,
+   "dur": 1.6,
+   "cap": "pickling. plankton.|the pattern is clear now.",
+   "reacts": [
+    [
+     0.2,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 66.0,
+   "e": 75.8,
+   "dur": 2.0,
+   "cap": "a title for the head of|a city, region or country.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 75.8,
+   "e": 79.7,
+   "dur": 1.4,
+   "cap": "viceroy."
+  },
+  {
+   "s": 79.7,
+   "e": 82.0,
+   "dur": 1.7,
+   "cap": "viceroy. rare.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 82.0,
+   "e": 87.8,
+   "dur": 2.0,
+   "cap": "a holiday that falls on a|different date each year.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 87.8,
+   "e": 91.6,
+   "dur": 1.6,
+   "cap": "deepavali. the game says:|diwali.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 91.6,
+   "e": 94.0,
+   "dur": 1.8,
+   "cap": "diwali. schooler.|the only one in the middle.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 95.0,
+   "e": 99.5,
+   "dur": 3.4,
+   "cap": "240. better than 32%|of today's players.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 99.5,
+   "e": 102.3,
+   "dur": 2.6,
+   "cap": "150, 310, 220, 300, 385, 240.",
+   "reacts": [
+    [
+     1.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "deepavali, diwali:",
+    "one festival, two names."
+   ],
+   "small": [
+    "both come from sanskrit dīpāvali, 'row of lamps'.",
+    "diwali is the north indian form.",
+    "deepavali is what south india, singapore",
+    "and malaysia say. the game took my word",
+    "but filed it under the other name."
+   ]
+  }
+ ]
+}
