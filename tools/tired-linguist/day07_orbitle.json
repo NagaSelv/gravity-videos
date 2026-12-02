@@ -1,0 +1,234 @@
+{
+ "raw": "/home/claude/d7o/raw.mp4",
+ "day": 7,
+ "label": "day 7 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "thinking",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "two letters docked, first drop.",
+   "then: 'keep hunting.'"
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 6,
+   "cap": "guess 1. four blocks,|one hidden six-letter word.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 6,
+   "e": 24.5,
+   "cap": "guess 1.|net, sit, tan, ooh.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 24.5,
+   "e": 32.5,
+   "cap": "e and s orbit. n, t, i, a, h out.|both os docked: first and second.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     2.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 4.5
+  },
+  {
+   "s": 32.5,
+   "e": 36,
+   "cap": "the game's ideas:|doll, led, doe, lee.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 36,
+   "e": 66.5,
+   "cap": "guess 2.|ashen, hash.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "focused"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 66.5,
+   "e": 71,
+   "cap": "s not 2nd or 3rd. e not 4th.|'no new clues. keep hunting!'",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 71,
+   "e": 116,
+   "cap": "guess 3.|done, hoe.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "focused"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 116,
+   "e": 121,
+   "cap": "d orbits, not 1st. e not 3rd.|'warmer!'",
+   "reacts": [
+    [
+     0.5,
+     "hopeful"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 121,
+   "e": 167,
+   "cap": "guess 4.|tall, hood, led.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     2.2,
+     "sweating"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 167,
+   "e": 172,
+   "cap": "l docked 4th. d docked 3rd.|o-o-d-l, two to go.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 172,
+   "e": 180,
+   "cap": "ideas: 'no short words with new clues.'|'try any word you like.'",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 180,
+   "e": 199.5,
+   "cap": "guess 5.|left: e and s.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "focused"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 199.5,
+   "e": 208.0,
+   "cap": "oodles. five guesses, one star.|more tries than expected. fun word.",
+   "reacts": [
+    [
+     0.2,
+     "jumping"
+    ],
+    [
+     3.4,
+     "yawn"
+    ]
+   ],
+   "dur": 5.0
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "oodles: always plural.",
+    "there's no *an oodle."
+   ],
+   "small": [
+    "it works like lots or loads:",
+    "oodles of time, oodles of guesses.",
+    "nouns that only come plural are",
+    "pluralia tantum, like scissors",
+    "and trousers. (where oodles came from: unclear.)"
+   ]
+  }
+ ]
+}

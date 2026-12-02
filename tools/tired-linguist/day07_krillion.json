@@ -1,0 +1,310 @@
+{
+ "raw": "/home/claude/d7k/raw.mp4",
+ "day": 7,
+ "label": "day 7 · krillion",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   1797
+  ]
+ ],
+ "scale": 0.9,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "card": {
+  "name": "krillion",
+  "sub": "dive #140",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "thumb_t": 0.0,
+  "lines": [
+   "four rares. one plankton.",
+   "two that never landed."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 4,
+   "cap": "a shoe brand.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 4,
+   "e": 9.5,
+   "cap": "lotto.",
+   "dur": 1.5
+  },
+  {
+   "s": 9.5,
+   "e": 12.5,
+   "cap": "lotto. rare.|first prompt, first rare.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 13,
+   "e": 16,
+   "cap": "a country bordering exactly|one or two others.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 16,
+   "e": 41.5,
+   "cap": "south africa: no echo.|malaysia? deleted. china, 1 s left.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.2,
+     "sweating"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 41.5,
+   "e": 44.5,
+   "cap": "china. nothing landed.|'never made it onto the reef.'",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 45,
+   "e": 49,
+   "cap": "a website or app|to list something for sale.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 49,
+   "e": 54,
+   "cap": "pinterest.",
+   "dur": 1.3
+  },
+  {
+   "s": 54,
+   "e": 57.5,
+   "cap": "pinterest. rare.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 60,
+   "e": 63,
+   "cap": "a military term for a group|of soldiers (like army).",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 63,
+   "e": 66,
+   "cap": "section.",
+   "dur": 1.2
+  },
+  {
+   "s": 66,
+   "e": 69,
+   "cap": "section. rare.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 71,
+   "e": 74,
+   "cap": "a sports team with|blue in its logo.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 74,
+   "e": 87,
+   "cap": "blackburn rovers: no echo.|then brighton.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 87,
+   "e": 91.5,
+   "cap": "brighton & hove albion. rare.|four rares.",
+   "reacts": [
+    [
+     0.2,
+     "jumping"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 93,
+   "e": 97,
+   "cap": "a superhero with no superpowers.|enhanced strength is OK.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.6
+  },
+  {
+   "s": 97,
+   "e": 121,
+   "cap": "tried shazam. no.|then cap-.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     2.0,
+     "focused"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 121,
+   "e": 125,
+   "cap": "captain america. plankton.|the answer everyone blurts out.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 126,
+   "e": 129,
+   "cap": "an animal without legs.|no fish, no snakes.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 129,
+   "e": 155,
+   "cap": "caterpillar: no echo.|then salamander.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     2.2,
+     "sweating"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 155,
+   "e": 159,
+   "cap": "salamander. nothing landed.|salamanders have legs.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 159.5,
+   "e": 169,
+   "cap": "250. better than 34%.|rares or plankton. no in-between.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.6,
+     "yawn"
+    ]
+   ],
+   "dur": 4.5
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "china: probably from qin,",
+    "the dynasty, via sanskrit cīna."
+   ],
+   "small": [
+    "the same word gave us china, the dishes:",
+    "first 'china ware', ware from china.",
+    "(china also has 14 neighbours.",
+    "the prompt wanted one or two.)"
+   ]
+  }
+ ]
+}

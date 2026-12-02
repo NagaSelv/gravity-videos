@@ -1,0 +1,387 @@
+{
+ "raw": "/home/claude/d7geo/raw.mp4",
+ "day": 7,
+ "label": "day 7 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   400,
+   1790
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "falling over",
+  "pose_t": 1.0,
+  "thumb_t": 0.0,
+  "lines": [
+   "round one: a sign in plain sight.",
+   "13 points."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 4.5,
+   "e": 8.0,
+   "cap": "round 1.|grey sky, flat fields.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 8.0,
+   "e": 12.0,
+   "cap": "'te awa rd'. māori for 'the river'.|should have been enough.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 12.0,
+   "e": 46.0,
+   "cap": "then a lot of road.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 46.0,
+   "e": 50.5,
+   "cap": "I went with malaysia.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 50.5,
+   "e": 53.5,
+   "cap": "new zealand. 13 points.|should have found that one.",
+   "reacts": [
+    [
+     0.8,
+     "falling over"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 56.0,
+   "e": 70.0,
+   "cap": "round 2.|blue roofs, grey haze.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 70.0,
+   "e": 77.0,
+   "cap": "cyrillic: 'shinomontazh', tyre fitting.|russian.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "s": 77.0,
+   "e": 86.5,
+   "cap": "russia. I pinned western siberia.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 86.5,
+   "e": 90.0,
+   "cap": "much further east. 1,133.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 90.0,
+   "e": 117.0,
+   "cap": "round 3.|flat land, trucks, a long road.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 117.0,
+   "e": 127.0,
+   "cap": "'9 de julio, junín, saladillo'.|spanish. argentina.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "s": 127.0,
+   "e": 131.5,
+   "cap": "argentina. but where?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 131.5,
+   "e": 134.0,
+   "cap": "right country, wrong end.|1,877.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 134.0,
+   "e": 140.0,
+   "cap": "round 4.|rickshaws, palms, banners.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 140.0,
+   "e": 146.0,
+   "cap": "bengali script on the signs.|I went india.",
+   "reacts": [
+    [
+     0.5,
+     "hopeful"
+    ],
+    [
+     2.2,
+     "side-eye"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "s": 146.0,
+   "e": 151.5,
+   "cap": "central india, then.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 151.5,
+   "e": 154.0,
+   "cap": "bangladesh. 2,041.|same script, next country.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 156.0,
+   "e": 168.0,
+   "cap": "round 5. a 'winter location'.|cobbles, glass, a swedish flag.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 168.0,
+   "e": 173.0,
+   "cap": "'lielceļos – pāri jūrai': latvian.|'on the highways – across the sea'.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "s": 173.0,
+   "e": 187.0,
+   "cap": "I went sweden anyway.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 187.0,
+   "e": 189.5,
+   "cap": "latvia. 2,728.|the flag was a visitor.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     960,
+     2350
+    ]
+   ]
+  },
+  {
+   "s": 190.5,
+   "e": 196.0,
+   "cap": "7,792 of 25,000. my lowest yet.|my first bronze.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.9,
+     "yawn"
+    ]
+   ],
+   "dur": 3.4,
+   "crops": [
+    [
+     350,
+     1740
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "te awa: māori, 'the river'.",
+    "te is the article: 'the'."
+   ],
+   "small": [
+    "like english, māori puts the article first:",
+    "te awa, the river. plural: ngā awa.",
+    "new zealand road signs are full of te,",
+    "so te + a word is a strong hint",
+    "you're in aotearoa. I missed it."
+   ]
+  }
+ ]
+}

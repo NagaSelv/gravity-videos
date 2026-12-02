@@ -1,0 +1,304 @@
+{
+ "raw": "/home/claude/d7g/raw.mp4",
+ "day": 7,
+ "label": "day 7 · gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning · score at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "thumb_t": 0.0,
+  "lines": [
+   "block two: best possible 270.",
+   "27 seconds. I found 30."
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.3,
+   "e": 3.5,
+   "cap": "block one: no word possible.|six days running.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 3.5,
+   "e": 31.0,
+   "cap": "block two. best: 270.|27 seconds on it.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.2,
+     "sweating"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 31.0,
+   "e": 34.0,
+   "cap": "coy. 30.|best was 270. missed by 240.",
+   "reacts": [
+    [
+     0.8,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 34.0,
+   "e": 55.0,
+   "cap": "block three. best: 60.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 55.0,
+   "e": 58.0,
+   "cap": "nee. 30.|best was 60.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 58.0,
+   "e": 60.8,
+   "cap": "block four. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 60.8,
+   "e": 63.0,
+   "cap": "her. 30. best possible.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 63.0,
+   "e": 79.2,
+   "cap": "block five. best: 120.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 79.2,
+   "e": 82.0,
+   "cap": "sit. 30.|best was 120. missed by 90.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 82.0,
+   "e": 105.8,
+   "cap": "block six. best: 90.|one more for the streak bonus.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.0,
+     "sweating"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 105.8,
+   "e": 108.8,
+   "cap": "wit and ben. chain ×2. 90.|best possible.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 108.8,
+   "e": 111.0,
+   "cap": "streak bonus. +300.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 111.0,
+   "e": 119.5,
+   "cap": "block seven: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 119.5,
+   "e": 128.8,
+   "cap": "block eight. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 128.8,
+   "e": 131.0,
+   "cap": "cue. 30. best possible.",
+   "reacts": [
+    [
+     0.5,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 131.0,
+   "e": 136.3,
+   "cap": "block nine. best: 60.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 136.3,
+   "e": 138.8,
+   "cap": "harp. 60. best possible.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 138.8,
+   "e": 160.8,
+   "cap": "last block. best: 30.|22 seconds looking.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 160.8,
+   "e": 163.0,
+   "cap": "nothing. 0.|best was 30.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 163.0,
+   "e": 166.5,
+   "cap": "600. try 1 of 3.|not a good run. 'new best for today.'",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.9,
+     "yawn"
+    ]
+   ],
+   "dur": 3.5,
+   "crops": [
+    [
+     360,
+     1310
+    ]
+   ],
+   "scale": 1.0
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "nee: French née, 'born'.",
+    "jane smith, née jones."
+   ],
+   "small": [
+    "the extra e marks it feminine;",
+    "a man would be né.",
+    "English kept that French gender ending",
+    "in only a handful of loans:",
+    "fiancé/fiancée, blond/blonde, né/née."
+   ]
+  }
+ ],
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210
+}

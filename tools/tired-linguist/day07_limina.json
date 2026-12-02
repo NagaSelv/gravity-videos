@@ -1,0 +1,40 @@
+{
+  "day": 7, "raw": "/home/claude/d7/raw.mp4",
+  "hook": {"dur": 1.5, "pose": "sweating", "pose_t": 0.4, "thumb_t": 0.0,
+           "lines": ["two minutes on guess four.", "then the diagram got weird."],
+           "aside": ["(yes, I made this game. and the diagram.)"]},
+  "aside": [],
+  "end_s": 2.5,
+  "diagrams": {
+    "D1": {"img": "/home/claude/d7/dgc_5.png", "h": 90},
+    "D2": {"img": "/home/claude/d7/dgc_17.png", "h": 112},
+    "D3": {"img": "/home/claude/d7/dgc_40.png", "h": 112},
+    "D4": {"img": "/home/claude/d7/dgc_162.png", "h": 120}
+  },
+  "pieces": [
+    {"s": 0.0,    "e": 3.0,    "cap": "opener: react.", "diag": "S0", "reacts": [[0.3, "focused"]]},
+    {"s": 3.0,    "e": 6.0,    "cap": "react: c before t.|r, e, a out.", "diag": "D1", "reacts": [[0.3, "hopeful"]]},
+    {"s": 6.0,    "e": 15.0,   "dur": 2.0, "cap": "pilot.", "diag": "D1", "reacts": [[0.2, "focused"]]},
+    {"s": 15.0,   "e": 18.0,   "cap": "pilot: o before t.|p, i, l out.", "diag": "D2", "reacts": [[0.3, "hopeful"]]},
+    {"s": 18.0,   "e": 35.5,   "dur": 3.5, "cap": "wo-? deleted.|stuck.", "diag": "D2", "reacts": [[0.2, "side-eye"], [2.2, "focused"]]},
+    {"s": 35.5,   "e": 39.0,   "cap": "stuck: c before u,|u before t. s, k out.", "diag": "D3", "reacts": [[0.3, "sitting up"]]},
+    {"s": 39.0,   "e": 152.0,  "dur": 6.0, "cap": "then I was stuck.|almost two minutes of nothing.", "diag": "D3", "reacts": [[0.2, "thinking"], [2.5, "sweating"], [4.8, "unimpressed"]]},
+    {"s": 152.0,  "e": 159.75, "dur": 2.5, "cap": "blown.", "diag": "D3", "reacts": [[0.2, "focused"]]},
+    {"s": 159.75, "e": 163.5,  "cap": "blown: o before n.|b, l, w out.", "diag": "D4", "reacts": [[0.3, "hopeful"], [2.3, "side-eye"]]},
+    {"s": 163.5,  "e": 167.5,  "dur": 3.0, "cap": "the diagram took a detour.|screenshot taken.", "diag": "D4", "reacts": [[0.2, "side-eye"]]},
+    {"s": 171.25, "e": 176.0,  "dur": 3.0, "cap": "two guesses left.", "diag": "D4", "reacts": [[0.2, "thinking"], [1.8, "focused"]]},
+    {"s": 176.0,  "e": 181.8,  "cap": "count. five guesses.|'steady and methodical.' streak: 3.", "diag": "D4", "reacts": [[0.1, "jumping"], [3.4, "yawn"]]}
+  ],
+  "cards": [
+    {"dur": 3.5, "img": "/home/claude/d7/dgc_162.png", "label": "order so far, after guess four",
+     "top": ["the wild one."],
+     "bottom": ["o points at n,", "then the long way round to t."]}
+  ],
+  "notes": [
+    {"dur": 5.5,
+     "big": ["guessed stuck.", "then got very stuck."],
+     "small": ["'very' goes with adjectives, not verbs:", "I'm very stuck, but not *it very stuck.",
+               "so this stuck is an adjective made", "from a participle: an adjectival passive.",
+               "the verb kind takes an agent: stuck up by kim."]}
+  ]
+}

@@ -1,0 +1,218 @@
+{
+ "raw": "/home/claude/d7w/raw.mp4",
+ "day": 7,
+ "label": "day 7 · wordle",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1760
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "card": {
+  "name": "wordle",
+  "sub": "#1992",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "side-eye",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "five guesses to find the shape.",
+   "the d had other plans."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 3.0,
+   "cap": "opener: react.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 3.0,
+   "e": 6.5,
+   "cap": "react: r in, wrong spot.|e, a, c, t out.",
+   "reacts": [
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 15.5,
+   "cap": "grout?",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 15.5,
+   "e": 19.0,
+   "cap": "grout: r and o in, wrong spots.|g, u, t out.",
+   "reacts": [
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 19.0,
+   "e": 44.0,
+   "cap": "nei-? mi-? migh-? deleted.|then mints.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 44.0,
+   "e": 48.0,
+   "cap": "mints: all grey.|nothing.",
+   "reacts": [
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 48.0,
+   "e": 79.5,
+   "cap": "pl-, plou-, proud? deleted.|then power.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 79.5,
+   "e": 83.5,
+   "cap": "power: o green, second.|r still in. p, w, e out.",
+   "reacts": [
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 83.5,
+   "e": 128.5,
+   "cap": "x as a placeholder again: xorxx.|then gourd.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.0,
+     "focused"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 128.5,
+   "e": 133.0,
+   "cap": "gourd: o green again.|r and d in, wrong spots.",
+   "reacts": [
+    [
+     2.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 133.0,
+   "e": 197.0,
+   "cap": "last guess. a minute of xord-.|xordy, xordh, xordy.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.0,
+     "sweating"
+    ]
+   ],
+   "dur": 5.0
+  },
+  {
+   "s": 197.0,
+   "e": 201.5,
+   "cap": "lordy: o, r, y green.|d yellow. again.",
+   "reacts": [
+    [
+     3.6,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 201.5,
+   "e": 207.5,
+   "cap": "dorky. the d went first.|8 played, 63%. streak 0.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     3.5,
+     "yawn"
+    ]
+   ],
+   "dur": 4.5
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "dorky: dork + -y.",
+    "american slang, 1960s on."
+   ],
+   "small": [
+    "dork started out as US slang",
+    "and spread from there.",
+    "the -y turns the noun into an adjective,",
+    "like moody or sporty.",
+    "my last guess, lordy, is an exclamation instead."
+   ]
+  }
+ ]
+}
