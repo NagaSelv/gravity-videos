@@ -54,6 +54,7 @@
       <div class="muted" id="when">Loading…</div>
     </div>
     <div>
+      <button id="exportCsv">Export CSV</button>
       <button id="refresh">Refresh now</button>
       <a class="btn" href="/app/">← Dashboard</a>
     </div>
@@ -131,7 +132,8 @@ function stateCell(p, platform, span) {
 }
 
 function render() {
-  const rows = data.rows.filter((r) => (brand === "All" || r.brand === brand) && matches(r));
+  const rows = visibleRows();
+  updateExportLabel();
   const c = COLS.find((x) => x.key === sort.key);
   rows.sort((a, b) => {
     const va = c.get(a), vb = c.get(b);
@@ -164,6 +166,41 @@ function render() {
   }).join("") : `<tr><td class="l muted" colspan="11">No videos match.</td></tr>`;
 }
 
+function visibleRows() {
+  return data ? data.rows.filter((r) => (brand === "All" || r.brand === brand) && matches(r)) : [];
+}
+
+function updateExportLabel() {
+  const filtered = brand !== "All" || query;
+  $("exportCsv").textContent = filtered ? `Export ${visibleRows().length} to CSV` : "Export CSV";
+}
+
+function exportCsv() {
+  if (!data) return;
+  const head = ["date", "title", "account", "post_file",
+    "youtube_status", "youtube_views", "youtube_likes", "youtube_comments", "youtube_url",
+    "instagram_status", "instagram_views", "instagram_reach", "instagram_likes", "instagram_comments", "instagram_saves", "instagram_shares", "instagram_url"];
+  const rows = visibleRows().map((r) => {
+    const y = r.youtube || {}, i = r.instagram || {};
+    return [r.date || "", r.title, r.brand, r.file,
+      r.youtube ? y.state || "" : "", y.views, y.likes, y.comments, y.url,
+      r.instagram ? i.state || "" : "", i.views, i.reach, i.likes, i.comments, i.saved, i.shares, i.url];
+  });
+  const q = (v) => {
+    const t = v == null ? "" : String(v);
+    return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
+  };
+  const csv = "\ufeff" + [head, ...rows].map((row) => row.map(q).join(",")).join("\r\n") + "\r\n";
+  const stamp = new Date(data.fetchedAt).toISOString().slice(0, 10);
+  const suffix = [brand !== "All" ? brand : "", query].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  a.download = `poster-stats-${stamp}${suffix ? "-" + suffix : ""}.csv`;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
 function renderChips() {
   const brands = ["All", ...new Set(data.rows.map((r) => r.brand))];
   $("chips").innerHTML = brands.map((b) => `<button class="chip ${b === brand ? "on" : ""}" data-b="${esc(b)}">${esc(b)}</button>`).join("");
@@ -194,6 +231,7 @@ $("cols").addEventListener("click", (e) => {
 });
 $("chips").addEventListener("click", (e) => { const b = e.target.dataset.b; if (b) { brand = b; renderChips(); render(); } });
 $("refresh").addEventListener("click", () => load(true));
+$("exportCsv").addEventListener("click", exportCsv);
 $("q").value = query;
 $("clearQ").classList.toggle("hidden", !query);
 $("q").addEventListener("input", () => {
