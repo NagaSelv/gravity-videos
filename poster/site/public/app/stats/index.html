@@ -16,7 +16,11 @@
   a{color:var(--accent)}
   .muted{color:var(--muted);font-size:.9rem}
   button,.btn{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 13px;cursor:pointer;text-decoration:none;display:inline-block}
-  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .search{position:relative;flex:1;min-width:200px;max-width:320px;margin-left:auto}
+  .search input{font:inherit;width:100%;padding:7px 30px 7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+  .search button{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:none;background:none;padding:2px 8px;color:var(--muted)}
   .chip{border-radius:99px;padding:5px 12px;font-size:.9rem}
   .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
   .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
@@ -56,7 +60,13 @@
   </header>
 
   <div id="notes"></div>
-  <div class="chips" id="chips"></div>
+  <div class="filters">
+    <div class="chips" id="chips"></div>
+    <div class="search">
+      <input id="q" type="search" placeholder="Filter by keyword, e.g. krillion" autocomplete="off" aria-label="Filter by keyword">
+      <button id="clearQ" class="hidden" aria-label="Clear">✕</button>
+    </div>
+  </div>
   <div class="totals" id="totals"></div>
 
   <div class="wrap">
@@ -95,6 +105,12 @@ const COLS = [
   { key: "igsh", label: "Shares", get: (r) => r.instagram?.shares },
 ];
 let data = null, sort = { key: "date", asc: false }, brand = "All";
+let query = new URLSearchParams(location.search).get("q") || "";
+const matches = (r) => {
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+  const hay = `${r.title} ${r.file}`.toLowerCase();
+  return words.every((w) => hay.includes(w));
+};
 
 function brandOf(r) {
   const s = `${r.youtube?.channel || ""} ${r.instagram?.account || ""}`.toLowerCase();
@@ -115,7 +131,7 @@ function stateCell(p, platform, span) {
 }
 
 function render() {
-  const rows = data.rows.filter((r) => brand === "All" || r.brand === brand);
+  const rows = data.rows.filter((r) => (brand === "All" || r.brand === brand) && matches(r));
   const c = COLS.find((x) => x.key === sort.key);
   rows.sort((a, b) => {
     const va = c.get(a), vb = c.get(b);
@@ -145,7 +161,7 @@ function render() {
       : ig.state === "deleted" || ig.state === "error" ? stateCell(ig, "instagram", 5)
       : [ig.views, ig.likes, ig.comments, ig.saved, ig.shares].map((v, i) => cell("instagram", i === 0 && ig.url ? `<a href="${esc(ig.url)}" target="_blank">${num(v) || "·"}</a>` : num(v), i === 0)).join("");
     return `<tr><td class="l">${fmtDate(r.date)}</td><td class="l title" title="${esc(r.title)}">${esc(r.title)}</td><td class="l muted">${esc(r.brand)}</td>${ytCells}${igCells}</tr>`;
-  }).join("") : `<tr><td class="l muted" colspan="11">No videos for this account yet.</td></tr>`;
+  }).join("") : `<tr><td class="l muted" colspan="11">No videos match.</td></tr>`;
 }
 
 function renderChips() {
@@ -178,6 +194,17 @@ $("cols").addEventListener("click", (e) => {
 });
 $("chips").addEventListener("click", (e) => { const b = e.target.dataset.b; if (b) { brand = b; renderChips(); render(); } });
 $("refresh").addEventListener("click", () => load(true));
+$("q").value = query;
+$("clearQ").classList.toggle("hidden", !query);
+$("q").addEventListener("input", () => {
+  query = $("q").value.trim();
+  $("clearQ").classList.toggle("hidden", !query);
+  const u = new URL(location.href);
+  query ? u.searchParams.set("q", query) : u.searchParams.delete("q");
+  history.replaceState(null, "", u);
+  if (data) render();
+});
+$("clearQ").addEventListener("click", () => { $("q").value = ""; $("q").dispatchEvent(new Event("input")); $("q").focus(); });
 load(false);
 </script>
 </body>
