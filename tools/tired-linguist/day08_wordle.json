@@ -1,0 +1,172 @@
+{
+ "raw": "/home/claude/d8w/raw.mp4",
+ "day": 8,
+ "label": "day 8 · wordle",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1760
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "card": {
+  "name": "wordle",
+  "sub": "#1993",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "thinking",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "a d with nowhere to go.",
+   "then phonotactics stepped in."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 5.8,
+   "cap": "opener: cloud.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 5.8,
+   "e": 9.0,
+   "cap": "cloud: d in, wrong spot.|c, l, o, u out.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "dur": 2.2
+  },
+  {
+   "s": 9.0,
+   "e": 13.5,
+   "cap": "dream.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 13.5,
+   "e": 17.0,
+   "cap": "dream: a green, fourth.|d and r in. e, m out.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 17.0,
+   "e": 47.75,
+   "cap": "a long think. g-, gr-? deleted.|then ready.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ],
+    [
+     3.0,
+     "focused"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 47.75,
+   "e": 51.5,
+   "cap": "ready: r green, first.|a yellow too: there's a second a.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 51.5,
+   "e": 81.5,
+   "cap": "x as placeholders: r x d a x.|r-d can't start a word. so: r _ d a _.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.6,
+     "hopeful"
+    ]
+   ],
+   "dur": 4.5
+  },
+  {
+   "s": 81.5,
+   "e": 88.75,
+   "cap": "radae? deleted.|radar.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 88.75,
+   "e": 93.5,
+   "cap": "radar, in four. 'splendid.'|9 played, 67%. streak 1.",
+   "reacts": [
+    [
+     1.6,
+     "jumping"
+    ],
+    [
+     4.2,
+     "yawn"
+    ]
+   ],
+   "dur": 4.5
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "radar: an acronym",
+    "that forgot it was one."
+   ],
+   "small": [
+    "ra(dio) d(etection) a(nd) r(anging),",
+    "coined by the US Navy in 1940.",
+    "now an ordinary lower-case noun,",
+    "like laser, scuba and sonar.",
+    "(and it reads the same both ways.)"
+   ]
+  }
+ ]
+}

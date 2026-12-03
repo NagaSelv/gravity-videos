@@ -1,0 +1,163 @@
+{
+ "day": 8,
+ "raw": "/home/claude/d8/raw.mp4",
+ "hook": {
+  "dur": 1.5,
+  "pose": "thinking",
+  "pose_t": 0.4,
+  "thumb_t": 0.0,
+  "lines": [
+   "one word typed and deleted.",
+   "then the diagram branched."
+  ],
+  "aside": [
+   "(yes, I made this game. still deleted a word.)"
+  ]
+ },
+ "aside": [],
+ "end_s": 2.5,
+ "diagrams": {
+  "D1": {
+   "img": "/home/claude/d8/dgc1.png",
+   "h": 90
+  },
+  "D2": {
+   "img": "/home/claude/d8/dgc2.png",
+   "h": 90
+  },
+  "D3": {
+   "img": "/home/claude/d8/dgc3.png",
+   "h": 120
+  }
+ },
+ "pieces": [
+  {
+   "s": 1.5,
+   "e": 4.75,
+   "cap": "opener: cloud.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.75,
+   "e": 8.5,
+   "cap": "cloud: o before u.|c, l, d out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 8.5,
+   "e": 13.25,
+   "cap": "bough.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.5
+  },
+  {
+   "s": 13.25,
+   "e": 17.0,
+   "cap": "bough: b before o, b before u,|o before u. g, h out.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 17.0,
+   "e": 27.0,
+   "cap": "bask? deleted.|baste.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ],
+    [
+     3.0,
+     "focused"
+    ]
+   ],
+   "dur": 4.0
+  },
+  {
+   "s": 27.0,
+   "e": 31.75,
+   "cap": "baste: a before b.|t after both. s, e out.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 31.75,
+   "e": 37.6,
+   "cap": "about. four guesses.|'nicely reasoned.' streak: 4.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.1,
+     "jumping"
+    ],
+    [
+     3.6,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "dur": 3.5,
+   "img": "/home/claude/d8/dgc3.png",
+   "label": "order so far, before the last guess",
+   "top": [
+    "it branched."
+   ],
+   "bottom": [
+    "a, b, then o and t split off.",
+    "u comes after o."
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "about: the a is a schwa,",
+    "/ə/, the 'uh' of weak syllables."
+   ],
+   "small": [
+    "schwa is the most common vowel sound in english,",
+    "and any vowel letter can spell it:",
+    "about, taken, pencil, lemon, circus.",
+    "(the name comes from hebrew shva.)"
+   ]
+  }
+ ]
+}

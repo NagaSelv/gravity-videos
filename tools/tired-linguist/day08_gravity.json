@@ -1,0 +1,284 @@
+{
+ "raw": "/home/claude/d8g/raw.mp4",
+ "day": 8,
+ "label": "day 8 · gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning · score at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "sweating",
+  "pose_t": 1.2,
+  "thumb_t": 0.0,
+  "lines": [
+   "block three: worth 30.",
+   "a single word. I missed it."
+  ],
+  "aside": [
+   "(yes, I made this game. still missed it.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0.3,
+   "e": 2.5,
+   "cap": "block one: no word possible.|seven days running.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 2.5,
+   "e": 5.5,
+   "cap": "block two. best: 120.|monk. 60.",
+   "reacts": [
+    [
+     0.9,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 5.5,
+   "e": 23.0,
+   "cap": "block three. best: 30.|one word. 17 seconds looking.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.0,
+     "sweating"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 23.0,
+   "e": 25.5,
+   "cap": "dropped it. nothing.|missed that single word.",
+   "reacts": [
+    [
+     0.5,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 25.5,
+   "e": 33.3,
+   "cap": "block four. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 33.3,
+   "e": 36.0,
+   "cap": "hey. 30. best possible.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 36.0,
+   "e": 61.3,
+   "cap": "block five. best: 180.|25 seconds on it.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     2.0,
+     "sweating"
+    ]
+   ],
+   "dur": 3.5
+  },
+  {
+   "s": 61.3,
+   "e": 64.0,
+   "cap": "aid. 30.|best was 180. missed by 150.",
+   "reacts": [
+    [
+     0.7,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 64.0,
+   "e": 67.3,
+   "cap": "block six. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 67.3,
+   "e": 71.0,
+   "cap": "sit. 30. best possible.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 71.0,
+   "e": 73.3,
+   "cap": "block seven. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.2
+  },
+  {
+   "s": 73.3,
+   "e": 77.0,
+   "cap": "tar. 30. best possible.|one more for the streak bonus.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 77.0,
+   "e": 81.3,
+   "cap": "block eight. best: 120.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 81.3,
+   "e": 85.5,
+   "cap": "tis. 30, not 120.|but the streak held: +300.",
+   "reacts": [
+    [
+     0.5,
+     "unimpressed"
+    ],
+    [
+     2.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 85.5,
+   "e": 95.0,
+   "cap": "block nine: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 95.0,
+   "e": 97.3,
+   "cap": "last block. best: 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 97.3,
+   "e": 100.0,
+   "cap": "moo. 30. best possible.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 100.0,
+   "e": 105.0,
+   "cap": "540. try 1 of 3.|'new best for today.'",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.9,
+     "yawn"
+    ]
+   ],
+   "dur": 3.5,
+   "crops": [
+    [
+     360,
+     1310
+    ]
+   ],
+   "scale": 1.0
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "monk: from greek monachos,",
+    "'solitary', from monos 'alone'."
+   ],
+   "small": [
+    "same root as monologue, monotone, monopoly.",
+    "a monk was, to begin with,",
+    "the one who lives alone.",
+    "(it came into old english as munuc.)"
+   ]
+  }
+ ],
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210
+}

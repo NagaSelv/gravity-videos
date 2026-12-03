@@ -1,0 +1,129 @@
+{
+ "raw": "/home/claude/d8o/raw.mp4",
+ "day": 8,
+ "label": "day 8 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "sitting up",
+  "pose_t": 0.9,
+  "thumb_t": 0.0,
+  "lines": [
+   "five words from one drop.",
+   "no letter used twice."
+  ],
+  "aside": [
+   "(yes, I made this game too.)"
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 24.0,
+   "cap": "guess 1. the plan: as many words|as possible, no letter used twice.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     3.0,
+     "thinking"
+    ],
+    [
+     5.0,
+     "focused"
+    ]
+   ],
+   "dur": 7.0
+  },
+  {
+   "s": 24.0,
+   "e": 28,
+   "cap": "five words:|nope, cook, den, ere, loo.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 28,
+   "e": 34,
+   "cap": "o and k docked. two os.|l-o-o-k, with e and r orbiting.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     2.8,
+     "sitting up"
+    ]
+   ],
+   "dur": 4.5
+  },
+  {
+   "s": 34,
+   "e": 55,
+   "cap": "guess 2. two letters left:|e and r, in some order.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     3.5,
+     "focused"
+    ]
+   ],
+   "dur": 7.0
+  },
+  {
+   "s": 55,
+   "e": 62.6,
+   "cap": "looker. two guesses, three stars.|the plan worked.",
+   "reacts": [
+    [
+     0.2,
+     "jumping"
+    ],
+    [
+     3.6,
+     "yawn"
+    ]
+   ],
+   "dur": 6.0
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "looker: not 'one who looks'.",
+    "it's someone worth looking at."
+   ],
+   "small": [
+    "-er usually marks the doer:",
+    "teacher, baker, onlooker.",
+    "looker flips it to the one being looked at,",
+    "like keeper, 'one worth keeping'."
+   ]
+  }
+ ]
+}

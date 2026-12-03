@@ -1,0 +1,292 @@
+{
+ "raw": "/home/claude/d8k/raw.mp4",
+ "day": 8,
+ "label": "day 8 · krillion",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   1335
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "card": {
+  "name": "krillion",
+  "sub": "dive #141",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "thumb_t": 0.0,
+  "lines": [
+   "seven prompts. one deep cut.",
+   "and an answer only locals know."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 0,
+   "e": 4,
+   "cap": "a supermarket chain.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 4,
+   "e": 9.5,
+   "cap": "ntuc... then just fairprice.",
+   "dur": 1.6
+  },
+  {
+   "s": 9.5,
+   "e": 14,
+   "cap": "fairprice. rare.|local knowledge, still working.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 15,
+   "e": 24,
+   "cap": "a tv show that first aired|between 2000 and 2009.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 24,
+   "e": 32,
+   "cap": "breaking bad.",
+   "dur": 1.2
+  },
+  {
+   "s": 32,
+   "e": 36,
+   "cap": "breaking bad. plankton.|the answer everyone blurts out.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 37,
+   "e": 40,
+   "cap": "a desert animal.|polar deserts don't count.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 40,
+   "e": 43,
+   "cap": "fox.",
+   "dur": 1.0
+  },
+  {
+   "s": 43,
+   "e": 47,
+   "cap": "fox. schooler.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 47.5,
+   "e": 51,
+   "cap": "something printed on a receipt.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.5
+  },
+  {
+   "s": 51,
+   "e": 58,
+   "cap": "receipt id.|the game: 'fiscal receipt id'.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 58,
+   "e": 63,
+   "cap": "deep cut. 85.|true obscurity.",
+   "reacts": [
+    [
+     0.2,
+     "jumping"
+    ]
+   ],
+   "dur": 1.9
+  },
+  {
+   "s": 64,
+   "e": 73,
+   "cap": "an artist featured by drake,|taylor swift, bieber or bad bunny.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 73,
+   "e": 78,
+   "cap": "dua lipa.",
+   "dur": 1.2
+  },
+  {
+   "s": 78,
+   "e": 83,
+   "cap": "dua lipa. rare.",
+   "reacts": [
+    [
+     0.2,
+     "sitting up"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 84,
+   "e": 93,
+   "cap": "a city not on an island,|with a beach.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 93,
+   "e": 106.5,
+   "cap": "martha's vineyard: no echo.|it's an island. then cabo.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.8,
+     "focused"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     245,
+     1225
+    ]
+   ],
+   "scale": 1.0
+  },
+  {
+   "s": 110,
+   "e": 115,
+   "cap": "cabo san lucas. schooler.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 116,
+   "e": 131.5,
+   "cap": "a device ending|in -meter or -scope.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 131.5,
+   "e": 135.5,
+   "cap": "pedometer. schooler.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.7
+  },
+  {
+   "s": 136,
+   "e": 146,
+   "cap": "305. better than 36%.|local answers: still working.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.6,
+     "yawn"
+    ]
+   ],
+   "dur": 4.5
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "singapore says 'NTUC'",
+    "and means the supermarket."
+   ],
+   "small": [
+    "NTUC is the National Trades Union Congress;",
+    "fairprice is the co-op it runs.",
+    "naming a thing after something tied to it",
+    "is metonymy, like 'the crown' for the monarch.",
+    "(I typed ntuc first. the game wanted fairprice.)"
+   ]
+  }
+ ]
+}

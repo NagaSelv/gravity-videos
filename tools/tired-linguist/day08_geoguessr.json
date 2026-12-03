@@ -1,0 +1,370 @@
+{
+ "raw": "/home/claude/d8geo/raw.mp4",
+ "day": 8,
+ "label": "day 8 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "hook": {
+  "dur": 1.5,
+  "pose": "falling over",
+  "pose_t": 1.0,
+  "thumb_t": 0.0,
+  "lines": [
+   "the bus had a name on it.",
+   "I went to mexico anyway."
+  ]
+ },
+ "end_s": 2.5,
+ "pieces": [
+  {
+   "s": 5.5,
+   "e": 24.0,
+   "cap": "round 1.|rain clouds, brick flats.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 24.0,
+   "e": 29.0,
+   "cap": "the bus says 'transmilenio'.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "s": 29.0,
+   "e": 46.0,
+   "cap": "more street. more buses.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 46.0,
+   "e": 56.0,
+   "cap": "I went mexico.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 56.0,
+   "e": 59.5,
+   "cap": "colombia. 308.|transmilenio is bogotá's bus system.",
+   "reacts": [
+    [
+     0.8,
+     "falling over"
+    ]
+   ],
+   "dur": 2.8,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 61.0,
+   "e": 94.0,
+   "cap": "round 2.|dust, shopfronts, motorbikes.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.2
+  },
+  {
+   "s": 94.0,
+   "e": 99.0,
+   "cap": "'bomet steel supplies'.|english on the signs.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 99.0,
+   "e": 107.0,
+   "cap": "I went niger.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 107.0,
+   "e": 110.0,
+   "cap": "kenya. 460.|right continent, at least.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 111.5,
+   "e": 121.0,
+   "cap": "round 3.|red dirt, a 'produce' sign.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.0
+  },
+  {
+   "s": 127.0,
+   "e": 144.0,
+   "cap": "a long, straight road.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8
+  },
+  {
+   "s": 144.0,
+   "e": 150.0,
+   "cap": "'graham andrews parklands'.|very australian.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 3.0
+  },
+  {
+   "s": 150.0,
+   "e": 154.0,
+   "cap": "western australia, then.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.6,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 154.0,
+   "e": 156.5,
+   "cap": "australia. 716.|right continent, wrong side of it.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 157.0,
+   "e": 180.0,
+   "cap": "round 4.|green fields, low walls, grey sky.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "dur": 2.2
+  },
+  {
+   "s": 180.0,
+   "e": 188.0,
+   "cap": "I went northern england.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 188.0,
+   "e": 191.5,
+   "cap": "ireland. 3,544.|one sea out.",
+   "reacts": [
+    [
+     0.8,
+     "unimpressed"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 191.5,
+   "e": 204.0,
+   "cap": "round 5. a 'winter location'.|a statue, a square, a big church.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "dur": 2.4
+  },
+  {
+   "s": 204.0,
+   "e": 213.5,
+   "cap": "I went kraków.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "dur": 1.8,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 213.5,
+   "e": 218.0,
+   "cap": "kraków. 4,879.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "dur": 2.6,
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 219.5,
+   "e": 225.7,
+   "cap": "9,907. second bronze.|right continent, mostly.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.9,
+     "yawn"
+    ]
+   ],
+   "dur": 3.4,
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "kraków: polish ó says 'oo',",
+    "so it's roughly 'krah-koof'."
+   ],
+   "small": [
+    "the final w is devoiced: v becomes f.",
+    "english used to say cracow, an exonym.",
+    "now the local name, the endonym, wins,",
+    "as with kyiv and mumbai."
+   ]
+  }
+ ]
+}
