@@ -141,10 +141,12 @@ def main(spec_path, out):
     global HDR
     sp = json.load(open(spec_path)); raw = sp['raw']
     wd = os.path.splitext(out)[0] + '_build'; os.makedirs(wd, exist_ok=True)
-    v2 = 'hook' in sp
+    co = sp.get('coldopen')
+    v2 = 'hook' in sp or bool(co)
     global MAXW
     if v2:
-        HDR = 530 if sp.get('header', 'v2') == 'v2' else 260; sp['open_s'] = sp['hook']['dur']
+        HDR = 530 if sp.get('header', 'v2') == 'v2' else 260
+        sp['open_s'] = co['dur'] + co['rewind'].get('dur', 0.6) if co else sp['hook']['dur']
         if HDR == 260:
             MAXW = W - 66 - 50   # mascot isn't in the header, so captions can use the full width
     def split_filter(crops, k, bg):
@@ -173,7 +175,29 @@ def main(spec_path, out):
              '-crf', '18', '-r', '30', f])
         return f, dur
 
-    if v2:
+    if co:
+        import coldopen, mascot
+        accent = tuple(sp.get('accent', NAVY))
+        rw = co['rewind']
+        (header_v2 if HDR == 530 else header)(sp['label'], '|'.join(rw.get('lines', ['rewind.', 'how I got here.'])),
+                                               f'{wd}/hdr_rw.png')
+        def game_fn(rawf):   # same layout as the pieces ('scaled' or 'split')
+            bg = Image.new('RGB', (W, H - HDR), tuple(int(sp.get('pad', '0x0A0A16')[i:i + 2], 16) for i in (2, 4, 6)))
+            if sp['layout'] == 'split':
+                k = sp.get('scale', 0.72); y = 0
+                for a, b in sp['crops']:
+                    g = rawf.crop((0, a, 1080, b)); g = g.resize((round(1080 * k), round((b - a) * k)), Image.LANCZOS)
+                    bg.paste(g, ((W - g.width) // 2, y)); y += g.height
+                return bg
+            y0 = sp.get('raw_y', 95); sh = 2400 - y0; sw = round(1080 * (H - HDR) / sh / 2) * 2
+            g = rawf.crop((0, y0, 1080, 2400)).resize((sw, H - HDR), Image.LANCZOS)
+            bg.paste(g, ((W - sw) // 2, 0)); return bg
+        parts = [(coldopen.render_coldopen(co, accent, f'{wd}/c_cold.mp4',
+                                           sp.get('thumb') if co.get('style') == 'thumb' else None), co['dur']),
+                 (coldopen.render_rewind(co, raw, 0, f'{wd}/hdr_rw.png', f'{wd}/c_rewind.mp4', header_h=HDR,
+                                         game_fn=game_fn, end_xy=sp.get('mascot_xy'),
+                                         end_size=sp.get('mascot_size')), rw.get('dur', 0.6))]
+    elif v2:
         parts = [hook_clip(sp['card'], sp['hook'], sp['day'], wd)]
     else:
         opening_card(sp['card'], sp['day'], f'{wd}/open.png')
@@ -193,21 +217,26 @@ def main(spec_path, out):
     for j, n in enumerate(sp.get('notes', [])):
         note_card(f'{wd}/note{j}.png', n['big'], n['small'])
         parts.append(still(f'{wd}/note{j}.png', n['dur'], f'c_note{j}'))
-    parts.append(still(ENDCARD, sp.get('end_s', 2.5), 'c_end'))
+    if sp.get('end_line'):
+        import coldopen
+        parts.append(still(coldopen.end_card(ENDCARD, sp['end_line'], f'{wd}/end.png'), sp.get('end_s', 2.5), 'c_end'))
+    else:
+        parts.append(still(ENDCARD, sp.get('end_s', 2.5), 'c_end'))
     with open(f'{wd}/list.txt', 'w') as fh:
         fh.writelines(f"file '{p[0]}'\n" for p in parts)
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/list.txt', '-c', 'copy',
          f'{wd}/silent.mp4'])
     if sp.get('mascot', True):
         import mascot
+        n_open = 2 if co else 1
         t, t0, events = sp.get('open_s', 3.0), None, []
-        for p in parts[1:]:
+        for p in parts[n_open:]:
             if len(p) == 4:
                 if t0 is None:
                     t0 = t; events.append((0.0, 'asleep'))
             t += p[1]
         t, t1, k = sp.get('open_s', 3.0), None, 0
-        for p in parts[1:]:
+        for p in parts[n_open:]:
             if len(p) == 4:
                 pc = sp['pieces'][k]; k += 1
                 if pc.get('react'):
@@ -224,7 +253,9 @@ def main(spec_path, out):
         else:
             mascot.render(events, t1 - t0, f'{wd}/mascot.mp4', size=220)
         mascot_fx = [(t0 + et, pz) for et, pz in events if pz in mascot.REACTIONS]
-        if v2:
+        if co:
+            mascot_fx = [(0.05, co['pose']), (co['dur'], 'rewind')] + mascot_fx
+        elif v2:
             mascot_fx = [(0.05, sp['hook']['pose'])] + mascot_fx
         mk = Image.new('L', (msz * 4, msz * 4), 0); ImageDraw.Draw(mk).ellipse((6, 6, msz * 4 - 6, msz * 4 - 6), fill=255)
         mk.resize((msz, msz), Image.LANCZOS).save(f'{wd}/mascot_mask.png')   # round, so no cream corners on dark
@@ -261,7 +292,10 @@ def main(spec_path, out):
     run(['ffmpeg', '-v', 'error', '-y', '-i', f'{wd}/silent.mp4', '-stream_loop', '-1', '-i', MUSIC_SRC, *inputs,
          '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
          '-shortest', '-movflags', '+faststart', out])
-    if v2:
+    if sp.get('thumb'):
+        import coldopen
+        coldopen.render_thumb(sp['thumb'], tuple(sp.get('accent', NAVY)), out.replace('.mp4', '_thumb.png'))
+    elif v2:
         run(['ffmpeg', '-v', 'error', '-y', '-ss', str(sp['hook'].get('thumb_t', 0.0)), '-i', f'{wd}/c_hook.mp4',
              '-frames:v', '1', out.replace('.mp4', '_thumb.png')])
     else:

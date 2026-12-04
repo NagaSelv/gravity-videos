@@ -387,6 +387,13 @@ def sfx_clip(pose):
         return 0.6 * _tone(700, 320, 0.14, 16)
     if pose == 'yawn':                # slow sigh
         return 0.3 * _tone(480, 230, 0.9, 2.5)
+    if pose == 'rewind':              # tape scrub: falling chirps over a little hiss (cold-open rewind)
+        out = np.zeros(int(0.65 * SR))
+        for k in range(7):
+            c = 0.35 * _tone(1500 - 120 * k, 900 - 80 * k, 0.06, 30); i0 = int(k * 0.08 * SR)
+            out[i0:i0 + len(c)] += c
+        n = len(out); out += np.random.default_rng(2).normal(0, 0.05, n) * np.minimum(1, np.arange(n)[::-1] / (0.1 * SR))
+        return out
     return np.zeros(1)
 
 

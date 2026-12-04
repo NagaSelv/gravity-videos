@@ -1,0 +1,289 @@
+{
+ "day": 9,
+ "raw": "/home/claude/d9/raw.mp4",
+ "raw_y": 700,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "label": "day 9 \u00b7 limina #40",
+  "lines": [
+   "four found.",
+   "one to go.",
+   "what's the word?"
+  ],
+  "panel": {
+   "img": "/home/claude/d9/dg3.png",
+   "label": "order so far \u00b7 two guesses left",
+   "w": 820
+  },
+  "sub": [
+   "not in it: a b c d e g n o p u"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 81.5,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ]
+  },
+  "style": "thumb",
+  "ask_y": 1150
+ },
+ "thumb": {
+  "img": "/home/claude/d9/f_80.5.png",
+  "crop": [
+   0,
+   700,
+   1080,
+   2040
+  ],
+  "tag": "day 9 \u00b7 limina",
+  "words": [
+   "what's",
+   "the word?"
+  ],
+  "words_y": 250,
+  "panel": {
+   "img": "/home/claude/d9/dg3.png",
+   "w": 700,
+   "y": 690
+  },
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 360,
+  "mascot_xy": [
+   680,
+   1320
+  ]
+ },
+ "aside": [],
+ "end_s": 2.5,
+ "end_line": "day 10 tomorrow: a weekend puzzle.",
+ "diagrams": {
+  "D1": {
+   "img": "/home/claude/d9/dg1.png",
+   "h": 90
+  },
+  "D2": {
+   "img": "/home/claude/d9/dg2.png",
+   "h": 120
+  },
+  "D3": {
+   "img": "/home/claude/d9/dg3.png",
+   "h": 120
+  }
+ },
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 4.4,
+   "dur": 2.0,
+   "cap": "opener: react.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.4,
+   "e": 7.0,
+   "dur": 2.2,
+   "cap": "react: r before t.|e, a, c out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 7.0,
+   "e": 9.25,
+   "dur": 1.3,
+   "cap": "rouds.",
+   "diag": "D1"
+  },
+  {
+   "s": 9.25,
+   "e": 11.75,
+   "dur": 1.7,
+   "cap": "rouds: not in the word list.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.1,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 11.75,
+   "e": 13.8,
+   "dur": 1.3,
+   "cap": "round.",
+   "diag": "D1"
+  },
+  {
+   "s": 13.8,
+   "e": 16.0,
+   "dur": 1.8,
+   "cap": "round: nothing new.|o, u, n, d out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 16.0,
+   "e": 30.3,
+   "dur": 3.0,
+   "cap": "spite.|(the e was already out.)",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 30.3,
+   "e": 33.0,
+   "dur": 2.6,
+   "cap": "spite: i before s,|and both before t.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 33.0,
+   "e": 61.5,
+   "dur": 2.2,
+   "cap": "guess four. three left.|a long stare.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 61.5,
+   "e": 66.5,
+   "dur": 2.0,
+   "cap": "grim? four letters.|deleted.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 66.5,
+   "e": 79.0,
+   "dur": 2.4,
+   "cap": "bring.|(49 seconds on guess four.)",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 79.0,
+   "e": 81.5,
+   "dur": 2.4,
+   "cap": "bring: i before r.|b, n, g out.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 81.5,
+   "e": 83.0,
+   "dur": 2.0,
+   "cap": "this is where I asked you.|two guesses left.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 83.0,
+   "e": 85.4,
+   "dur": 2.4,
+   "cap": "last chance to guess.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 85.4,
+   "e": 89.6,
+   "dur": 4.2,
+   "cap": "first. five guesses.|'steady and methodical.' streak: 5.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.1,
+     "jumping"
+    ],
+    [
+     3.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.0,
+   "big": [
+    "first is a superlative.",
+    "the most 'fore'."
+   ],
+   "small": [
+    "old english fyrst meant 'foremost': fore + -est.",
+    "last is one too: old english latost, 'latest'.",
+    "(fitting, for a game about order.)"
+   ]
+  }
+ ]
+}

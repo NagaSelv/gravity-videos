@@ -248,17 +248,22 @@ def run(cmd):
 def main(spec_path, out_path):
     global DAY, RAW, OUT
     spec = json.load(open(spec_path))
-    DAY = spec.get('day', DAY); RAW = spec.get('raw', RAW)
+    global RAW_Y
+    DAY = spec.get('day', DAY); RAW = spec.get('raw', RAW); RAW_Y = spec.get('raw_y', RAW_Y)
     OUT = os.path.splitext(out_path)[0] + '_build'; os.makedirs(OUT, exist_ok=True)
     for k, d in spec.get('diagrams', {}).items():
         im = Image.open(d['img']).convert('RGB')
         im = recolour_bg(im, STRIP)
         h = d.get('h', 170); im = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
         STATES[k] = im
-    if 'hook' not in spec:
+    co = spec.get('coldopen')
+    accent = tuple(spec.get('accent', NAVY))
+    if 'hook' not in spec and not co:
         opening_card(f'{OUT}/open.png', spec['aside'])
     if 'hook' in spec:
         spec['open_s'] = spec['hook']['dur']
+    if co:
+        spec['open_s'] = co['dur'] + co['rewind'].get('dur', 0.6)
     hdr = {}
     for i, p in enumerate(spec['pieces']):
         key = (p['cap'], p['diag'])
@@ -286,7 +291,13 @@ def main(spec_path, out_path):
              '-vf', 'scale=1080:1920,setsar=1,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast',
              '-crf', '18', '-r', '30', f])
         return f
-    if 'hook' in spec:
+    if co:
+        import coldopen
+        header('|'.join(co['rewind'].get('lines', ['rewind.', 'how I got here.'])), co['rewind'].get('diag', 'S0'),
+               f'{OUT}/hdr_rw.png')
+        files = [coldopen.render_coldopen(co, accent, f'{OUT}/c_cold.mp4', spec.get('thumb') if co.get('style') == 'thumb' else None),
+                 coldopen.render_rewind(co, RAW, RAW_Y, f'{OUT}/hdr_rw.png', f'{OUT}/c_rewind.mp4')] + seg_files
+    elif 'hook' in spec:
         spec['open_s'] = spec['hook']['dur']
         files = [hook_clip(spec['hook'], f'{OUT}/c_hook.mp4')] + seg_files
     else:
@@ -308,7 +319,11 @@ def main(spec_path, out_path):
     for j, n in enumerate(spec['notes']):
         note_card(f'{OUT}/note{j}.png', n['big'], n['small'])
         files.append(still(f'{OUT}/note{j}.png', n['dur'], f'c_note{j}'))
-    files.append(still(ENDCARD, spec['end_s'], 'c_end'))
+    if spec.get('end_line'):
+        import coldopen
+        files.append(still(coldopen.end_card(ENDCARD, spec['end_line'], f'{OUT}/end.png'), spec['end_s'], 'c_end'))
+    else:
+        files.append(still(ENDCARD, spec['end_s'], 'c_end'))
     with open(f'{OUT}/list.txt', 'w') as fh:
         fh.writelines(f"file '{f}'\n" for f in files)
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/list.txt',
@@ -319,6 +334,8 @@ def main(spec_path, out_path):
         sfx_events = mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT)
         if spec.get('hook', {}).get('sfx', True) and 'hook' in spec:
             sfx_events = [(0.05, spec['hook']['pose'])] + sfx_events
+        if co:
+            sfx_events = [(0.05, co['pose']), (co['dur'], 'rewind')] + sfx_events
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of',
                                 'csv=p=0', f'{OUT}/silent.mp4'], capture_output=True, text=True).stdout)
     sfx = []
@@ -334,7 +351,10 @@ def main(spec_path, out_path):
          '-movflags', '+faststart', out_path])
     # thumbnail = first frame (the hook card, mascot mid-reaction) or the old opening card
     thumb = out_path.replace('.mp4', '_thumb.png')
-    if 'hook' in spec:
+    if 'thumb' in spec:
+        import coldopen
+        coldopen.render_thumb(spec['thumb'], accent, thumb)
+    elif 'hook' in spec:
         run(['ffmpeg', '-v', 'error', '-y', '-ss', str(spec['hook'].get('thumb_t', 0.0)), '-i', f'{OUT}/c_hook.mp4',
              '-frames:v', '1', thumb])
     else:

@@ -1,0 +1,388 @@
+{
+ "raw": "/home/claude/d9k/raw.mp4",
+ "day": 9,
+ "label": "day 9 · krillion dive #142",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   1200
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #142",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "focused",
+  "pose_t": 0.6,
+  "ask_y": 1090,
+  "sub": [
+   "the obvious answer sinks least. 25 seconds."
+  ],
+  "ask": "comment yours. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 58.5,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d9k/k58.png",
+  "crops": [
+   [
+    720,
+    1260,
+    150
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 9 · krillion",
+  "words": [
+   "rare or",
+   "plankton?"
+  ],
+  "words_y": 760,
+  "words_size": 120,
+  "pose": "focused",
+  "pose_t": 0.6,
+  "mascot_size": 300,
+  "mascot_xy": [
+   760,
+   1370
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "what was your -ball?",
+ "pieces": [
+  {
+   "s": 2.0,
+   "e": 4.5,
+   "dur": 1.6,
+   "cap": "prompt 1: a country|with an l in its name.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 4.5,
+   "e": 14.6,
+   "dur": 2.2,
+   "cap": "fallland? deleted. falklands:|'no echo. try again.'",
+   "reacts": [
+    [
+     1.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 14.6,
+   "e": 23.2,
+   "dur": 1.8,
+   "cap": "belgium.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 23.2,
+   "e": 27.5,
+   "dur": 2.0,
+   "cap": "belgium: schooler. 30.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 27.5,
+   "e": 30.5,
+   "dur": 1.5,
+   "cap": "prompt 2: a bank where you|can open a personal account.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 30.5,
+   "e": 34.5,
+   "dur": 1.5,
+   "cap": "dbs.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 34.5,
+   "e": 39.0,
+   "dur": 2.2,
+   "cap": "dbs bank: rare. 60.|a singapore bank.",
+   "reacts": [
+    [
+     0.9,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 39.0,
+   "e": 43.0,
+   "dur": 1.5,
+   "cap": "prompt 3: a cookie,|biscuit or cracker brand.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 43.0,
+   "e": 52.8,
+   "dur": 1.8,
+   "cap": "tim tam.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 52.8,
+   "e": 56.0,
+   "dur": 1.8,
+   "cap": "tim tam: schooler. 30.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 56.0,
+   "e": 60.0,
+   "dur": 2.0,
+   "cap": "this is where I asked you.|a one-word sport ending in -ball.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 60.0,
+   "e": 70.0,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 70.0,
+   "e": 72.8,
+   "dur": 1.4,
+   "cap": "captainball.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 72.8,
+   "e": 78.0,
+   "dur": 2.6,
+   "cap": "captainball: rare. 60.|a schoolyard game in singapore and malaysia.",
+   "reacts": [
+    [
+     1.0,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 78.0,
+   "e": 82.0,
+   "dur": 1.6,
+   "cap": "prompt 5: an actor from friends,|the office, stranger things...",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 82.0,
+   "e": 94.0,
+   "dur": 1.8,
+   "cap": "brad pitt, with 13 seconds left.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 94.0,
+   "e": 99.0,
+   "dur": 2.2,
+   "cap": "brad pitt: rare. 60.|(he was in one episode of friends.)",
+   "reacts": [
+    [
+     1.0,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 99.0,
+   "e": 103.0,
+   "dur": 1.6,
+   "cap": "prompt 6: someone who campaigned|to lead a country that exists today.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 103.0,
+   "e": 118.3,
+   "dur": 1.8,
+   "cap": "hoover.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 118.3,
+   "e": 123.0,
+   "dur": 2.2,
+   "cap": "the game says herbert hoover.|rare. 60.",
+   "reacts": [
+    [
+     1.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 123.0,
+   "e": 127.0,
+   "dur": 1.6,
+   "cap": "last prompt: a dinosaur, or an animal|from the age of dinosaurs.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 127.0,
+   "e": 138.5,
+   "dur": 1.6,
+   "cap": "crocodile.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 138.5,
+   "e": 142.0,
+   "dur": 1.8,
+   "cap": "crocodile: schooler. 30.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 142.0,
+   "e": 150.6,
+   "dur": 4.0,
+   "cap": "330. better than 54% of today's players.|a mixed bag: four rares, three schoolers.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ],
+    [
+     2.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "cookie, biscuit or cracker:",
+    "the prompt hedges its dialects."
+   ],
+   "small": [
+    "a us cookie is a uk biscuit.",
+    "a us biscuit is closer to a uk scone.",
+    "tim tams are australian: there, a biscuit.",
+    "(the prompt covered every english.)"
+   ]
+  }
+ ]
+}

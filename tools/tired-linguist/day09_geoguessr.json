@@ -1,0 +1,462 @@
+{
+ "raw": "/home/claude/d9x/raw.mp4",
+ "day": 9,
+ "label": "day 9 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "ask_y": 1360,
+  "sub": [
+   "you won't believe where I went."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 13.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d9x/k13.png",
+  "crops": [
+   [
+    700,
+    1400,
+    140,
+    1.3
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 9 · geoguessr",
+  "words": [
+   "one sign.",
+   "which country?"
+  ],
+  "words_y": 1080,
+  "words_size": 104,
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 300,
+  "mascot_xy": [
+   770,
+   1370
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "would you have read it right?",
+ "pieces": [
+  {
+   "s": 6.0,
+   "e": 11.0,
+   "dur": 1.6,
+   "cap": "round 1.|white flats, balconies.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 11.0,
+   "e": 15.0,
+   "dur": 3.0,
+   "cap": "a road sign: karditsa.|in two scripts.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 15.0,
+   "e": 29.5,
+   "dur": 1.4,
+   "cap": "a shop sign, all capitals.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 29.5,
+   "e": 37.8,
+   "dur": 1.5,
+   "cap": "I went russia.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 37.8,
+   "e": 41.0,
+   "dur": 2.6,
+   "cap": "greece. 1,393.|obviously greek, not russian.",
+   "reacts": [
+    [
+     0.5,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 41.5,
+   "e": 45.5,
+   "dur": 1.4,
+   "cap": "round 2.|palms, red earth.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 45.5,
+   "e": 49.0,
+   "dur": 3.0,
+   "cap": "a police station sign:|three scripts, one of them english.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     350,
+     1740
+    ]
+   ]
+  },
+  {
+   "s": 49.0,
+   "e": 78.0,
+   "dur": 1.2,
+   "cap": "tuk-tuks too.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 78.0,
+   "e": 89.2,
+   "dur": 1.4,
+   "cap": "I went sri lanka.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 89.2,
+   "e": 92.5,
+   "dur": 2.4,
+   "cap": "sri lanka. 4,097.|karandeniya, the sign said.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 93.0,
+   "e": 103.2,
+   "dur": 1.4,
+   "cap": "round 3.|a shop wall: 'manoel...'",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 112.5,
+   "e": 117.0,
+   "dur": 3.0,
+   "cap": "'minimercado. o ponto certo|da economia.' portuguese.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 117.0,
+   "e": 129.5,
+   "dur": 1.0,
+   "cap": "more street.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 129.5,
+   "e": 135.2,
+   "dur": 1.4,
+   "cap": "I went brazil, the west.",
+   "reacts": [
+    [
+     0.4,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 135.2,
+   "e": 138.5,
+   "dur": 2.4,
+   "cap": "brazil. 2,763.|right country, wrong side.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 139.0,
+   "e": 141.0,
+   "dur": 1.2,
+   "cap": "round 4.|desert road, acacias.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 141.0,
+   "e": 149.5,
+   "dur": 3.0,
+   "cap": "flags on the lamp posts:|red, green, white, black.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 149.5,
+   "e": 156.4,
+   "dur": 1.4,
+   "cap": "I went iran, near tehran.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 156.4,
+   "e": 159.5,
+   "dur": 2.4,
+   "cap": "uae. 2,289.|the flags were the answer.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 161.0,
+   "e": 167.5,
+   "dur": 1.6,
+   "cap": "round 5: a winter location.|timber-framed houses.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 167.5,
+   "e": 175.0,
+   "dur": 3.2,
+   "cap": "german signs: 'haus zur schmiede',|'gasthaus adler'.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 175.0,
+   "e": 186.2,
+   "dur": 1.4,
+   "cap": "I went germany.",
+   "reacts": [
+    [
+     0.4,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 186.2,
+   "e": 189.0,
+   "dur": 2.4,
+   "cap": "switzerland. 3,336.|german, but swiss.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 189.0,
+   "e": 195.0,
+   "dur": 3.0,
+   "cap": "13,878. third bronze.|best since day 6.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "greek or russian?",
+    "cyrillic grew out of greek."
+   ],
+   "small": [
+    "cyrillic was built around 900 ad, largely from",
+    "greek capitals, so Φ, Η, Ρ, Τ look alike in both.",
+    "greek tells: λ, σ, δ, ω. cyrillic tells: и, я, ж, ш.",
+    "the sign said Καρδίτσα: that δ and σ are greek."
+   ]
+  }
+ ]
+}

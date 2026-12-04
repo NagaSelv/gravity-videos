@@ -1,0 +1,226 @@
+{
+ "raw": "/home/claude/d9o/raw.mp4",
+ "day": 9,
+ "label": "day 9 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "ask_y": 1540,
+  "sub": [],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 40.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d9o/k40.png",
+  "crops": [
+   [
+    340,
+    760,
+    140
+   ],
+   [
+    880,
+    1520,
+    900
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 9 · orbitle",
+  "words": [
+   "two Fs.",
+   "what's the word?"
+  ],
+  "words_y": 590,
+  "words_size": 104,
+  "highlight": [
+   [
+    70,
+    372,
+    1010,
+    552
+   ]
+  ],
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 280,
+  "mascot_xy": [
+   775,
+   1330
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "day 10 tomorrow.",
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 18.0,
+   "dur": 5.0,
+   "cap": "guess 1: four blocks to drop.|every whole word is a clue.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 18.0,
+   "e": 22.0,
+   "dur": 3.5,
+   "cap": "only two words: wife, red.|f docked. two fs. d, i, w out.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ],
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 22.0,
+   "e": 27.0,
+   "dur": 1.6,
+   "cap": "the game's ideas: rut, fur, ere, err.",
+   "reacts": [
+    [
+     0.2,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 27.0,
+   "e": 42.0,
+   "dur": 2.0,
+   "cap": "this is where I asked you.|six letters, two fs, an e, an r.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 42.0,
+   "e": 73.3,
+   "dur": 4.5,
+   "cap": "yesterday one guess made five words.|today, two at a time.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 73.3,
+   "e": 78.0,
+   "dur": 3.5,
+   "cap": "two again: sure, tie.|s, u docked. t out. 'getting closer!'",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ],
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 78.0,
+   "e": 109.8,
+   "dur": 4.0,
+   "cap": "guess 3. the game suggests reef.|last chance to guess.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 109.8,
+   "e": 115.5,
+   "dur": 4.5,
+   "cap": "suffer. three guesses, two stars.|'word hunter' unlocked.",
+   "reacts": [
+    [
+     0.1,
+     "jumping"
+    ],
+    [
+     3.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "suffer once meant 'allow'.",
+    "'suffer the little children'"
+   ],
+   "small": [
+    "'... to come unto me' (1611): an object, then",
+    "a to-infinitive, the same frame as 'allow them to go'.",
+    "latin sufferre: sub 'under' + ferre 'carry'.",
+    "the 'allow' sense lives on in 'on sufferance'."
+   ]
+  }
+ ]
+}
