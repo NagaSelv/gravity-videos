@@ -146,9 +146,123 @@ async function instagramStats(posts) {
   return { stats: out, insightsError };
 }
 
+// ---- TikTok (posted through Buffer; read with a personal Buffer API key) ----
+const BUFFER_API = "https://api.buffer.com";
+const BUFFER_PAGES = 5; // up to 500 sent posts
+// Fallback if Buffer's channel list can't be read: the TikTok channels connected in Buffer.
+const KNOWN_TIKTOK_CHANNELS = [
+  ["6b0a83a18541f09ecbcfcc38", "thetiredlinguist"],
+  ["6b05086a8541f09ecb82cfc5", "gravitythewordgam"],
+  ["6b04f4628541f09ecb81ea86", "liminawg"],
+];
+
+async function buffer(query) {
+  const res = await fetch(BUFFER_API, {
+    method: "POST",
+    headers: { "content-type": "application/json", authorization: `Bearer ${process.env.BUFFER_API_KEY}` },
+    body: JSON.stringify({ query }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || data.errors?.length) throw new Error(data.errors?.[0]?.message || `Buffer API ${res.status}`);
+  return data.data;
+}
+
+function brandOf(s) {
+  s = (s || "").toLowerCase();
+  if (s.includes("limina")) return "Limina";
+  if (s.includes("gravity")) return "Gravity";
+  if (s.includes("tired")) return "The Tired Linguist";
+  return "Other";
+}
+
+// The repo path of the video Buffer posted, e.g. "tired-linguist/day08_krillion.mp4".
+// Buffer's thumbnail URL carries the original GitHub link in its url= parameter.
+function videoPathOf(node) {
+  for (const a of node.assets || []) {
+    for (const u of [a.thumbnail, a.source]) {
+      if (!u) continue;
+      try {
+        const inner = new URL(u).searchParams.get("url") || u;
+        const m = decodeURIComponent(inner).match(/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(.+\.(?:mp4|mov))/i);
+        if (m) return m[1];
+      } catch {}
+    }
+  }
+  return null;
+}
+
+async function tiktokStats() {
+  if (!process.env.BUFFER_API_KEY) return { posts: [], error: null, missingKey: true };
+  try {
+    let orgId = process.env.BUFFER_ORG_ID;
+    if (!orgId) {
+      const a = await buffer(`query { account { organizations { id } } }`);
+      orgId = a.account.organizations[0].id;
+    }
+    const ch = await buffer(`query { channels(input: { organizationId: ${JSON.stringify(orgId)} }) { id name service } }`)
+      .catch(() => null);
+    let tiktokChannels = new Map((ch?.channels || []).filter((c) => c.service === "tiktok").map((c) => [c.id, c.name]));
+    if (!tiktokChannels.size) tiktokChannels = new Map(KNOWN_TIKTOK_CHANNELS);
+
+    const posts = [];
+    let after = null;
+    for (let page = 0; page < BUFFER_PAGES; page++) {
+      const chFilter = tiktokChannels.size ? `, channelIds: ${JSON.stringify([...tiktokChannels.keys()])}` : "";
+      const d = await buffer(
+        `query {
+          posts(first: 100${after ? `, after: ${JSON.stringify(after)}` : ""}, input: { organizationId: ${JSON.stringify(orgId)}, filter: { status: [sent]${chFilter} } }) {
+            edges { node {
+              id text dueAt sentAt channelId
+              assets { __typename ... on VideoAsset { source thumbnail } }
+              metrics { type value }
+              metricsUpdatedAt
+            } }
+            pageInfo { endCursor hasNextPage }
+          }
+        }`
+      );
+      for (const { node } of d.posts.edges) {
+        if (tiktokChannels.size && !tiktokChannels.has(node.channelId)) continue;
+        const m = Object.fromEntries((node.metrics || []).map((x) => [x.type, x.value]));
+        const account = tiktokChannels.get(node.channelId) || "";
+        posts.push({
+          id: node.id,
+          account,
+          brand: brandOf(account),
+          title: firstLine(node.text),
+          date: node.sentAt || node.dueAt,
+          video: videoPathOf(node),
+          views: m.views ?? null,
+          likes: m.reactions ?? null,
+          comments: m.comments ?? null,
+          shares: m.shares ?? null,
+          reach: m.reach ?? null,
+          avgWatch: m.averageTimeWatched ?? null,
+          updatedAt: node.metricsUpdatedAt || null,
+          state: "public",
+        });
+      }
+      if (!d.posts.pageInfo.hasNextPage) break;
+      after = d.posts.pageInfo.endCursor;
+    }
+    return { posts, error: null };
+  } catch (e) {
+    return { posts: [], error: e.message };
+  }
+}
+
 async function buildStats() {
   const posts = await loadPosts();
-  const [yt, ig] = await Promise.all([youtubeStats(posts), instagramStats(posts)]);
+  const [yt, ig, tt] = await Promise.all([youtubeStats(posts), instagramStats(posts), tiktokStats()]);
+
+  // TikTok posts by the repo video they used, so each can join its video's row.
+  const ttByVideo = new Map();
+  for (const t of tt.posts) {
+    if (!t.video) continue;
+    if (!ttByVideo.has(t.video)) ttByVideo.set(t.video, []);
+    ttByVideo.get(t.video).push(t);
+  }
+  const usedTt = new Set();
 
   const rows = [];
   for (const p of posts) {
@@ -158,13 +272,23 @@ async function buildStats() {
     const ytRes = Object.entries(res).find(([k, r]) => k.startsWith("youtube:") && r?.videoId)?.[1];
     const igRes = Object.entries(res).find(([k, r]) => k.startsWith("instagram:") && r?.mediaId)?.[1];
     if (!ytRes && !igRes) continue;
+    const rowBrand = brandOf(`${ytRes?.channel || ""} ${igRes?.channel || ""}`);
+    const candidates = (ttByVideo.get(p.video) || []).filter((t) => !usedTt.has(t.id));
+    const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
+    if (ttPost) usedTt.add(ttPost.id);
     rows.push({
       file: p.file,
       date: p.publishAt || igRes?.publishedAt || ytRes?.uploadedAt || null,
       title: ytTarget?.title || firstLine(igTarget?.caption) || p.file,
       youtube: ytRes ? { channel: ytRes.channel, url: ytRes.url, id: ytRes.videoId, ...(yt.stats[ytRes.videoId] || {}) } : null,
       instagram: igRes ? { account: igRes.channel, url: igRes.url, id: igRes.mediaId, ...(ig.stats[igRes.mediaId] || {}) } : null,
+      tiktok: ttPost,
     });
+  }
+  // TikTok posts with no matching post file (e.g. posted before the poster existed) get their own rows.
+  for (const t of tt.posts) {
+    if (usedTt.has(t.id)) continue;
+    rows.push({ file: "", date: t.date, title: t.title || "(TikTok post)", youtube: null, instagram: null, tiktok: t });
   }
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   return {
@@ -173,6 +297,8 @@ async function buildStats() {
     notes: {
       youtubeErrors: yt.errors,
       instagramInsights: ig.insightsError, // views/reach/saves/shares need instagram_manage_insights
+      tiktok: tt.missingKey ? "missing_key" : tt.error,
+      tiktokUpdatedAt: tt.posts.reduce((m, t) => (t.updatedAt && t.updatedAt > m ? t.updatedAt : m), "") || null,
     },
   };
 }
