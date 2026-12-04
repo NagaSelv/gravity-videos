@@ -175,6 +175,13 @@ function brandOf(s) {
   return "Other";
 }
 
+// "videos/x.mp4" from either a repo path or a raw.githubusercontent.com URL (any of the video repos).
+function repoPathOf(v) {
+  if (!v) return null;
+  const m = String(v).match(/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(.+)$/i);
+  return m ? decodeURIComponent(m[1]) : v;
+}
+
 // The repo path of the video Buffer posted, e.g. "tired-linguist/day08_krillion.mp4".
 // Buffer's thumbnail URL carries the original GitHub link in its url= parameter.
 function videoPathOf(node) {
@@ -273,7 +280,7 @@ async function buildStats() {
     const igRes = Object.entries(res).find(([k, r]) => k.startsWith("instagram:") && r?.mediaId)?.[1];
     if (!ytRes && !igRes) continue;
     const rowBrand = brandOf(`${ytRes?.channel || ""} ${igRes?.channel || ""}`);
-    const candidates = (ttByVideo.get(p.video) || []).filter((t) => !usedTt.has(t.id));
+    const candidates = (ttByVideo.get(repoPathOf(p.video || p.videoUrl)) || []).filter((t) => !usedTt.has(t.id));
     const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
     if (ttPost) usedTt.add(ttPost.id);
     rows.push({
