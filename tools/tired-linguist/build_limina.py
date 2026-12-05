@@ -281,7 +281,7 @@ def main(spec_path, out_path):
         run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{s:.3f}', '-t', f'{e - s:.3f}', '-i', RAW,
              '-loop', '1', '-i', hdr[(p['cap'], p['diag'])],
              '-filter_complex',
-             f"[0:v]setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,crop=1080:{H - HEADER_H}:0:{RAW_Y}[g];"
+             f"[0:v]setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,crop=1080:{H - HEADER_H}:0:{p.get('raw_y', RAW_Y)}[g];"
              f"[1:v]fps=30,format=yuv420p[h];[h][g]vstack,trim=duration={dur_out:.3f},setsar=1,format=yuv420p[v]",
              '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', f])
         seg_files.append(f)

@@ -1,0 +1,232 @@
+{
+ "raw": "/home/claude/d10w/raw.mp4",
+ "day": 10,
+ "label": "day 10 · wordle #1995",
+ "layout": "split",
+ "crops": [
+  [
+   500,
+   1700
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#1995",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "ask_y": 1620,
+  "sub": [
+   "out: l o u d a k p. three guesses left."
+  ],
+  "ask": "what would you play? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 32.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d10w/k32.png",
+  "crops": [
+   [
+    540,
+    1660,
+    140
+   ]
+  ],
+  "pad": "0x121212",
+  "tag": "day 10 · wordle",
+  "words": [
+   "CRE??.",
+   "so many options."
+  ],
+  "words_y": 1300,
+  "words_size": 104,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 260,
+  "mascot_xy": [
+   790,
+   1060
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "what would your fourth guess have been?",
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 7.5,
+   "dur": 2.0,
+   "cap": "opener: cloud.|c, first. l, o, u, d out.",
+   "reacts": [
+    [
+     1.0,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 7.5,
+   "e": 15.0,
+   "dur": 2.2,
+   "cap": "creak: c, r, e.|a and k out.",
+   "reacts": [
+    [
+     1.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 15.0,
+   "e": 31.0,
+   "dur": 2.4,
+   "cap": "creep: c, r, e again.|the second e and p, out.",
+   "reacts": [
+    [
+     1.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 31.0,
+   "e": 36.0,
+   "dur": 2.2,
+   "cap": "this is where I asked you.|c r e _ _. three guesses left.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 36.0,
+   "e": 118.0,
+   "dur": 3.2,
+   "cap": "crex, crem, crexx. typed, deleted.|80 seconds of so many options.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 118.0,
+   "e": 124.0,
+   "dur": 3.0,
+   "cap": "change of strategy: might.|not to win. to rule letters out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 124.0,
+   "e": 142.0,
+   "dur": 3.0,
+   "cap": "m, i, g, h, t: all out. then sways:|s last, and another s, not first.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ],
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 142.0,
+   "e": 196.0,
+   "dur": 2.2,
+   "cap": "one guess left.|crexs, held for 50 seconds.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 196.0,
+   "e": 200.0,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 200.0,
+   "e": 205.7,
+   "dur": 4.2,
+   "cap": "cress. guess six. \"phew.\"|11 played, 73%. streak: 3.",
+   "reacts": [
+    [
+     0.6,
+     "jumping"
+    ],
+    [
+     3.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "cress was once cærse:",
+    "the r and vowel swapped."
+   ],
+   "small": [
+    "old english had both cærse and cresse.",
+    "the swap is called metathesis:",
+    "bird < bridd, third < thridda, horse < hros.",
+    "(ask / aks is the same thing, still going.)"
+   ]
+  }
+ ]
+}

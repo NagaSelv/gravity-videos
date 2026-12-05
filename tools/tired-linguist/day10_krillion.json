@@ -1,0 +1,296 @@
+{
+ "raw": "/home/claude/d10k/raw.mp4",
+ "day": 10,
+ "label": "day 10 · krillion dive #143",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   1200
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #143",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "hopeful",
+  "pose_t": 0.6,
+  "ask_y": 1250,
+  "sub": [
+   "the everyday answer scores least. 25 seconds."
+  ],
+  "ask": "name one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 26.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d10k/k26.png",
+  "crops": [
+   [
+    255,
+    1200,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 10 · krillion",
+  "words": [
+   "a city starting with m.",
+   "go."
+  ],
+  "words_y": 1110,
+  "words_size": 92,
+  "pose": "hopeful",
+  "pose_t": 0.6,
+  "mascot_size": 280,
+  "mascot_xy": [
+   770,
+   1400
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "what was your m city?",
+ "pieces": [
+  {
+   "s": 2.0,
+   "e": 5.0,
+   "dur": 1.5,
+   "cap": "prompt 1: a type of coffee or tea.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 5.0,
+   "e": 15.0,
+   "dur": 1.8,
+   "cap": "chrysanthemum tea.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 15.0,
+   "e": 19.5,
+   "dur": 2.0,
+   "cap": "rare. 60.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 19.5,
+   "e": 26.0,
+   "dur": 1.6,
+   "cap": "prompt 2: a city or town|that starts with m.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 26.0,
+   "e": 37.5,
+   "dur": 2.0,
+   "cap": "this is where I asked you.|last chance to guess.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 37.5,
+   "e": 43.5,
+   "dur": 2.8,
+   "cap": "madras: rare. 60.|a country of over a billion people.",
+   "reacts": [
+    [
+     0.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 49.0,
+   "e": 58.0,
+   "dur": 1.8,
+   "cap": "prompt 3: a villain from an|animated movie. ursula.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 58.0,
+   "e": 63.5,
+   "dur": 1.8,
+   "cap": "ursula: plankton. 10.|the answer everyone blurts out.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 63.5,
+   "e": 75.0,
+   "dur": 2.0,
+   "cap": "prompt 4: blow into it to play.|oboe: schooler. 30.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 75.0,
+   "e": 98.0,
+   "dur": 2.0,
+   "cap": "prompt 5: a board game, no dice.|catan, typed. deleted.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.2,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 98.0,
+   "e": 105.0,
+   "dur": 2.2,
+   "cap": "magic, 2 seconds left.|magic: the gathering. schooler.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 105.0,
+   "e": 120.0,
+   "dur": 2.2,
+   "cap": "prompt 6: a currency.|dong. now vietnamese dong.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 120.0,
+   "e": 125.5,
+   "dur": 1.6,
+   "cap": "last prompt: an ice cream|or frozen yogurt brand.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 125.5,
+   "e": 130.0,
+   "dur": 2.0,
+   "cap": "yolé: rare. 60.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 130.0,
+   "e": 140.0,
+   "dur": 3.6,
+   "cap": "280. better than 31%.|3 rares, 3 schoolers, 1 plankton.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     2.4,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "madras became chennai",
+    "in 1996. the word stayed."
+   ],
+   "small": [
+    "bombay became mumbai (1995),",
+    "calcutta became kolkata (2001).",
+    "english kept 'madras' anyway:",
+    "madras cotton, madras curry."
+   ]
+  }
+ ]
+}

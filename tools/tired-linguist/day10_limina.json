@@ -1,0 +1,360 @@
+{
+ "day": 10,
+ "raw": "/home/claude/d10l/raw.mp4",
+ "raw_y": 700,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "label": "day 10 · limina #41",
+  "lines": [],
+  "ask_y": 1450,
+  "sub": [
+   "letters left: f u y j q v w x z"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 168.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d10l/g_168.png",
+  "crops": [
+   [
+    440,
+    1080,
+    140
+   ]
+  ],
+  "pad": "0x13182A",
+  "tag": "day 10 · limina",
+  "words": [
+   "ten guesses in.",
+   "what's the word?"
+  ],
+  "words_y": 800,
+  "words_size": 104,
+  "panel": {
+   "img": "/home/claude/d10l/dg3.png",
+   "w": 560,
+   "y": 1150
+  },
+  "pose": "falling over",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 260,
+  "mascot_xy": [
+   780,
+   1420
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "day 11 tomorrow. another weekend puzzle.",
+ "diagrams": {
+  "D1": {
+   "img": "/home/claude/d10l/dg1.png",
+   "h": 130
+  },
+  "D2": {
+   "img": "/home/claude/d10l/dg2.png",
+   "h": 160
+  },
+  "D3": {
+   "img": "/home/claude/d10l/dg3.png",
+   "h": 130
+  }
+ },
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 4.2,
+   "dur": 1.6,
+   "cap": "weekend puzzle.|opener: react.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.2,
+   "e": 7.4,
+   "dur": 1.8,
+   "cap": "react: no order found.|then cloud.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 7.4,
+   "e": 21.6,
+   "dur": 2.4,
+   "cap": "cloud: nothing either.|14 seconds. then neigh.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 21.6,
+   "e": 25.0,
+   "dur": 2.4,
+   "cap": "neigh: nothing. the game takes pity:|free clue, f before y.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 25.0,
+   "e": 36.6,
+   "dur": 2.2,
+   "cap": "fry-, frye- deleted.|fried.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 36.6,
+   "e": 40.0,
+   "dur": 2.0,
+   "cap": "fried: f is in.|r, i, e, d are out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 40.0,
+   "e": 58.3,
+   "dur": 2.4,
+   "cap": "two guesses left.|18 seconds. then fouls.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 58.3,
+   "e": 62.0,
+   "dur": 2.2,
+   "cap": "fouls: f before u.|o, l, s out.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 62.0,
+   "e": 83.8,
+   "dur": 2.4,
+   "cap": "last guess.|20 seconds. then plumb.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 83.8,
+   "e": 89.5,
+   "dur": 2.8,
+   "cap": "plumb: u is in. p, l, m, b out.|\"aww, you didn't solve it.\"",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.6,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 89.8,
+   "e": 99.0,
+   "dur": 2.0,
+   "cap": "extra time. it doesn't count.|fight.",
+   "diag": "D2",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 99.0,
+   "e": 124.0,
+   "dur": 2.4,
+   "cap": "fight: i, g, h, t out.|wax? deleted. then nasty.",
+   "diag": "D2",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 124.0,
+   "e": 142.9,
+   "dur": 2.4,
+   "cap": "nasty: y is in. n, a, s, t out.|then funds.",
+   "diag": "D2",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 142.9,
+   "e": 160.0,
+   "dur": 2.4,
+   "cap": "funds: f before u, again.|then yucks.",
+   "diag": "D2",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 160.0,
+   "e": 164.0,
+   "dur": 2.2,
+   "cap": "yucks: u before y.|f, u, y. in that order.",
+   "diag": "D3",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 164.0,
+   "e": 176.0,
+   "dur": 2.0,
+   "cap": "this is where I asked you.|guess eleven.",
+   "diag": "D3",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 176.0,
+   "e": 182.3,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "diag": "D3",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 182.3,
+   "e": 185.6,
+   "dur": 3.4,
+   "cap": "fuzzy. guess eleven, extra time.|streak: 5, now 0.",
+   "diag": "D3",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 185.5,
+   "e": 185.6,
+   "dur": 1.6,
+   "cap": "the weekend wins again.",
+   "diag": "D3",
+   "raw_y": 430,
+   "reacts": [
+    [
+     0.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "fuzzy has two zs.",
+    "hazy has one."
+   ],
+   "small": [
+    "a doubled consonant before -y marks a short vowel:",
+    "fuzzy, fizzy, jazzy, funny (fun + -y).",
+    "a single one marks a long vowel:",
+    "hazy, lazy, cozy."
+   ]
+  }
+ ]
+}
