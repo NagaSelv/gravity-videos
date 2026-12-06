@@ -1,0 +1,311 @@
+{
+ "day": 11,
+ "raw": "/home/claude/d11l/raw.mp4",
+ "raw_y": 700,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "label": "day 11 \u00b7 limina #42",
+  "lines": [],
+  "ask_y": 1450,
+  "sub": [
+   "letters left: b f h j q s t v x z"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 97.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d11l/f_97.png",
+  "crops": [
+   [
+    690,
+    1400,
+    140
+   ]
+  ],
+  "pad": "0x13182A",
+  "tag": "day 11 \u00b7 limina",
+  "words": [
+   "two guesses left.",
+   "what's the word?"
+  ],
+  "words_y": 880,
+  "words_size": 104,
+  "panel": {
+   "img": "/home/claude/d11l/dg3.png",
+   "w": 440,
+   "y": 1170
+  },
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 260,
+  "mascot_xy": [
+   780,
+   1420
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "day 12 tomorrow. a monday.",
+ "diagrams": {
+  "D1": {
+   "img": "/home/claude/d11l/dg1.png",
+   "h": 110
+  },
+  "D2": {
+   "img": "/home/claude/d11l/dg2.png",
+   "h": 110
+  },
+  "D3": {
+   "img": "/home/claude/d11l/dg3.png",
+   "h": 140
+  },
+  "D4": {
+   "img": "/home/claude/d11l/dg4.png",
+   "h": 110
+  }
+ },
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 2.2,
+   "dur": 1.8,
+   "cap": "weekend puzzle.|opener: proud.",
+   "diag": "S0",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 2.2,
+   "e": 13.0,
+   "dur": 2.0,
+   "cap": "proud: u before d.|p, r, o out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 13.0,
+   "e": 17.8,
+   "dur": 1.8,
+   "cap": "11 seconds of nothing.|then lucky.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 17.8,
+   "e": 20.0,
+   "dur": 2.0,
+   "cap": "lucky: no order found.|l, c, k, y out.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 20.0,
+   "e": 40.6,
+   "dur": 2.4,
+   "cap": "12 seconds. wea- deleted.|then weird.",
+   "diag": "D1",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 40.6,
+   "e": 44.0,
+   "dur": 2.0,
+   "cap": "weird: e before d.|w, i, r out.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 44.0,
+   "e": 94.7,
+   "dur": 3.0,
+   "cap": "54 seconds. mand, manta, morv, mab.|all deleted. then mange.",
+   "diag": "D2",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 94.7,
+   "e": 97.4,
+   "dur": 2.2,
+   "cap": "mange: g before e.|m, a, n out.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 97.4,
+   "e": 99.0,
+   "dur": 1.6,
+   "cap": "this is where I asked you.|two guesses left.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 99.0,
+   "e": 104.6,
+   "dur": 3.0,
+   "cap": "fudge. typed it.|then deleted it.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 104.6,
+   "e": 117.9,
+   "dur": 2.6,
+   "cap": "13 seconds.|then budge.",
+   "diag": "D3",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 117.9,
+   "e": 120.0,
+   "dur": 2.4,
+   "cap": "budge: b is not in the word.|full order: u, d, g, e. one guess left.",
+   "diag": "D4",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 120.0,
+   "e": 121.3,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "diag": "D4",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 121.3,
+   "e": 123.5,
+   "dur": 3.0,
+   "cap": "fudge. sixth and final guess.|\"over the line, just!\"",
+   "diag": "D4",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 123.5,
+   "e": 124.8,
+   "dur": 2.0,
+   "cap": "the one I'd deleted.|streak: 1.",
+   "diag": "D4",
+   "reacts": [
+    [
+     0.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "budge mostly lives",
+    "in negatives."
+   ],
+   "small": [
+    "it won't budge. she refused to budge.",
+    "it didn't budge an inch. / *it budged an inch.",
+    "a negative polarity item, like ever, any, lift a finger.",
+    "(budge didn't make it into the word either.)"
+   ]
+  }
+ ]
+}

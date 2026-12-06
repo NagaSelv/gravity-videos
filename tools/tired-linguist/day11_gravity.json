@@ -1,0 +1,304 @@
+{
+ "raw": "/home/claude/d11g/raw.mp4",
+ "day": 11,
+ "label": "day 11 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1590,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the words. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 20.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d11g/k20.png",
+  "crops": [
+   [
+    140,
+    750,
+    140
+   ],
+   [
+    1920,
+    2240,
+    780
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 11 \u00b7 gravity",
+  "words": [
+   "three words.",
+   "see them?"
+  ],
+  "words_y": 1240,
+  "words_size": 120,
+  "highlight": [
+   [
+    16,
+    410,
+    560,
+    460
+   ]
+  ],
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 300,
+  "mascot_xy": [
+   740,
+   1250
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "note to self: learn three-letter words.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 3.2,
+   "dur": 1.8,
+   "cap": "block one: no word possible.|ten days running.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 3.2,
+   "e": 6.5,
+   "dur": 2.6,
+   "cap": "block two: best 3 words, 360.|lit. 30. about three seconds' thought.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 20,
+   "dur": 2.2,
+   "cap": "block three: best 3 words, 270.|this one I thought about.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 20,
+   "e": 60,
+   "dur": 3.0,
+   "cap": "this is where I asked you.|turn. turn. turn. 40 seconds.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 60,
+   "e": 71.6,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 71.6,
+   "e": 75,
+   "dur": 2.4,
+   "cap": "god. one word, 30.|66 seconds for it.",
+   "reacts": [
+    [
+     0.6,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 75,
+   "e": 93,
+   "dur": 2.6,
+   "cap": "block four: best 1 word, 30.|sit. best possible.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 93,
+   "e": 108.5,
+   "dur": 2.6,
+   "cap": "block five: best 2 words, 120.|rod. 30.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 108.5,
+   "e": 137.5,
+   "dur": 3.0,
+   "cap": "block six: best 1 word, 30.|mat. best possible. streak bonus, +300.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 137.5,
+   "e": 143.5,
+   "dur": 1.8,
+   "cap": "block seven: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 143.5,
+   "e": 159,
+   "dur": 2.8,
+   "cap": "block eight: best 2 words, 90.|rot and kid, chained. best possible.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.7,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 159,
+   "e": 165,
+   "dur": 2.2,
+   "cap": "block nine: best 1 word, 30.|hem. best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 165,
+   "e": 169.5,
+   "dur": 2.0,
+   "cap": "block ten: best 1 word, 30.|him. best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 169.5,
+   "e": 174.8,
+   "dur": 3.4,
+   "cap": "600. try 1 of 3. new best for today.|two three-word drops. one word each.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "him used to mean",
+    "'to him'."
+   ],
+   "small": [
+    "old english: h\u0113, hine (him, as object), him (to him).",
+    "hine died out. him took over both jobs.",
+    "them did the same: old norse \u00feeim, 'to them'.",
+    "whom (old english hw\u0101m) is another old 'to' form."
+   ]
+  }
+ ]
+}
