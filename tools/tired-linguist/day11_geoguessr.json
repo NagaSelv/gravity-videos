@@ -1,0 +1,462 @@
+{
+ "raw": "/home/claude/d11geo/raw.mp4",
+ "day": 11,
+ "label": "day 11 \u00b7 geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning \u00b7 today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "ask_y": 1330,
+  "sub": [
+   "you won't believe where I went."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 112.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d11geo/g112.png",
+  "crops": [
+   [
+    760,
+    1460,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 11 \u00b7 geoguessr",
+  "words": [
+   "read the sign.",
+   "which country?"
+  ],
+  "words_y": 1060,
+  "words_size": 96,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 300,
+  "mascot_xy": [
+   760,
+   1370
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "could you find guam on a map?",
+ "pieces": [
+  {
+   "s": 2,
+   "e": 14,
+   "dur": 1.8,
+   "cap": "round 1.|palms, a wooden balcony.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 14,
+   "e": 24,
+   "dur": 3.0,
+   "cap": "a sign in spanish:|contadora p\u00fablica autorizada.",
+   "reacts": [
+    [
+     0.4,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 24,
+   "e": 56,
+   "dur": 2.0,
+   "cap": "recepci\u00f3n. a bus. motocicletas.|central america, surely.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 56,
+   "e": 70,
+   "dur": 1.6,
+   "cap": "I went mexico.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 70,
+   "e": 75,
+   "dur": 2.4,
+   "cap": "costa rica. 1,790.|right region, too far north.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 76,
+   "e": 108,
+   "dur": 2.0,
+   "cap": "round 2.|white blocks, palms, a jeep.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 108,
+   "e": 116,
+   "dur": 3.0,
+   "cap": "this is where I asked you.|read the sign.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 116,
+   "e": 150,
+   "dur": 2.4,
+   "cap": "92 seconds on the map.|the caribbean, mostly.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 200,
+   "dur": 2.6,
+   "cap": "the pacific, briefly: hawaii, nauru.|then back to the caribbean.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 200,
+   "e": 207.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 207.5,
+   "e": 213,
+   "dur": 2.8,
+   "cap": "I went the bahamas.|guam. 0 points.",
+   "reacts": [
+    [
+     0.5,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 213,
+   "e": 246,
+   "dur": 1.8,
+   "cap": "round 3.|a dusty road, low walls.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 246,
+   "e": 256,
+   "dur": 3.0,
+   "cap": "a billboard: bon magal de touba.|french, and a mosque.",
+   "reacts": [
+    [
+     0.4,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 256,
+   "e": 299,
+   "dur": 1.6,
+   "cap": "I went southern algeria.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 299,
+   "e": 305,
+   "dur": 2.4,
+   "cap": "senegal. 1,717.|touba is in senegal.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 306,
+   "e": 318,
+   "dur": 2.6,
+   "cap": "round 4: grocery stores, in arabic.|a minaret, mountains behind.",
+   "reacts": [
+    [
+     0.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 318,
+   "e": 324.5,
+   "dur": 1.6,
+   "cap": "I went jordan. 19 seconds.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 324.5,
+   "e": 328,
+   "dur": 2.4,
+   "cap": "oman. 1,185.|fast, at least.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 328,
+   "e": 345,
+   "dur": 1.4,
+   "cap": "round 5. pines.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 345,
+   "e": 430,
+   "dur": 3.0,
+   "cap": "santa's village, muskoka.|canada. but where?",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 430,
+   "e": 438.5,
+   "dur": 1.6,
+   "cap": "I went calgary.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 438.5,
+   "e": 441,
+   "dur": 2.4,
+   "cap": "ontario. 896.|right country, wrong province.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 441,
+   "e": 446,
+   "dur": 3.4,
+   "cap": "5,588. fifth bronze. my lowest yet.|the sign said guam.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "the sign said guam.",
+    "in chamorro: gu\u00e5han."
+   ],
+   "small": [
+    "guam is the spanish-era spelling of gu\u00e5han,",
+    "usually glossed 'we have'.",
+    "in chamorro, \u00e5 is a back 'ah'; a is a front one.",
+    "(I went to the bahamas.)"
+   ]
+  }
+ ]
+}
