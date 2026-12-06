@@ -55,6 +55,9 @@ Add an `instagram` target (or a list of them) to post the same video as a Reel:
 - `thumbOffset` (optional): which frame to use as the cover, in milliseconds. Or `coverUrl`: a public image URL.
 - Instagram's API can't schedule, so the Action checks every 15 minutes and publishes once `publishAt` is reached
   (GitHub can run it a few minutes late). With no `publishAt` it publishes on the next run.
+- To avoid looking like a bot, each Instagram post waits a fixed per-post offset of 0-25 minutes after `publishAt`
+  (stable across runs), and each account gets at most one Instagram publish per run, so posts due together go out
+  about 15 minutes apart.
 - Instagram fetches the video from a public URL of the repo file, so the repo must stay public.
 
 YouTube note: if a channel hits YouTube's daily upload limit, the post shows `waiting` and retries automatically.

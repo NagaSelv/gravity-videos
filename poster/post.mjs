@@ -12,6 +12,8 @@ const MAX_ATTEMPTS = 3;
 const STALE_DAYS = 3; // never post something that was due more than this long ago
 const SCHEDULE_MARGIN_MS = 10 * 60 * 1000; // closer than this to now => publish immediately
 const IG_EARLY_MS = 3 * 60 * 1000; // Instagram has no scheduling: publish once due (minus this)
+const IG_JITTER_MS = 25 * 60 * 1000; // Instagram: each post goes out 0-25 min after publishAt, varied per post
+const IG_PER_ACCOUNT_PER_RUN = 1; // Instagram: never publish back-to-back to one account; the rest wait for the next run
 const IG_API = "https://graph.facebook.com/v25.0"; // Instagram API with Unified Login
 const UPLOAD_CAP = /exceeded the number of videos/i; // YouTube per-channel daily cap: wait, don't count
 const WAIT_RETRY_MS = 2 * 60 * 60 * 1000; // retry capped channels every 2 hours
@@ -159,6 +161,14 @@ async function uploadToYouTube(target, publishAt, video) {
   };
 }
 
+// Stable per-post offset (same value on every run), so Instagram posts don't land on the
+// same minute each day. Derived from the post file and account, not random per run.
+function igJitterMs(file, account) {
+  let h = 2166136261;
+  for (const c of `${file}|${account}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+  return h % IG_JITTER_MS;
+}
+
 let igCache;
 async function resolveIgAccount(ref) {
   igCache ??= (await poster("/api/instagram/accounts")).accounts;
@@ -260,6 +270,7 @@ async function main() {
   const files = fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith(".json")).sort();
   let failures = 0;
   let changed = [];
+  const igPublished = {}; // account -> Instagram publishes this run
 
   for (const f of files) {
     const file = path.join(POSTS_DIR, f);
@@ -359,14 +370,21 @@ async function main() {
         log(`- ${f} → Instagram ${target.account}: skipped (stale)`);
         continue;
       }
-      if (due && due - now() > IG_EARLY_MS) {
-        log(`… ${f} → Instagram ${target.account}: waiting until ${due.toISOString()}`);
+      const goAt = due ? new Date(due.getTime() + igJitterMs(f, target.account)) : null;
+      if (goAt && goAt - now() > IG_EARLY_MS) {
+        log(`… ${f} → Instagram ${target.account}: waiting until ${goAt.toISOString()}`);
+        continue;
+      }
+      const accKey = String(target.account).toLowerCase();
+      if ((igPublished[accKey] || 0) >= IG_PER_ACCOUNT_PER_RUN) {
+        log(`… ${f} → Instagram ${target.account}: already posted to this account this run; next run`);
         continue;
       }
       if (DRY_RUN) {
         log(`~ ${f} → Instagram ${target.account}: would publish from ${igVideoUrls(post)[0]}`);
         continue;
       }
+      igPublished[accKey] = (igPublished[accKey] || 0) + 1; // count attempts too: a failure is still API activity
       try {
         log(`↑ ${f} → Instagram ${target.account}: publishing`);
         post.results[key] = await publishToInstagram(target, post);
