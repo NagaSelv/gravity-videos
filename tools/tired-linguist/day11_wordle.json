@@ -1,0 +1,252 @@
+{
+ "raw": "/home/claude/d11w/raw.mp4",
+ "day": 11,
+ "label": "day 11 \u00b7 wordle #1996",
+ "layout": "split",
+ "crops": [
+  [
+   500,
+   1700
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#1996",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "focused",
+  "pose_t": 0.6,
+  "ask_y": 1620,
+  "sub": [
+   "out: d u m p e c t n i g h s b."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 123.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d11w/k123.png",
+  "crops": [
+   [
+    540,
+    1660,
+    140
+   ]
+  ],
+  "pad": "0x121212",
+  "tag": "day 11 \u00b7 wordle",
+  "words": [
+   "RA?LY.",
+   "one letter."
+  ],
+  "words_y": 1300,
+  "words_size": 104,
+  "pose": "focused",
+  "pose_t": 0.6,
+  "mascot_size": 260,
+  "mascot_xy": [
+   790,
+   1060
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "day 12 tomorrow. streak: 4.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 6.5,
+   "dur": 2.0,
+   "cap": "opener: dumpy.|y, 5th. d, u, m, p out.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 35.6,
+   "dur": 2.8,
+   "cap": "f? l? lac? all deleted.|20 seconds. then react.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.8,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 35.6,
+   "e": 38,
+   "dur": 2.2,
+   "cap": "react: r, 1st. a in, not 3rd.|e, c, t out.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 38,
+   "e": 89.2,
+   "dur": 2.6,
+   "cap": "ra-, ro-. typed, deleted.|44 seconds. then night.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 89.2,
+   "e": 92,
+   "dur": 2.0,
+   "cap": "night: nothing.|n, i, g, h out.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 92,
+   "e": 119.6,
+   "dur": 2.6,
+   "cap": "sai-, sav- deleted.|then sable.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 119.6,
+   "e": 123,
+   "dur": 2.2,
+   "cap": "sable: a, 2nd. l, 4th.|s, b, e out.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 123,
+   "e": 126,
+   "dur": 1.8,
+   "cap": "this is where I asked you.|ra?ly.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 126,
+   "e": 138.5,
+   "dur": 2.4,
+   "cap": "raxly: an x to hold the gap.|typed, not played.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 138.5,
+   "e": 142.2,
+   "dur": 1.8,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 142.2,
+   "e": 145.2,
+   "dur": 3.0,
+   "cap": "rally. five guesses.|streak: 4. a new max.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 145.2,
+   "e": 149.3,
+   "dur": 2.4,
+   "cap": "12 played. 75%.|steady and methodical, I'd say.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.4,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "rally is re-ally:",
+    "rejoin your allies."
+   ],
+   "small": [
+    "french rallier = re- + allier, 'to ally'.",
+    "first used of troops regrouping, late 1500s.",
+    "then tennis, cars, markets, the sick.",
+    "a second rally, 'to tease', comes from railler."
+   ]
+  }
+ ]
+}
