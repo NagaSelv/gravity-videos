@@ -1,0 +1,241 @@
+{
+ "day": 12,
+ "game": "thread",
+ "raw": "/home/claude/d12t/raw.mp4",
+ "raw_y": 430,
+ "header_h": 600,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sitting up",
+  "pose_t": 1.2,
+  "label": "day 12 · thread #1",
+  "lines": [],
+  "ask_y": 1540,
+  "sub": [
+   "letters out: a c d l s u"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 29.0,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  }
+ },
+ "thumb": {
+  "img": "/home/claude/d12t/f_29.png",
+  "crops": [
+   [
+    930,
+    1735,
+    700
+   ]
+  ],
+  "pad": "0x131820",
+  "tag": "day 12 · thread",
+  "words": [
+   "six letters.",
+   "what's the word?"
+  ],
+  "words_y": 360,
+  "words_size": 104,
+  "pose": "sitting up",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 250,
+  "mascot_xy": [
+   790,
+   1250
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "thread #2 tomorrow.",
+ "pieces": [
+  {
+   "s": 0.0,
+   "e": 3.5,
+   "dur": 2.4,
+   "cap": "new daily game: thread.|(yes, I made this one too.)",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 3.5,
+   "e": 8.0,
+   "dur": 2.2,
+   "cap": "six hidden letters.|opener: create. typed it.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 8.0,
+   "e": 11.9,
+   "dur": 2.0,
+   "cap": "deleted it.|clouds instead.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 11.9,
+   "e": 14.5,
+   "dur": 2.6,
+   "cap": "clouds: just the o. order unknown.|c, l, u, d, s out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 14.5,
+   "e": 24.3,
+   "dur": 2.8,
+   "cap": "ten seconds.|then reaper.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 24.3,
+   "e": 28.0,
+   "dur": 3.0,
+   "cap": "reaper: three arrows.|r, e, p, r. a out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 28.0,
+   "e": 29.6,
+   "dur": 1.8,
+   "cap": "this is where I asked you.|two rs, an e, a p, an o.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 29.6,
+   "e": 31.8,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 31.8,
+   "e": 35.0,
+   "dur": 2.4,
+   "cap": "guess three.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 35.0,
+   "e": 38.8,
+   "dur": 3.0,
+   "cap": "report. solved in three.|first puzzle under the belt.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 44.6,
+   "e": 47.8,
+   "dur": 2.6,
+   "raw_y": 150,
+   "cap": "top 10%. streak: 1.|beat 93% of the benchmark.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.6,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 4.8,
+   "big": [
+    "reaper and report",
+    "both start r-e. only one",
+    "has a prefix."
+   ],
+   "small": [
+    "reaper = reap + -er (Old English rīpan).",
+    "report = re- 'back' + Latin portare 'carry'.",
+    "same port as export, transport, portable.",
+    "the false re- is everywhere: read, reach, ready."
+   ]
+  }
+ ]
+}

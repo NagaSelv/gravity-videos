@@ -1,4 +1,7 @@
-"""Tired Linguist · Limina daily video builder.
+"""Tired Linguist · Limina (and Thread) daily video builder.
+
+Thread (from Day 12): spec "game": "thread", "header_h": 600, every piece "diag": "NONE"
+(no order strip; the game keeps its diagram in the middle of the screen).
 
 From Day 5 (safe-zone layout): nothing important above y~260 (platform top buttons) and the
 caption, order strip and mascot sit in the 260-650 band; gameplay crop starts at the guess row.
@@ -120,7 +123,7 @@ def branched(nodes, edges, scale=0.72):
     return im
 
 
-STATES = {'S0': None}
+STATES = {'S0': None, 'NONE': None}
 if TILES:
     STATES.update({
         'S1': linear('AS'),
@@ -136,6 +139,15 @@ def header(caption, state, path):
     im = Image.new('RGB', (W, HEADER_H), CREAM)
     d = ImageDraw.Draw(im)
     import mascot
+    if state == 'NONE':   # Thread: the game's own diagram stays on screen in the play, no strip
+        d.text((66, 266), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
+        lines = (caption.split('|') if caption else [])[:2]
+        size = 64; maxw = mascot.XY[0] - 66 - 20
+        while size > 44 and any(d.textlength(l, font=fraunces(size)) > maxw for l in lines):
+            size -= 2
+        for i, line in enumerate(lines):
+            d.text((66, 318 + 76 * i + (64 - size) // 2), line, font=fraunces(size), fill=NAVY)
+        im.save(path); return
     d.text((66, 266), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
     lines = (caption.split('|') if caption else [])[:2]
     size = 64   # leave room for the mascot on the right
@@ -248,7 +260,8 @@ def run(cmd):
 def main(spec_path, out_path):
     global DAY, RAW, OUT
     spec = json.load(open(spec_path))
-    global RAW_Y
+    global RAW_Y, HEADER_H, GAME
+    HEADER_H = spec.get('header_h', HEADER_H); GAME = spec.get('game', GAME)
     DAY = spec.get('day', DAY); RAW = spec.get('raw', RAW); RAW_Y = spec.get('raw_y', RAW_Y)
     OUT = os.path.splitext(out_path)[0] + '_build'; os.makedirs(OUT, exist_ok=True)
     for k, d in spec.get('diagrams', {}).items():
@@ -296,7 +309,7 @@ def main(spec_path, out_path):
         header('|'.join(co['rewind'].get('lines', ['rewind.', 'how I got here.'])), co['rewind'].get('diag', 'S0'),
                f'{OUT}/hdr_rw.png')
         files = [coldopen.render_coldopen(co, accent, f'{OUT}/c_cold.mp4', spec.get('thumb') if co.get('style') == 'thumb' else None),
-                 coldopen.render_rewind(co, RAW, RAW_Y, f'{OUT}/hdr_rw.png', f'{OUT}/c_rewind.mp4')] + seg_files
+                 coldopen.render_rewind(co, RAW, RAW_Y, f'{OUT}/hdr_rw.png', f'{OUT}/c_rewind.mp4', header_h=HEADER_H)] + seg_files
     elif 'hook' in spec:
         spec['open_s'] = spec['hook']['dur']
         files = [hook_clip(spec['hook'], f'{OUT}/c_hook.mp4')] + seg_files
