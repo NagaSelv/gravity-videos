@@ -126,14 +126,17 @@ def hook_clip(c, h, day, wd):
 
 
 def note_card(path, big, small):
+    # from Day 12: short notes (one insight + one tie-back) get larger type
+    short = len(big) + len(small) <= 3
+    bs, bl, ss, sl = (74, 92, 44, 60) if short else (66, 82, 38, 54)
     im = Image.new('RGB', (W, H), CREAM); d = ImageDraw.Draw(im)
-    total = 60 + len(big) * 82 + 40 + len(small) * 54; y = (H - total) // 2
+    total = 60 + len(big) * bl + 40 + len(small) * sl; y = (H - total) // 2
     d.text((96, y), "linguist's note", font=ImageFont.truetype(INTER, 34), fill=GREY); y += 70
     for line in big:
-        d.text((96, y), line, font=fr(66), fill=NAVY); y += 82
+        d.text((96, y), line, font=fr(bs), fill=NAVY); y += bl
     y += 40
     for line in small:
-        d.text((96, y), line, font=ImageFont.truetype(INTER, 38), fill=GREY); y += 54
+        d.text((96, y), line, font=ImageFont.truetype(INTER, ss), fill=GREY); y += sl
     im.save(path)
 
 

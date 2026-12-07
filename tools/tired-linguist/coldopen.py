@@ -136,10 +136,18 @@ def render_coldopen(co, accent, out, thumb=None):
         sz, (mx, my) = CO_MASCOT
     mask = circle_mask(sz)
     seq = mascot_frames(co['pose'], co['dur'], co.get('pose_t', 0.6))
+    push = co.get('push', 0.0)     # from Day 12: slow push-in (e.g. 0.06 = 6% by the end); frame 0 stays = thumbnail
+    cx, cy = co.get('push_centre', (W // 2, H // 2))
     p = _pipe(out)
     for n, (pose, tp, tsw) in enumerate(seq):
         fr = (with_pill if n / FPS >= co.get('pill_at', 1.4) else bg).copy()
         fr.paste(mascot.frame(pose, tp, tsw, n, sz), (mx, my), mask)
+        if push and n:
+            u = min(1.0, n / (co['dur'] * FPS)); z = 1 + push * (1 - (1 - u) ** 2)
+            zw, zh = round(W * z), round(H * z)
+            big = fr.resize((zw, zh), Image.LANCZOS)
+            ox = min(max(round(cx * z - cx), 0), zw - W); oy = min(max(round(cy * z - cy), 0), zh - H)
+            fr = big.crop((ox, oy, ox + W, oy + H))
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
     bg.save(out.replace('.mp4', '_f0.png'))
