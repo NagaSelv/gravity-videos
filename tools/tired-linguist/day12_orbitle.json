@@ -1,0 +1,222 @@
+{
+ "raw": "/home/claude/d12o/raw.mp4",
+ "day": 12,
+ "label": "day 12 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 44.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d12o/k44.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 12 · orbitle",
+  "words": [
+   "t ? n ? ? ?",
+   "what's the word?"
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 360,
+  "mascot_xy": [
+   700,
+   880
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "how many guesses did you need?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 10.5,
+   "dur": 3.0,
+   "cap": "guess 1. four blocks to drop:|lg/ti, el/mt, el/tu, ne/nn.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 10.5,
+   "e": 31.9,
+   "dur": 2.8,
+   "cap": "the last two took 21 seconds.|turning. turning.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 31.9,
+   "e": 35.0,
+   "dur": 2.6,
+   "cap": "glum, ten. t docked 1st, n 3rd.|l, u, e orbit. g and m out.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 35.0,
+   "e": 37.6,
+   "dur": 2.4,
+   "cap": "the game: 'the word has two ns.'|that's all six letters. one guess.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 37.6,
+   "e": 40.5,
+   "dur": 2.2,
+   "cap": "guess 2. the game's ideas:|tine, tile, tune, teen.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 40.5,
+   "e": 49.0,
+   "dur": 1.8,
+   "cap": "this is where I asked you.|t ? n ? ? ?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 49.0,
+   "e": 50.9,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 50.9,
+   "e": 61.3,
+   "dur": 2.8,
+   "cap": "four drops. one row.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 61.3,
+   "e": 65.2,
+   "dur": 3.4,
+   "cap": "tunnel. two guesses, three stars.|\"word hunter\" badge.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ],
+    [
+     2.6,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "tunnelled or tunneled?",
+    "british doubles the l."
+   ],
+   "small": [
+    "americans: tunneled, traveled, canceled."
+   ]
+  }
+ ]
+}
