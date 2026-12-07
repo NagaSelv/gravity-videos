@@ -1,0 +1,318 @@
+{
+ "raw": "/home/claude/d12k/raw.mp4",
+ "day": 12,
+ "label": "day 12 · krillion dive #145",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   1200
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #145",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "ask_y": 1120,
+  "sub": [
+   "the everyday answer scores least. 25 seconds."
+  ],
+  "ask": "name one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 113.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d12k/k113.0.png",
+  "crops": [
+   [
+    255,
+    1200,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 12 · krillion",
+  "words": [
+   "an area of law.",
+   "go rare."
+  ],
+  "words_y": 400,
+  "words_size": 96,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   380
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "what area of law did you pick?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 8.5,
+   "dur": 2.0,
+   "cap": "dive #145. prompt 1:|something that comes in pairs.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 8.5,
+   "e": 29.5,
+   "dur": 2.6,
+   "cap": "twins, with 3 seconds left.|schooler. 30.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 29.5,
+   "e": 51,
+   "dur": 2.2,
+   "cap": "prompt 2: a tv show|with a movie based on it.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 51,
+   "e": 56,
+   "dur": 2.0,
+   "cap": "breaking bad. schooler. 30.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 56,
+   "e": 64,
+   "dur": 2.2,
+   "cap": "prompt 3: a city in china or russia.|wuxian.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 64,
+   "e": 69.5,
+   "dur": 2.6,
+   "cap": "deep cut. 85.|'true obscurity. few go this deep.'",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 69.5,
+   "e": 88.5,
+   "dur": 2.6,
+   "cap": "prompt 4: a dentist procedure.|tonsils? no echo.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 88.5,
+   "e": 99.5,
+   "dur": 2.6,
+   "cap": "fill, with 3 seconds left.|the game: filling. plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 99.5,
+   "e": 110,
+   "dur": 2.4,
+   "cap": "prompt 5: headphones or earbuds.|xiaomi. rare. 60.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 110,
+   "e": 113.6,
+   "dur": 1.6,
+   "cap": "this is where I asked you.|an area of law.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 113.6,
+   "e": 114.8,
+   "dur": 1.2,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 114.8,
+   "e": 122.2,
+   "dur": 3.0,
+   "cap": "bird. the game: 'bird law.'|rare. 60.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 122.2,
+   "e": 124.5,
+   "dur": 2.4,
+   "cap": "I thought bird law was a joke|from it's always sunny.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 124.5,
+   "e": 137.5,
+   "dur": 2.6,
+   "cap": "prompt 7: an app with|100,000 ratings. muse.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 137.5,
+   "e": 141,
+   "dur": 2.0,
+   "cap": "the game: muse from meta.|rare. 60.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 141,
+   "e": 148.5,
+   "dur": 3.2,
+   "cap": "335. better than 63%.|my second-best dive.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.3,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "bird law: about birds.",
+    "case law: from cases."
+   ],
+   "small": [
+    "english compounds leave the link unsaid."
+   ]
+  }
+ ]
+}
