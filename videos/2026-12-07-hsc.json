@@ -1,0 +1,23 @@
+[
+ {"s": 3.0, "e": 4.2, "text": "D, T, C, O:|no word possible."},
+ {"s": 4.2, "e": 6.8, "text": "V, E, D, Y. Best possible:|*2 words*, 180 points."},
+ {"s": 6.8, "e": 9.0, "text": "*COD.* +30.|1 of the 2."},
+ {"s": 9.0, "e": 29.8, "text": "O, L, D, V.|*2 words*, 120 points."},
+ {"s": 29.8, "e": 33.0, "text": "*ODE* and *LOT!* COMBO ×2!|+120, best possible drop!"},
+ {"s": 33.0, "e": 50.6, "text": "R, T, N, A.|*1 word*, 30 points. Hmm..."},
+ {"s": 50.6, "e": 54.0, "text": "No word.|Streak gone."},
+ {"s": 54.0, "e": 59.6, "text": "I, S, E, F.|*1 word*, 60 points."},
+ {"s": 59.6, "e": 62.5, "text": "*SIN.* +30.|Not the 60 one."},
+ {"s": 62.5, "e": 77.0, "text": "E, G, J, R.|*1 word*, 30 points."},
+ {"s": 77.0, "e": 80.0, "text": "Missed it.|No word again."},
+ {"s": 80.0, "e": 89.0, "text": "O, P, E, N.|*1 word*, 90 points!"},
+ {"s": 89.0, "e": 92.3, "text": "*POD.* +30.|Not the 90. Ouch."},
+ {"s": 92.3, "e": 95.8, "text": "O, S, C, R. Best possible:|*3 words!* 360 points!"},
+ {"s": 95.8, "e": 99.0, "text": "*CONE, CON, ONE!*|COMBO ×3! *All 3!*"},
+ {"s": 99.0, "e": 104.0, "text": "+360, best possible drop!|210 to *570*."},
+ {"s": 104.0, "e": 121.3, "text": "G, O, A, S. *2 words*, 300.|*1 more* for the +300 bonus!"},
+ {"s": 121.3, "e": 124.0, "text": "No word.|Bonus gone."},
+ {"s": 124.0, "e": 133.8, "text": "Last block: C, K, T, E.|*1 word*, 30 points."},
+ {"s": 133.8, "e": 137.0, "text": "*GOT!* +30.|Best possible drop."},
+ {"s": 137.0, "e": 140.5, "text": "*600*, first try. New best!|*3 words in one drop.* Finally!"}
+]
