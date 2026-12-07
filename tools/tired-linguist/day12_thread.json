@@ -17,9 +17,9 @@
   "pose_t": 1.2,
   "label": "day 12 · thread #1",
   "lines": [],
-  "ask_y": 1540,
+  "ask_y": 1560,
   "sub": [
-   "letters out: a c d l s u"
+   "(yes, I made this game.)"
   ],
   "ask": "comment your guess. answer at the end.",
   "rewind": {
@@ -36,7 +36,12 @@
     245,
     233
    ]
-  }
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1100
+  ]
  },
  "thumb": {
   "img": "/home/claude/d12t/f_29.png",
@@ -53,15 +58,15 @@
    "six letters.",
    "what's the word?"
   ],
-  "words_y": 360,
-  "words_size": 104,
+  "words_y": 330,
+  "words_size": 112,
   "pose": "sitting up",
   "pose_t": 1.2,
   "pose_frame_t": 1.4,
-  "mascot_size": 250,
+  "mascot_size": 370,
   "mascot_xy": [
-   790,
-   1250
+   690,
+   1170
   ],
   "dim": 0.95
  },
@@ -224,17 +229,13 @@
  ],
  "notes": [
   {
-   "dur": 4.8,
+   "dur": 5.5,
    "big": [
-    "reaper and report",
-    "both start r-e. only one",
-    "has a prefix."
+    "reaper, report:",
+    "only one has a prefix."
    ],
    "small": [
-    "reaper = reap + -er (Old English rīpan).",
-    "report = re- 'back' + Latin portare 'carry'.",
-    "same port as export, transport, portable.",
-    "the false re- is everywhere: read, reach, ready."
+    "report = re- 'back' + latin portare 'carry'."
    ]
   }
  ]
