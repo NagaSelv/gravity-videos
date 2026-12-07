@@ -18,12 +18,6 @@
     "privacy": "public",
     "isAiGenerated": false
   },
-  "instagram": {
-    "account": "@liminawordgame",
-    "caption": "Can you find this six-letter word? 🤔 Thread, puzzle 1: our new daily word game, where arrows show the order of your letters 🧵 The founder's solve, in 3. Could you beat it?\n\nPlay free at liminawordgame.com/thread (link in bio)\n\n#thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame #wordle #puzzles",
-    "shareToFeed": true,
-    "isAiGenerated": false
-  },
   "results": {
     "youtube:@liminawordgame": {
       "status": "scheduled",
@@ -34,5 +28,6 @@
       "privacy": "private",
       "uploadedAt": "2026-12-06T17:06:31.775Z"
     }
-  }
+  },
+  "note": "Superseded by 2026-12-08-thread-1-v2.json (Instagram moved there). Old YouTube upload lrilvwVXLrA to be deleted in YouTube Studio by the owner."
 }
