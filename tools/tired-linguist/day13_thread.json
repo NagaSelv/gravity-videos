@@ -1,0 +1,400 @@
+{
+ "day": 13,
+ "game": "thread",
+ "raw": "/home/claude/d13t/raw.mp4",
+ "raw_y": 430,
+ "header_h": 600,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 1.2,
+  "label": "day 13 \u00b7 thread #2",
+  "lines": [],
+  "ask_y": 1560,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the word. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 441.0,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   900
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d13t/f_441.png",
+  "crops": [
+   [
+    1300,
+    1530,
+    640
+   ],
+   [
+    1890,
+    2205,
+    890
+   ]
+  ],
+  "pad": "0xE8ECF2",
+  "tag": "day 13 \u00b7 thread",
+  "words": [
+   "one letter missing.",
+   "what's the word?"
+  ],
+  "words_y": 300,
+  "words_size": 104,
+  "pose": "sweating",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 360,
+  "mascot_xy": [
+   690,
+   1180
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "thread #3 tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 11.5,
+   "dur": 2.4,
+   "cap": "thread #2. six letters.|(yes, I made this one too.)",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 11.5,
+   "e": 14.5,
+   "dur": 2.6,
+   "cap": "record: o before r.|e, c, d out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 14.5,
+   "e": 25.1,
+   "dur": 1.8,
+   "cap": "then bright.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 25.1,
+   "e": 28.5,
+   "dur": 2.6,
+   "cap": "i before r too.|b, g, h, t out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 28.5,
+   "e": 59.8,
+   "dur": 2.2,
+   "cap": "half a minute. then plumbs.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 59.8,
+   "e": 63.0,
+   "dur": 2.6,
+   "cap": "a u. order unknown.|p, l, m, s out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 63.0,
+   "e": 131.6,
+   "dur": 2.4,
+   "cap": "seventy seconds.|then spanks.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.5,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 131.6,
+   "e": 135.0,
+   "dur": 2.4,
+   "cap": "an n. that's all.|a, k out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 135.0,
+   "e": 156.3,
+   "dur": 1.8,
+   "cap": "then rounds.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 156.3,
+   "e": 160.0,
+   "dur": 2.8,
+   "cap": "u, n, o, in a row.|great. two arrows.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 160.0,
+   "e": 423.3,
+   "dur": 3.8,
+   "cap": "then four and a half minutes.|funoir? unifo? deleted. deleted.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ],
+    [
+     2.8,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 423.3,
+   "e": 434.4,
+   "dur": 2.6,
+   "cap": "frowns: f, w out.|then groins.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.6,
+     "focused"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 434.4,
+   "e": 441.0,
+   "dur": 3.0,
+   "cap": "u, n, i, o, r. in order.|one letter missing.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ],
+    [
+     2.0,
+     "thinking"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 441.0,
+   "e": 470.0,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|what's the sixth letter?",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 470.0,
+   "e": 474.3,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 474.3,
+   "e": 499.9,
+   "dur": 2.8,
+   "cap": "jump. deleted.|then jousts, to test the j.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.6,
+     "focused"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 499.9,
+   "e": 504.0,
+   "dur": 2.4,
+   "cap": "j goes before u.|one arrow.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 504.0,
+   "e": 509.4,
+   "dur": 1.6,
+   "cap": "guess nine.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 509.4,
+   "e": 513.6,
+   "dur": 2.6,
+   "cap": "junior. solved in nine.|the j was there all along.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.5,
+     "unimpressed"
+    ]
+   ],
+   "raw_y": 380
+  },
+  {
+   "s": 513.6,
+   "e": 517.8,
+   "dur": 2.6,
+   "cap": "the benchmark mostly took 4-5.|me: nine. so bad.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "raw_y": 240
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "j came late to english.",
+    "so did I, today."
+   ],
+   "small": [
+    "latin: iunior. j split from i in the 1500s."
+   ]
+  }
+ ]
+}
