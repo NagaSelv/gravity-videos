@@ -1,0 +1,449 @@
+{
+ "raw": "/home/claude/d13geo/raw.mp4",
+ "day": 13,
+ "label": "day 13 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 22.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   500
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d13geo/g22.png",
+  "crops": [
+   [
+    700,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 13 · geoguessr",
+  "words": [
+   "which country?",
+   "nothing to read."
+  ],
+  "words_y": 1180,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "how would you have known?",
+ "pieces": [
+  {
+   "s": 1,
+   "e": 30,
+   "dur": 2.6,
+   "cap": "round 1: wheat fields, dirt roads,|a stop sign. nothing to read.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 30,
+   "e": 95,
+   "dur": 2.6,
+   "cap": "a minute more of looking.|mountains on the horizon.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 95,
+   "e": 98.5,
+   "dur": 2.0,
+   "cap": "I pinned the united states.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 98.5,
+   "e": 103.4,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 103.4,
+   "e": 107.5,
+   "dur": 2.8,
+   "cap": "south africa. 0 points.|how do people know this?",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 108,
+   "e": 150,
+   "dur": 2.4,
+   "cap": "round 2: flats, a pickup,|a billboard.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 182,
+   "dur": 2.6,
+   "cap": "a shop sign: helvacı zuhal.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 182,
+   "e": 187.4,
+   "dur": 1.8,
+   "cap": "I pinned indonesia.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 187.4,
+   "e": 191.5,
+   "dur": 2.4,
+   "cap": "turkey. 16 points.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 192,
+   "e": 208,
+   "dur": 2.4,
+   "cap": "round 3: an old building,|wires everywhere.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 208,
+   "e": 209.4,
+   "dur": 1.4,
+   "cap": "I pinned mexico.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 209.4,
+   "e": 212,
+   "dur": 2.2,
+   "cap": "ecuador. 396.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 212,
+   "e": 218,
+   "dur": 1.6,
+   "cap": "round 4: a village street.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 218,
+   "e": 225,
+   "dur": 2.6,
+   "cap": "a poster in portuguese.|the price: €34.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 225,
+   "e": 276,
+   "dur": 2.2,
+   "cap": "then walls, vans, side streets.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 276,
+   "e": 280.4,
+   "dur": 1.6,
+   "cap": "I pinned brazil.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 280.4,
+   "e": 284,
+   "dur": 2.4,
+   "cap": "portugal. 14 points.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 284.4,
+   "e": 288,
+   "dur": 1.6,
+   "cap": "round 5: a winter location.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 288,
+   "e": 350,
+   "dur": 2.8,
+   "cap": "wooden houses, a church,|red cladding.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 350,
+   "e": 354.3,
+   "dur": 1.6,
+   "cap": "I pinned germany.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 354.3,
+   "e": 357.5,
+   "dur": 2.6,
+   "cap": "norway. 2,962.|the round that saved it.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 357.5,
+   "e": 362.4,
+   "dur": 3.0,
+   "cap": "3,388. bronze.|my worst geoguessr yet.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "helvacı: 'halva seller'.",
+    "its vowel matches helva's."
+   ],
+   "small": [
+    "turkish: kitapçı, sütçü, gözlükçü."
+   ]
+  }
+ ]
+}
