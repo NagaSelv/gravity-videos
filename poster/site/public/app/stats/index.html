@@ -397,7 +397,7 @@ function buildChartData() {
     }
     // Run from the first to the last day that has any views: old posts with no numbers,
     // and today's scheduled or just-posted videos, would otherwise pin the line at 0.
-    const withViews = Object.values(buckets).flatMap((b) => Object.entries(b).filter(([, v]) => v.views > 0).map(([d]) => d)).sort();
+    const withViews = Object.values(buckets).flatMap((b) => Object.entries(b).filter(([d, v]) => v.views > 0 && d < today).map(([d]) => d)).sort();
     if (!withViews.length) return { days: [], series: [] };
     days = dayList(withViews[0], withViews[withViews.length - 1]);
   } else {
@@ -444,7 +444,7 @@ function drawChart() {
       ? `Growth needs at least two days of history. Daily totals are saved each night from ${historyDays?.[0] ? dayLabel(historyDays[0].day) : "today"}, so this fills in from tomorrow.`
       : "Running totals as of each day's snapshot (taken about 11:30pm Singapore time). TikTok counts lag about a day.");
   } else {
-    note.push("Each video's current numbers, counted on the day it was posted. Days with nothing posted show 0.");
+    note.push("Each video's current numbers, counted on the day it was posted, up to yesterday (today's videos are still collecting views). Days with nothing posted show 0.");
   }
   $("chartNote").textContent = note.join(" ");
   $("plats").innerHTML = PLATS.map(([k, l]) => `<button class="plat ${plats.has(k) ? "" : "off"}" data-p="${k}" aria-pressed="${plats.has(k)}">${l}</button>`).join(" ");
