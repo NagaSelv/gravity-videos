@@ -45,6 +45,33 @@
   .sorted::after{content:" ▾"} .sorted.asc::after{content:" ▴"}
   .note{border-left:3px solid var(--warn);padding:8px 12px;border-radius:6px;margin-bottom:14px;font-size:.9rem;background:color-mix(in srgb,var(--warn) 8%,transparent)}
   .hidden{display:none}
+  /* chart: series colors validated (light + dark, all-pairs) */
+  :root{--s1:#257de0;--s2:#f47230;--s3:#00b894;--grid:#ecebe6}
+  @media (prefers-color-scheme:dark){:root{--s1:#338ced;--s2:#e76624;--s3:#00a888;--grid:#2b2f34}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+  .chart-head{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:10px}
+  .chart-head h2{font-size:1rem;margin:0 auto 0 0}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+  .seg button{border:none;border-radius:0;padding:5px 11px;font-size:.85rem;background:var(--card);color:var(--muted)}
+  .seg button.on{background:var(--accent);color:#fff}
+  .plat{font-size:.85rem;padding:4px 10px;border-radius:99px}
+  .plat.off{opacity:.45;text-decoration:line-through}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--ink);margin:0 0 6px}
+  .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+  #chart{position:relative}
+  .panel{position:relative}
+  .panel svg{display:block;width:100%;overflow:visible}
+  .panel .ptitle{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:6px 0 0}
+  .panel .ptitle b{color:var(--ink);font-size:.95rem;letter-spacing:0;text-transform:none;margin-left:6px}
+  .axis text{fill:var(--muted);font-size:11px}
+  .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.82rem;box-shadow:0 4px 16px rgba(0,0,0,.12);white-space:nowrap;z-index:5}
+  .tip table{min-width:0;font-size:.82rem}
+  .tip td,.tip th{border:none;padding:1px 6px;text-align:right}
+  .tip th{position:static;cursor:default;font-weight:600}
+  #chartTable{max-height:340px;overflow:auto;margin-top:8px}
+  #chartTable table{min-width:0}
+  .gamechips{margin:-6px 0 14px}
+  .legend.hidden,.tip.hidden,#chart.hidden{display:none}
 </style>
 </head>
 <body>
@@ -69,7 +96,23 @@
       <button id="clearQ" class="hidden" aria-label="Clear">✕</button>
     </div>
   </div>
+  <div class="chips gamechips" id="games"></div>
   <div class="totals" id="totals"></div>
+
+  <section class="card" id="chartCard" aria-label="Views, likes and comments by day">
+    <div class="chart-head">
+      <h2>By day</h2>
+      <div class="seg" id="mode"><button data-v="publish" class="on">By publish day</button><button data-v="growth">Growth over time</button></div>
+      <div class="seg" id="split"><button data-v="none" class="on">One line</button><button data-v="platform">By platform</button><button data-v="account">By account</button></div>
+      <div class="seg" id="range"><button data-v="14">14 days</button><button data-v="30" class="on">30 days</button><button data-v="all">All</button></div>
+      <div id="plats"></div>
+      <button id="asTable" class="plat">Show as table</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="chart"></div>
+    <div id="chartTable" class="hidden"></div>
+    <p class="muted" id="chartNote" style="margin:6px 0 0"></p>
+  </section>
 
   <div class="wrap">
     <table>
@@ -119,6 +162,21 @@ const matches = (r) => {
   return words.every((w) => hay.includes(w));
 };
 
+const GAMES = [["Orbitle","orbitle"],["Wordle","wordle"],["Krillion","krillion"],["GeoGuessr","geoguessr"],["Thread","thread"],["Limina","limina"],["Gravity","gravity"]];
+function gameOf(title, file) {
+  const s = `${title || ""} ${file || ""}`.toLowerCase();
+  const g = GAMES.find(([, k]) => s.includes(k));
+  return g ? g[0] : "Other";
+}
+let game = new URLSearchParams(location.search).get("game") || "All";
+function brandFromText(s) {
+  s = (s || "").toLowerCase();
+  if (s.includes("limina")) return "Limina";
+  if (s.includes("gravity")) return "Gravity";
+  if (s.includes("tired")) return "The Tired Linguist";
+  return "Other";
+}
+
 function brandOf(r) {
   const s = `${r.youtube?.channel || ""} ${r.instagram?.account || ""} ${r.tiktok?.account || ""}`.toLowerCase();
   if (s.includes("limina")) return "Limina";
@@ -140,6 +198,7 @@ function stateCell(p, platform, span) {
 function render() {
   const rows = visibleRows();
   updateExportLabel();
+  drawChart();
   const c = COLS.find((x) => x.key === sort.key);
   rows.sort((a, b) => {
     const va = c.get(a), vb = c.get(b);
@@ -178,11 +237,11 @@ function render() {
 }
 
 function visibleRows() {
-  return data ? data.rows.filter((r) => (brand === "All" || r.brand === brand) && matches(r)) : [];
+  return data ? data.rows.filter((r) => (brand === "All" || r.brand === brand) && (game === "All" || r.game === game) && matches(r)) : [];
 }
 
 function updateExportLabel() {
-  const filtered = brand !== "All" || query;
+  const filtered = brand !== "All" || game !== "All" || query;
   $("exportCsv").textContent = filtered ? `Export ${visibleRows().length} to CSV` : "Export CSV";
 }
 
@@ -205,7 +264,7 @@ function exportCsv() {
   };
   const csv = "\ufeff" + [head, ...rows].map((row) => row.map(q).join(",")).join("\r\n") + "\r\n";
   const stamp = new Date(data.fetchedAt).toISOString().slice(0, 10);
-  const suffix = [brand !== "All" ? brand : "", query].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const suffix = [brand !== "All" ? brand : "", game !== "All" ? game : "", query].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
   a.download = `poster-stats-${stamp}${suffix ? "-" + suffix : ""}.csv`;
@@ -214,7 +273,15 @@ function exportCsv() {
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
 
+function renderGames() {
+  if (!data) return;
+  const present = new Set(data.rows.map((r) => r.game));
+  const games = ["All", ...GAMES.map(([g]) => g).filter((g) => present.has(g)), ...(present.has("Other") ? ["Other"] : [])];
+  $("games").innerHTML = `<span class="muted" style="align-self:center">Game</span>` + games.map((g) => `<button class="chip ${g === game ? "on" : ""}" data-g="${esc(g)}">${esc(g)}</button>`).join("");
+}
+
 function renderChips() {
+  renderGames();
   const brands = ["All", ...new Set(data.rows.map((r) => r.brand))];
   $("chips").innerHTML = brands.map((b) => `<button class="chip ${b === brand ? "on" : ""}" data-b="${esc(b)}">${esc(b)}</button>`).join("");
 }
@@ -226,7 +293,7 @@ async function load(refresh) {
   const d = await res.json();
   if (!res.ok) { $("when").textContent = `Couldn't load stats: ${d.error || res.status}`; return; }
   data = d;
-  data.rows.forEach((r) => (r.brand = brandOf(r)));
+  data.rows.forEach((r) => { r.brand = brandOf(r); r.game = gameOf(r.title, r.file); });
   const mins = Math.round((Date.now() - new Date(d.fetchedAt)) / 60000);
   const ttAge = d.notes?.tiktokUpdatedAt ? ` · TikTok numbers from Buffer, updated ${new Date(d.notes.tiktokUpdatedAt).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : "";
   $("when").textContent = `Updated ${mins < 1 ? "just now" : mins + " min ago"}${ttAge}${d.error ? ` · refresh failed: ${d.error}` : ""}`;
@@ -238,6 +305,7 @@ async function load(refresh) {
   $("notes").innerHTML = notes.map((n) => `<div class="note">${n}</div>`).join("");
   renderChips();
   render();
+  loadHistory();
 }
 
 $("cols").addEventListener("click", (e) => {
@@ -246,6 +314,12 @@ $("cols").addEventListener("click", (e) => {
   render();
 });
 $("chips").addEventListener("click", (e) => { const b = e.target.dataset.b; if (b) { brand = b; renderChips(); render(); } });
+$("games").addEventListener("click", (e) => {
+  const g = e.target.dataset.g; if (!g) return;
+  game = g;
+  const u = new URL(location.href); game === "All" ? u.searchParams.delete("game") : u.searchParams.set("game", game); history.replaceState(null, "", u);
+  renderChips(); render();
+});
 $("refresh").addEventListener("click", () => load(true));
 $("exportCsv").addEventListener("click", exportCsv);
 $("q").value = query;
@@ -259,6 +333,217 @@ $("q").addEventListener("input", () => {
   if (data) render();
 });
 $("clearQ").addEventListener("click", () => { $("q").value = ""; $("q").dispatchEvent(new Event("input")); $("q").focus(); });
+
+// ================= Chart: views, likes, comments by day (three panels, one shared day axis) =================
+const PLATS = [["youtube", "YouTube", "yt"], ["instagram", "Instagram", "ig"], ["tiktok", "TikTok", "tt"]];
+const METRICS = [["views", "Views"], ["likes", "Likes"], ["comments", "Comments"]];
+const SERIES_COLOR = {
+  none: { All: "var(--s1)" },
+  platform: { youtube: "var(--s1)", instagram: "var(--s2)", tiktok: "var(--s3)" },
+  account: { "The Tired Linguist": "var(--s1)", Gravity: "var(--s2)", Limina: "var(--s3)", Other: "var(--muted)" },
+};
+const PLAT_LABEL = Object.fromEntries(PLATS.map(([k, l]) => [k, l]));
+let chartMode = "publish", split = "none", range = "30", plats = new Set(PLATS.map(([k]) => k)), asTable = false;
+let historyDays = null;
+
+const sgDayOf = (iso) => new Date(new Date(iso).getTime() + 8 * 3600e3).toISOString().slice(0, 10);
+const addDays = (day, n) => new Date(Date.parse(day + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+const dayLabel = (day) => new Date(day + "T00:00:00Z").toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: "UTC" });
+
+async function loadHistory() {
+  try {
+    const r = await fetch("/api/stats/history", { credentials: "same-origin" });
+    if (r.ok) historyDays = (await r.json()).days || [];
+  } catch {}
+  drawChart();
+}
+
+function dayList(minDay, maxDay) {
+  const start = range === "all" ? minDay : [minDay, addDays(maxDay, -(+range - 1))].sort()[1];
+  const out = [];
+  for (let d = start; d && d <= maxDay; d = addDays(d, 1)) out.push(d);
+  return out;
+}
+
+function seriesKeyOrder() {
+  if (split === "platform") return PLATS.map(([k]) => k).filter((k) => plats.has(k));
+  if (split === "account") return ["The Tired Linguist", "Gravity", "Limina", "Other"];
+  return ["All"];
+}
+
+// Adds one video's platform numbers into the series buckets for a day.
+function addInto(buckets, day, rowBrand, platKey, m) {
+  if (!m) return;
+  const key = split === "platform" ? platKey : split === "account" ? rowBrand : "All";
+  const b = (buckets[key] ??= {});
+  const d = (b[day] ??= { views: 0, likes: 0, comments: 0 });
+  d.views += m[0] || 0; d.likes += m[1] || 0; d.comments += m[2] || 0;
+}
+
+function buildChartData() {
+  const today = sgDayOf(new Date().toISOString());
+  const buckets = {};
+  let days = [];
+  if (chartMode === "publish") {
+    const rows = visibleRows().filter((r) => r.date && sgDayOf(r.date) <= today);
+    if (!rows.length) return { days: [], series: [] };
+    for (const r of rows) {
+      const day = sgDayOf(r.date);
+      for (const [k, , short] of PLATS) {
+        if (!plats.has(k)) continue;
+        const p = r[k];
+        if (p && p.views != null) addInto(buckets, day, r.brand, k, [p.views, p.likes, p.comments]);
+      }
+    }
+    // End at the last day with posts: today's videos have had no time to collect views yet.
+    const all = rows.map((r) => sgDayOf(r.date)).sort();
+    days = dayList(all[0], all[all.length - 1]);
+  } else {
+    const snaps = historyDays || [];
+    if (!snaps.length) return { days: [], series: [] };
+    for (const snap of snaps) {
+      for (const x of snap.rows) {
+        const r = { title: x.t, file: x.k, brand: brandFromText(x.a), game: gameOf(x.t, x.k) };
+        if ((brand !== "All" && r.brand !== brand) || (game !== "All" && r.game !== game) || !matches(r)) continue;
+        for (const [k, , short] of PLATS) if (plats.has(k)) addInto(buckets, snap.day, r.brand, k, x[short]);
+      }
+    }
+    days = dayList(snaps[0].day, snaps[snaps.length - 1].day);
+  }
+  const series = seriesKeyOrder()
+    .filter((k) => buckets[k])
+    .map((k) => ({
+      key: k,
+      label: k === "All" ? "All selected" : PLAT_LABEL[k] || k,
+      color: SERIES_COLOR[split][k] || "var(--muted)",
+      values: Object.fromEntries(METRICS.map(([m]) => [m, days.map((d) => {
+        const v = buckets[k][d];
+        // Growth mode has no point for a day without a snapshot; publish mode counts it as 0 posted.
+        return v ? v[m] : chartMode === "growth" ? null : 0;
+      })])),
+    }));
+  return { days, series };
+}
+
+function niceMax(v) {
+  if (v <= 0) return 4;
+  const p = Math.pow(10, Math.floor(Math.log10(v)));
+  for (const m of [1, 2, 2.5, 4, 5, 10]) if (m * p >= v) return m * p;
+  return 10 * p;
+}
+
+function drawChart() {
+  if (!data) return;
+  const { days, series } = buildChartData();
+  const note = [];
+  if (chartMode === "growth") {
+    const n = historyDays?.length || 0;
+    note.push(n < 2
+      ? `Growth needs at least two days of history. Daily totals are saved each night from ${historyDays?.[0] ? dayLabel(historyDays[0].day) : "today"}, so this fills in from tomorrow.`
+      : "Running totals as of each day's snapshot (taken about 11:30pm Singapore time). TikTok counts lag about a day.");
+  } else {
+    note.push("Each video's current numbers, counted on the day it was posted. Days with nothing posted show 0.");
+  }
+  $("chartNote").textContent = note.join(" ");
+  $("plats").innerHTML = PLATS.map(([k, l]) => `<button class="plat ${plats.has(k) ? "" : "off"}" data-p="${k}" aria-pressed="${plats.has(k)}">${l}</button>`).join(" ");
+  $("legend").innerHTML = series.length >= 2 ? series.map((s) => `<span><i style="background:${s.color}"></i>${esc(s.label)}</span>`).join("") : "";
+
+  if (!days.length || !series.length) {
+    $("chart").innerHTML = `<p class="muted">Nothing to chart for this selection.</p>`;
+    $("chartTable").innerHTML = "";
+    return;
+  }
+
+  // Table view (also the accessible fallback for the lighter series colors)
+  $("chartTable").innerHTML = `<table><thead><tr><th class="l">Day</th>${series.map((s) => METRICS.map(([, ml]) => `<th>${esc(series.length > 1 ? s.label + " " : "")}${ml}</th>`).join("")).join("")}</tr></thead><tbody>${
+    days.map((d, i) => `<tr><td class="l">${dayLabel(d)}</td>${series.map((s) => METRICS.map(([m]) => `<td>${s.values[m][i] ?? ""}</td>`).join("")).join("")}</tr>`).reverse().join("")}</tbody></table>`;
+  $("chartTable").classList.toggle("hidden", !asTable);
+  $("chart").classList.toggle("hidden", asTable);
+  $("legend").classList.toggle("hidden", asTable);
+  $("asTable").textContent = asTable ? "Show as chart" : "Show as table";
+  if (asTable) return;
+
+  const W = Math.max(320, $("chart").clientWidth || 800), H = 130, ML = 44, MR = 14, MT = 10, MB = 22;
+  const x = (i) => ML + (days.length === 1 ? (W - ML - MR) / 2 : (i * (W - ML - MR)) / (days.length - 1));
+  const step = Math.max(1, Math.ceil(days.length / Math.floor((W - ML - MR) / 64)));
+
+  $("chart").innerHTML = METRICS.map(([m, ml], pi) => {
+    const max = niceMax(Math.max(0, ...series.flatMap((s) => s.values[m].filter((v) => v != null))));
+    const y = (v) => MT + (H - MT - MB) * (1 - v / max);
+    const total = chartMode === "growth"
+      ? series.reduce((t, s) => t + ([...s.values[m]].reverse().find((v) => v != null) || 0), 0)
+      : series.reduce((t, s) => t + s.values[m].reduce((a, v) => a + (v || 0), 0), 0);
+    const grid = [0, max / 2, max].map((t) => `<line x1="${ML}" x2="${W - MR}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)" stroke-width="1"/><text x="${ML - 6}" y="${y(t) + 4}" text-anchor="end">${num(Math.round(t))}</text>`).join("");
+    const xlabels = days.map((d, i) => (i % step === 0 || i === days.length - 1) && !(i !== days.length - 1 && days.length - 1 - i < step / 2)
+      ? `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${dayLabel(d)}</text>` : "").join("");
+    const lines = series.map((s) => {
+      let d = "", pen = false;
+      s.values[m].forEach((v, i) => { if (v == null) { pen = false; return; } d += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`; pen = true; });
+      const dots = days.length <= 2 ? s.values[m].map((v, i) => v == null ? "" : `<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="${s.color}"/>`).join("") : "";
+      return `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${dots}`;
+    }).join("");
+    return `<div class="panel" data-m="${m}">
+      <div class="ptitle">${ml}<b>${num(total)}</b> <span class="muted" style="text-transform:none;letter-spacing:0">${chartMode === "growth" ? "now" : "in range"}</span></div>
+      <svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${ml} by day">
+        <g class="axis">${grid}${pi === METRICS.length - 1 ? xlabels : ""}</g>
+        ${lines}
+        <g class="hover"></g>
+        <rect class="hit" x="${ML}" y="0" width="${W - ML - MR}" height="${H}" fill="transparent"/>
+      </svg>
+    </div>`;
+  }).join("") + `<div class="tip hidden" id="tip"></div>`;
+
+  // Crosshair shared by all three panels + one tooltip with every value for that day
+  const panels = [...$("chart").querySelectorAll(".panel")];
+  const maxes = METRICS.map(([m]) => niceMax(Math.max(0, ...series.flatMap((s) => s.values[m].filter((v) => v != null)))));
+  const show = (i, evt) => {
+    panels.forEach((pan, pi) => {
+      const m = METRICS[pi][0], yv = (v) => MT + (H - MT - MB) * (1 - v / maxes[pi]);
+      pan.querySelector(".hover").innerHTML = `<line x1="${x(i)}" x2="${x(i)}" y1="${MT}" y2="${H - MB}" stroke="var(--muted)" stroke-width="1"/>` +
+        series.map((s) => s.values[m][i] == null ? "" : `<circle cx="${x(i)}" cy="${yv(s.values[m][i])}" r="4.5" fill="${s.color}" stroke="var(--card)" stroke-width="2"/>`).join("");
+    });
+    const tip = $("tip");
+    tip.innerHTML = `<b>${dayLabel(days[i])}</b><table><tr><th></th>${METRICS.map(([, ml]) => `<th>${ml}</th>`).join("")}</tr>${
+      series.map((s) => `<tr><td style="text-align:left"><i style="display:inline-block;width:10px;height:3px;border-radius:2px;background:${s.color};vertical-align:middle;margin-right:5px"></i>${esc(s.label)}</td>${METRICS.map(([m]) => `<td>${s.values[m][i] ?? "–"}</td>`).join("")}</tr>`).join("")}</table>`;
+    tip.classList.remove("hidden");
+    const box = $("chart").getBoundingClientRect();
+    const px = (x(i) / W) * box.width;
+    tip.style.left = `${Math.min(Math.max(0, px + 14), box.width - tip.offsetWidth)}px`;
+    tip.style.top = `${Math.max(0, evt.clientY - box.top - tip.offsetHeight - 12)}px`;
+  };
+  const hide = () => { panels.forEach((p) => (p.querySelector(".hover").innerHTML = "")); $("tip").classList.add("hidden"); };
+  panels.forEach((pan) => {
+    const rect = pan.querySelector(".hit"), svg = pan.querySelector("svg");
+    const at = (evt) => {
+      const b = svg.getBoundingClientRect();
+      const sx = ((evt.clientX - b.left) / b.width) * W;
+      const i = days.length === 1 ? 0 : Math.round(((sx - ML) / (W - ML - MR)) * (days.length - 1));
+      show(Math.min(days.length - 1, Math.max(0, i)), evt);
+    };
+    rect.addEventListener("pointermove", at);
+    rect.addEventListener("pointerdown", at);
+    rect.addEventListener("pointerleave", hide);
+  });
+}
+
+function segClick(id, set) {
+  $(id).addEventListener("click", (e) => {
+    const v = e.target.dataset.v; if (!v) return;
+    $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === v));
+    set(v); drawChart();
+  });
+}
+segClick("mode", (v) => (chartMode = v));
+segClick("split", (v) => (split = v));
+segClick("range", (v) => (range = v));
+$("plats").addEventListener("click", (e) => {
+  const p = e.target.dataset.p; if (!p) return;
+  if (plats.has(p) && plats.size > 1) plats.delete(p); else plats.add(p);
+  drawChart();
+});
+$("asTable").addEventListener("click", () => { asTable = !asTable; drawChart(); });
+window.addEventListener("resize", () => { clearTimeout(window.__rz); window.__rz = setTimeout(drawChart, 150); });
+
 load(false);
 </script>
 </body>

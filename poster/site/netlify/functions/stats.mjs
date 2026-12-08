@@ -1,327 +1,36 @@
-// GET /api/stats → per-video YouTube and Instagram numbers for everything the poster published.
-// Reads the post files from GitHub, then asks each platform for current counts.
-// Cached for 30 minutes; ?refresh=1 forces a fresh fetch.
-import { getStore } from "@netlify/blobs";
+// GET /api/stats → per-video numbers (cached 30 min; ?refresh=1 forces a fresh fetch).
+// GET /api/stats/history → the daily snapshots, for the growth chart.
 import { json, requireAuth } from "../lib/session.mjs";
-import { channelsStore, accessTokenFor } from "../lib/google.mjs";
-import { igStore, FB_GRAPH } from "../lib/instagram.mjs";
+import { buildStats, cache, saveSnapshot, historyStore } from "../lib/stats-core.mjs";
 
-const REPO = "NagaSelv/gravity-videos";
 const CACHE_MS = 30 * 60 * 1000;
-const MAX_POSTS = 120;
 
-const cache = () => getStore({ name: "stats-cache", consistency: "strong" });
-
-async function listPostFiles() {
-  const token = process.env.GITHUB_DISPATCH_TOKEN;
-  const res = await fetch(`https://api.github.com/repos/${REPO}/contents/posts?ref=main`, {
-    headers: {
-      accept: "application/vnd.github+json",
-      "user-agent": "tired-linguist-poster-stats",
-      ...(token ? { authorization: `Bearer ${token}` } : {}),
-    },
-  });
-  if (!res.ok) throw new Error(`Couldn't list posts on GitHub (${res.status})`);
-  const files = await res.json();
-  return files
-    .filter((f) => f.name.endsWith(".json"))
-    .sort((a, b) => b.name.localeCompare(a.name))
-    .slice(0, MAX_POSTS);
-}
-
-function firstLine(s) {
-  return (s || "").split("\n")[0].trim();
-}
-
-async function loadPosts() {
-  const files = await listPostFiles();
-  const posts = await Promise.all(
-    files.map((f) =>
-      fetch(f.download_url)
-        .then((r) => (r.ok ? r.json() : null))
-        .then((p) => p && { file: f.name.replace(/\.json$/, ""), ...p })
-        .catch(() => null)
-    )
-  );
-  return posts.filter(Boolean);
-}
-
-async function youtubeStats(posts) {
-  // videoId → channel title, grouped by channel so each channel's token reads its own videos.
-  const byChannel = new Map();
-  for (const p of posts) {
-    for (const [key, r] of Object.entries(p.results || {})) {
-      if (!key.startsWith("youtube:") || !r?.videoId) continue;
-      const k = r.channel || key.slice(8);
-      if (!byChannel.has(k)) byChannel.set(k, []);
-      byChannel.get(k).push(r.videoId);
-    }
-  }
-  const store = channelsStore();
+async function history() {
+  const store = historyStore();
   const { blobs } = await store.list();
-  const channels = (await Promise.all(blobs.map((b) => store.get(b.key, { type: "json" })))).filter(Boolean);
-  const findChannel = (name) => {
-    const n = name.toLowerCase();
-    return channels.find((c) => c.title.toLowerCase() === n || (c.handle || "").toLowerCase() === n || c.id === name);
-  };
-
-  const out = {};
-  const errors = [];
-  await Promise.all(
-    [...byChannel].map(async ([name, ids]) => {
-      const ch = findChannel(name) || channels[0];
-      if (!ch) return;
-      try {
-        const token = await accessTokenFor(ch.id);
-        for (let i = 0; i < ids.length; i += 50) {
-          const batch = ids.slice(i, i + 50);
-          const res = await fetch(
-            `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=${batch.join(",")}`,
-            { headers: { authorization: `Bearer ${token}` } }
-          );
-          const data = await res.json();
-          if (!res.ok) throw new Error(data?.error?.message || `YouTube ${res.status}`);
-          const found = new Set();
-          for (const v of data.items || []) {
-            found.add(v.id);
-            const s = v.statistics || {};
-            const scheduled = v.status?.privacyStatus === "private" && v.status?.publishAt && new Date(v.status.publishAt) > new Date();
-            out[v.id] = {
-              views: +s.viewCount || 0,
-              likes: +s.likeCount || 0,
-              comments: +s.commentCount || 0,
-              state: scheduled ? "scheduled" : v.status?.privacyStatus || "public",
-            };
-          }
-          for (const id of batch) if (!found.has(id)) out[id] = { state: "deleted" };
-        }
-      } catch (e) {
-        errors.push(`${name}: ${e.message}`);
-      }
-    })
-  );
-  return { stats: out, errors };
-}
-
-async function instagramStats(posts) {
-  const store = igStore();
-  const { blobs } = await store.list();
-  const accounts = (await Promise.all(blobs.map((b) => store.get(b.key, { type: "json" })))).filter(Boolean);
-  const tokenFor = (handle) => {
-    const h = (handle || "").toLowerCase().replace(/^@/, "");
-    return (accounts.find((a) => a.username.toLowerCase() === h) || accounts[0])?.accessToken;
-  };
-
-  const out = {};
-  let insightsError = null;
-  const jobs = [];
-  for (const p of posts) {
-    for (const [key, r] of Object.entries(p.results || {})) {
-      if (!key.startsWith("instagram:") || !r?.mediaId) continue;
-      const token = tokenFor(r.channel || key.slice(10));
-      if (!token) continue;
-      jobs.push(
-        (async () => {
-          const q = (path, params) =>
-            fetch(`${FB_GRAPH}/${path}?${new URLSearchParams({ ...params, access_token: token })}`).then((x) => x.json());
-          const [m, ins] = await Promise.all([
-            q(r.mediaId, { fields: "like_count,comments_count" }),
-            q(`${r.mediaId}/insights`, { metric: "views,reach,saved,shares" }),
-          ]);
-          if (m.error) {
-            out[r.mediaId] = { state: /does not exist|unsupported get/i.test(m.error.message) ? "deleted" : "error", error: m.error.message };
-            return;
-          }
-          const s = { likes: m.like_count ?? null, comments: m.comments_count ?? null, state: "public" };
-          if (ins.error) insightsError ??= ins.error.message;
-          for (const metric of ins.data || []) s[metric.name] = metric.values?.[0]?.value ?? metric.total_value?.value ?? null;
-          out[r.mediaId] = s;
-        })().catch((e) => {
-          out[r.mediaId] = { state: "error", error: e.message };
-        })
-      );
-    }
-  }
-  await Promise.all(jobs);
-  return { stats: out, insightsError };
-}
-
-// ---- TikTok (posted through Buffer; read with a personal Buffer API key) ----
-const BUFFER_API = "https://api.buffer.com";
-const BUFFER_PAGES = 5; // up to 500 sent posts
-// Fallback if Buffer's channel list can't be read: the TikTok channels connected in Buffer.
-const KNOWN_TIKTOK_CHANNELS = [
-  ["6b0a83a18541f09ecbcfcc38", "thetiredlinguist"],
-  ["6b05086a8541f09ecb82cfc5", "gravitythewordgam"],
-  ["6b04f4628541f09ecb81ea86", "liminawg"],
-];
-
-async function buffer(query) {
-  const res = await fetch(BUFFER_API, {
-    method: "POST",
-    headers: { "content-type": "application/json", authorization: `Bearer ${process.env.BUFFER_API_KEY}` },
-    body: JSON.stringify({ query }),
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok || data.errors?.length) throw new Error(data.errors?.[0]?.message || `Buffer API ${res.status}`);
-  return data.data;
-}
-
-function brandOf(s) {
-  s = (s || "").toLowerCase();
-  if (s.includes("limina")) return "Limina";
-  if (s.includes("gravity")) return "Gravity";
-  if (s.includes("tired")) return "The Tired Linguist";
-  return "Other";
-}
-
-// "videos/x.mp4" from either a repo path or a raw.githubusercontent.com URL (any of the video repos).
-function repoPathOf(v) {
-  if (!v) return null;
-  const m = String(v).match(/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(.+)$/i);
-  return m ? decodeURIComponent(m[1]) : v;
-}
-
-// The repo path of the video Buffer posted, e.g. "tired-linguist/day08_krillion.mp4".
-// Buffer's thumbnail URL carries the original GitHub link in its url= parameter.
-function videoPathOf(node) {
-  for (const a of node.assets || []) {
-    for (const u of [a.thumbnail, a.source]) {
-      if (!u) continue;
-      try {
-        const inner = new URL(u).searchParams.get("url") || u;
-        const m = decodeURIComponent(inner).match(/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(.+\.(?:mp4|mov))/i);
-        if (m) return m[1];
-      } catch {}
-    }
-  }
-  return null;
-}
-
-async function tiktokStats() {
-  if (!process.env.BUFFER_API_KEY) return { posts: [], error: null, missingKey: true };
-  try {
-    let orgId = process.env.BUFFER_ORG_ID;
-    if (!orgId) {
-      const a = await buffer(`query { account { organizations { id } } }`);
-      orgId = a.account.organizations[0].id;
-    }
-    const ch = await buffer(`query { channels(input: { organizationId: ${JSON.stringify(orgId)} }) { id name service } }`)
-      .catch(() => null);
-    let tiktokChannels = new Map((ch?.channels || []).filter((c) => c.service === "tiktok").map((c) => [c.id, c.name]));
-    if (!tiktokChannels.size) tiktokChannels = new Map(KNOWN_TIKTOK_CHANNELS);
-
-    const posts = [];
-    let after = null;
-    for (let page = 0; page < BUFFER_PAGES; page++) {
-      const chFilter = tiktokChannels.size ? `, channelIds: ${JSON.stringify([...tiktokChannels.keys()])}` : "";
-      const d = await buffer(
-        `query {
-          posts(first: 100${after ? `, after: ${JSON.stringify(after)}` : ""}, input: { organizationId: ${JSON.stringify(orgId)}, filter: { status: [sent]${chFilter} } }) {
-            edges { node {
-              id text dueAt sentAt channelId
-              assets { __typename ... on VideoAsset { source thumbnail } }
-              metrics { type value }
-              metricsUpdatedAt
-            } }
-            pageInfo { endCursor hasNextPage }
-          }
-        }`
-      );
-      for (const { node } of d.posts.edges) {
-        if (tiktokChannels.size && !tiktokChannels.has(node.channelId)) continue;
-        const m = Object.fromEntries((node.metrics || []).map((x) => [x.type, x.value]));
-        const account = tiktokChannels.get(node.channelId) || "";
-        posts.push({
-          id: node.id,
-          account,
-          brand: brandOf(account),
-          title: firstLine(node.text),
-          date: node.sentAt || node.dueAt,
-          video: videoPathOf(node),
-          views: m.views ?? null,
-          likes: m.reactions ?? null,
-          comments: m.comments ?? null,
-          shares: m.shares ?? null,
-          reach: m.reach ?? null,
-          avgWatch: m.averageTimeWatched ?? null,
-          updatedAt: node.metricsUpdatedAt || null,
-          state: "public",
-        });
-      }
-      if (!d.posts.pageInfo.hasNextPage) break;
-      after = d.posts.pageInfo.endCursor;
-    }
-    return { posts, error: null };
-  } catch (e) {
-    return { posts: [], error: e.message };
-  }
-}
-
-async function buildStats() {
-  const posts = await loadPosts();
-  const [yt, ig, tt] = await Promise.all([youtubeStats(posts), instagramStats(posts), tiktokStats()]);
-
-  // TikTok posts by the repo video they used, so each can join its video's row.
-  const ttByVideo = new Map();
-  for (const t of tt.posts) {
-    if (!t.video) continue;
-    if (!ttByVideo.has(t.video)) ttByVideo.set(t.video, []);
-    ttByVideo.get(t.video).push(t);
-  }
-  const usedTt = new Set();
-
-  const rows = [];
-  for (const p of posts) {
-    const res = p.results || {};
-    const ytTarget = [].concat(p.youtube || [])[0];
-    const igTarget = [].concat(p.instagram || [])[0];
-    const ytRes = Object.entries(res).find(([k, r]) => k.startsWith("youtube:") && r?.videoId)?.[1];
-    const igRes = Object.entries(res).find(([k, r]) => k.startsWith("instagram:") && r?.mediaId)?.[1];
-    if (!ytRes && !igRes) continue;
-    const rowBrand = brandOf(`${ytRes?.channel || ""} ${igRes?.channel || ""}`);
-    const candidates = (ttByVideo.get(repoPathOf(p.video || p.videoUrl)) || []).filter((t) => !usedTt.has(t.id));
-    const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
-    if (ttPost) usedTt.add(ttPost.id);
-    rows.push({
-      file: p.file,
-      date: p.publishAt || igRes?.publishedAt || ytRes?.uploadedAt || null,
-      title: ytTarget?.title || firstLine(igTarget?.caption) || p.file,
-      youtube: ytRes ? { channel: ytRes.channel, url: ytRes.url, id: ytRes.videoId, ...(yt.stats[ytRes.videoId] || {}) } : null,
-      instagram: igRes ? { account: igRes.channel, url: igRes.url, id: igRes.mediaId, ...(ig.stats[igRes.mediaId] || {}) } : null,
-      tiktok: ttPost,
-    });
-  }
-  // TikTok posts with no matching post file (e.g. posted before the poster existed) get their own rows.
-  for (const t of tt.posts) {
-    if (usedTt.has(t.id)) continue;
-    rows.push({ file: "", date: t.date, title: t.title || "(TikTok post)", youtube: null, instagram: null, tiktok: t });
-  }
-  rows.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  return {
-    fetchedAt: new Date().toISOString(),
-    rows,
-    notes: {
-      youtubeErrors: yt.errors,
-      instagramInsights: ig.insightsError, // views/reach/saves/shares need instagram_manage_insights
-      tiktok: tt.missingKey ? "missing_key" : tt.error,
-      tiktokUpdatedAt: tt.posts.reduce((m, t) => (t.updatedAt && t.updatedAt > m ? t.updatedAt : m), "") || null,
-    },
-  };
+  const days = (await Promise.all(blobs.map((b) => store.get(b.key, { type: "json" })))).filter(Boolean);
+  days.sort((a, b) => a.day.localeCompare(b.day));
+  return json({ days });
 }
 
 export default async (req) => {
   const denied = requireAuth(req);
   if (denied) return denied;
-  const refresh = new URL(req.url).searchParams.get("refresh") === "1";
+  const url = new URL(req.url);
+  if (url.pathname === "/api/stats/history") return history();
+  const refresh = url.searchParams.get("refresh") === "1";
   const c = cache();
   if (!refresh) {
     const hit = await c.get("latest", { type: "json" });
-    if (hit && Date.now() - new Date(hit.fetchedAt).getTime() < CACHE_MS) return json({ ...hit, cached: true });
+    if (hit && Date.now() - new Date(hit.fetchedAt).getTime() < CACHE_MS) {
+      await saveSnapshot(hit).catch(() => {}); // keeps today's point current
+      return json({ ...hit, cached: true });
+    }
   }
   try {
     const data = await buildStats();
     await c.setJSON("latest", data);
+    await saveSnapshot(data).catch(() => {});
     return json({ ...data, cached: false });
   } catch (e) {
     const stale = await c.get("latest", { type: "json" });
@@ -330,4 +39,4 @@ export default async (req) => {
   }
 };
 
-export const config = { path: "/api/stats" };
+export const config = { path: ["/api/stats", "/api/stats/history"] };
