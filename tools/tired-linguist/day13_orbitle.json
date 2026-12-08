@@ -1,0 +1,210 @@
+{
+ "raw": "/home/claude/d13o/raw.mp4",
+ "day": 13,
+ "label": "day 13 \u00b7 orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 44.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d13o/k44.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 13 \u00b7 orbitle",
+  "words": [
+   "d e p ? ? ?",
+   "what's the word?"
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 360,
+  "mascot_xy": [
+   700,
+   880
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "did you get it in one?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 12.4,
+   "dur": 3.0,
+   "cap": "guess 1. four blocks to drop.|two down in twelve seconds.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 12.4,
+   "e": 23.5,
+   "dur": 2.0,
+   "cap": "drop 3, on top of the pile.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 23.5,
+   "e": 35.5,
+   "dur": 2.8,
+   "cap": "drop 4: twelve seconds|deciding where.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 35.5,
+   "e": 42.5,
+   "dur": 3.4,
+   "cap": "nip \u00b7 led \u00b7 day. p, e, d docked.|l, y orbit. a, i, n out.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 42.5,
+   "e": 52.0,
+   "dur": 2.4,
+   "cap": "d e p, then three gaps.|l and y somewhere in them.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 52.0,
+   "e": 56.8,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 56.8,
+   "e": 72.0,
+   "dur": 3.6,
+   "cap": "guess 2. four drops.|spelling it along the bottom.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 72.0,
+   "e": 75.6,
+   "dur": 3.0,
+   "cap": "deploy. two guesses. three stars.|two-guess solve again. on a roll.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "deploy: 'unfold'.",
+    "then troops, then code."
+   ],
+   "small": [
+    "same latin root as display: displicare."
+   ]
+  }
+ ]
+}

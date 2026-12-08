@@ -1,0 +1,322 @@
+{
+ "raw": "/home/claude/d13g/raw.mp4",
+ "day": 13,
+ "label": "day 13 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the four words. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 154.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d13g/k154.png",
+  "crops": [
+   [
+    120,
+    760,
+    120
+   ],
+   [
+    1740,
+    2225,
+    1195
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 13 \u00b7 gravity",
+  "words": [
+   "4 words.",
+   "one drop."
+  ],
+  "words_y": 790,
+  "words_size": 118,
+  "highlight": [
+   [
+    18,
+    410,
+    592,
+    464
+   ]
+  ],
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "mascot_size": 380,
+  "mascot_xy": [
+   662,
+   770
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "did you get all four?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 7.5,
+   "dur": 2.2,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 7.5,
+   "e": 9.8,
+   "dur": 2.0,
+   "cap": "block two: bed. 30.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 9.8,
+   "e": 15.6,
+   "dur": 2.0,
+   "cap": "block three: cur. 30.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 15.6,
+   "e": 27.6,
+   "dur": 2.4,
+   "cap": "block four: tin. 30.|best possible again.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 27.6,
+   "e": 58.3,
+   "dur": 3.0,
+   "cap": "block five: best 2 words, 180.|30 seconds. bean. 60.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.3,
+     "sweating"
+    ],
+    [
+     2.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 58.3,
+   "e": 73.4,
+   "dur": 2.6,
+   "cap": "block six: best 1 word, 60.|haw. 30. five words in a row.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 73.4,
+   "e": 76.6,
+   "dur": 3.2,
+   "cap": "streak bonus. +300.|the whole board clears.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 76.6,
+   "e": 90.5,
+   "dur": 2.0,
+   "cap": "block seven: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 90.5,
+   "e": 96.0,
+   "dur": 2.4,
+   "cap": "block eight: best 2 words, 90.|cot. 30.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 96.0,
+   "e": 150.0,
+   "dur": 3.0,
+   "cap": "block nine: best 4 words, 1,110.|a minute of turning it.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 150.0,
+   "e": 155.5,
+   "dur": 1.8,
+   "cap": "this is where I ask you.|four words. one drop.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 155.5,
+   "e": 158.0,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 158.0,
+   "e": 163.6,
+   "dur": 4.0,
+   "cap": "get. then tines, tine, tin.|combo x3, chain x2. +1,110.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ],
+    [
+     2.0,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 163.6,
+   "e": 168.4,
+   "dur": 4.0,
+   "cap": "best possible drop.|and the board clears again. +300.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 168.5,
+   "e": 173.3,
+   "dur": 3.2,
+   "cap": "1,920. try 1 of 3. new best for today.|four words in one drop.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "tine: old english tind.",
+    "the d wore off."
+   ],
+   "small": [
+    "one of my four words. a fork's prongs."
+   ]
+  }
+ ]
+}
