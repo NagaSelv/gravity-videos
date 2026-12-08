@@ -1,0 +1,1676 @@
+{
+  "generatedAt": "2026-12-08T14:38:46.555Z",
+  "queries": [
+    "wordle today",
+    "nyt connections today",
+    "krillion",
+    "geoguessr daily challenge",
+    "nyt strands today",
+    "daily puzzle game"
+  ],
+  "quotaUnits": 747,
+  "missingHandles": [],
+  "channels": [
+    {
+      "id": "UCGKFEVG8HNxjj2gv5TO31vw",
+      "title": "Connor C Solves",
+      "handle": "@connorcsolves",
+      "named": "@ConnorCSolves",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 132,
+      "totalVideos": 86,
+      "sampled": 50,
+      "shortsShare": 76,
+      "shortsLast30d": 38,
+      "longInSample": 12,
+      "medianShortViews": 915,
+      "lastShort": "2026-12-01T12:12:23Z",
+      "topShort": {
+        "title": "17th November Krillion #krillion #DailyPuzzles #ConnorCSolves",
+        "views": 3350,
+        "url": "https://youtube.com/shorts/rtB7vCq3ahs"
+      },
+      "description": "Daily Games (Wordle,Connections,Mini, Krillion and Minute Cryptic), maybe more\nDaily NYT Crossword \n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCBfUrCE9TFejLTfQ7OPirpg",
+      "title": "Kenny Haller",
+      "handle": "@kennyhaller",
+      "named": "@kennyhaller",
+      "searchHits": 3,
+      "queries": [
+        "wordle today",
+        "daily puzzle game"
+      ],
+      "subscribers": 462000,
+      "totalVideos": 1220,
+      "sampled": 50,
+      "shortsShare": 94,
+      "shortsLast30d": 47,
+      "longInSample": 3,
+      "medianShortViews": 45199,
+      "lastShort": "2026-12-08T00:00:16Z",
+      "topShort": {
+        "title": "SHE PRANKED ME... Code Breaker Guess The Color DIY Board Game Challenge!",
+        "views": 3480819,
+        "url": "https://youtube.com/shorts/4DF0RtJ11QQ"
+      },
+      "description": "Wordle & Other Puzzle Game Creator!\n",
+      "tier": "big"
+    },
+    {
+      "id": "UC1RUqXOT_iaH4b7iXKRWhLw",
+      "title": "Rangsk",
+      "handle": "@rangsk",
+      "named": "@Rangsk",
+      "searchHits": 2,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 119000,
+      "totalVideos": 11880,
+      "sampled": 50,
+      "shortsShare": 32,
+      "shortsLast30d": 16,
+      "longInSample": 34,
+      "medianShortViews": 3908,
+      "lastShort": "2026-12-08T05:43:12Z",
+      "topShort": {
+        "title": "Minute Cryptic | December 4, 2026",
+        "views": 8084,
+        "url": "https://youtube.com/shorts/FMfhw44LKlU"
+      },
+      "description": "I solve various word games and logic puzzles daily, including Wordle, Connections, Crosswords, and Sudoku.\n\nDaily Videos:\nWordle: I solve the daily Wordle using themed, user-suggested starts.\nNYT Game",
+      "tier": "big"
+    },
+    {
+      "id": "UCGl7qkMPao3EBkxIDlPal4g",
+      "title": "Puzzle guy",
+      "handle": "@puzzleguy",
+      "named": "@puzzleguy",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 2480000,
+      "totalVideos": 1256,
+      "sampled": 50,
+      "shortsShare": 22,
+      "shortsLast30d": 2,
+      "longInSample": 39,
+      "medianShortViews": 76327,
+      "lastShort": "2026-11-20T16:49:18Z",
+      "topShort": {
+        "title": "Can you beat the clock? #puzzle #marblerun #rainbow #rainbowrunner #brainteaser #game",
+        "views": 119216,
+        "url": "https://youtube.com/shorts/klNfx2D_90o"
+      },
+      "description": "Join me on my puzzle solving journey, If you like puzzles and enjoy watching my videos.\n\n",
+      "tier": "big"
+    },
+    {
+      "id": "UCKvg_8R32rfxpNH3lwFVNwA",
+      "title": "GeoMouse",
+      "handle": "@geomousee",
+      "named": "@geomousee",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 999,
+      "totalVideos": 2508,
+      "sampled": 50,
+      "shortsShare": 0,
+      "shortsLast30d": 0,
+      "longInSample": 50,
+      "medianShortViews": null,
+      "topShort": null,
+      "description": "I play GeoGuessr. Daily videos where I play the Geoguessr Daily Challenge, attempt speedruns, perfect scores, play Battle Royale and any other Geoguessr games.\n\nDaily challenge videos released at 10 A",
+      "tier": "peer"
+    },
+    {
+      "id": "UCLwDVmI0sgMLYh13UOCfkqw",
+      "title": "The Daily Solver",
+      "handle": "@dailysolver",
+      "named": "@dailysolver",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 1100,
+      "totalVideos": 411,
+      "sampled": 50,
+      "shortsShare": 88,
+      "shortsLast30d": 0,
+      "longInSample": 6,
+      "medianShortViews": 65,
+      "lastShort": "2026-11-03T09:29:12Z",
+      "topShort": {
+        "title": "LinkedIn Zip #588 Answers Today  Hints & Solution – October 26, 2026",
+        "views": 357,
+        "url": "https://youtube.com/shorts/5Ibw5Sx2iNo"
+      },
+      "description": "Welcome to The Daily Solver! Your daily destination for Wordle, Connections, Strands, Mini Crossword, Spelling Bee, and other popular puzzle game solutions. Get fast answers, helpful hints, walkthroug",
+      "tier": "peer"
+    },
+    {
+      "id": "UCbTe3tUktNlFzexNSIDJ6nA",
+      "title": "jiyan",
+      "handle": "@fillthegrid",
+      "named": "@FillTheGrid",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 1,
+      "totalVideos": 0,
+      "sampled": 0,
+      "shortsShare": 0,
+      "shortsLast30d": 0,
+      "longInSample": 0,
+      "medianShortViews": null,
+      "topShort": null,
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCDe8wT4wjWniMUBeAJ9YOtA",
+      "title": "Xander Solves",
+      "handle": "@xandersolves",
+      "named": "@XanderSolves",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 191,
+      "totalVideos": 729,
+      "sampled": 50,
+      "shortsShare": 0,
+      "shortsLast30d": 0,
+      "longInSample": 50,
+      "medianShortViews": null,
+      "topShort": null,
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCkKN_me2ILyMpVUTaUXO9zw",
+      "title": "Why Suda",
+      "handle": "@whysuda",
+      "named": "@WhySuda",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 572000,
+      "totalVideos": 198,
+      "sampled": 50,
+      "shortsShare": 0,
+      "shortsLast30d": 0,
+      "longInSample": 50,
+      "medianShortViews": null,
+      "topShort": null,
+      "description": "just a guy",
+      "tier": "big"
+    },
+    {
+      "id": "UCeVGGLfbLlGapF4BXjp524w",
+      "title": "Sean Games",
+      "handle": "@gamersean",
+      "named": "@GamerSean",
+      "searchHits": 0,
+      "queries": [],
+      "subscribers": 516,
+      "totalVideos": 233,
+      "sampled": 50,
+      "shortsShare": 0,
+      "shortsLast30d": 0,
+      "longInSample": 49,
+      "medianShortViews": null,
+      "topShort": null,
+      "description": "Hello everyone! My name is Sean! 🎮\n\nI like to play video games either by myself or with friends. I plan on streaming from time to time so if you find them enjoyable then please subscribe and ring tha",
+      "tier": "peer"
+    },
+    {
+      "id": "UCkr_KPD8DlvWuRgHI0hA9Wg",
+      "title": "Puzzle Pace",
+      "handle": "@puzzlepace1",
+      "named": null,
+      "searchHits": 35,
+      "queries": [
+        "nyt connections today",
+        "nyt strands today"
+      ],
+      "subscribers": 118,
+      "totalVideos": 1683,
+      "sampled": 50,
+      "shortsShare": 74,
+      "shortsLast30d": 37,
+      "longInSample": 13,
+      "medianShortViews": null,
+      "lastShort": "2026-12-08T09:50:30Z",
+      "topShort": null,
+      "description": "Daily puzzles, solved fast, and how to do it yourself.\n\nEvery morning: step-by-step answers for all eight LinkedIn games (Queens, Tango, Zip, Mini Sudoku, Patches, Wend, Pinpoint and Crossclimb), each",
+      "tier": "peer"
+    },
+    {
+      "id": "UCjlPp6i9I4IvYPNPAwNNXMQ",
+      "title": "Connections Assistant",
+      "handle": "@connectionsassistant",
+      "named": null,
+      "searchHits": 22,
+      "queries": [
+        "nyt connections today"
+      ],
+      "subscribers": 8,
+      "totalVideos": 167,
+      "sampled": 50,
+      "shortsShare": 66,
+      "shortsLast30d": 33,
+      "longInSample": 17,
+      "medianShortViews": 89,
+      "lastShort": "2026-12-08T06:43:01Z",
+      "topShort": {
+        "title": "NYT Connections Solution Today (2026-11-29) | Step-by-Step Walkthrough #shorts #nytconnections",
+        "views": 142,
+        "url": "https://youtube.com/shorts/KGU1qA77QDA"
+      },
+      "description": "Welcome to Connections Assistant! We build spoiler-free practice tools and daily breakdown guides to help word game fans master the board and protect their streaks.\n\nIf you play NYT Connections and wa",
+      "tier": "peer"
+    },
+    {
+      "id": "UCkdjsjeSHxrhu-39IKYq_iQ",
+      "title": "Spart Geo",
+      "handle": "@spartgeo",
+      "named": null,
+      "searchHits": 9,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 24,
+      "totalVideos": 564,
+      "sampled": 50,
+      "shortsShare": 96,
+      "shortsLast30d": 37,
+      "longInSample": 2,
+      "medianShortViews": 40,
+      "lastShort": "2026-12-08T11:25:41Z",
+      "topShort": {
+        "title": "2026 11 01 11 10 25",
+        "views": 604,
+        "url": "https://youtube.com/shorts/0unbzv0vDOs"
+      },
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCoZ0t2DV629DYUYvSzj7dkQ",
+      "title": "Omega - Brawl Stars",
+      "handle": "@omega10",
+      "named": null,
+      "searchHits": 8,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 15600,
+      "totalVideos": 2754,
+      "sampled": 50,
+      "shortsShare": 90,
+      "shortsLast30d": 40,
+      "longInSample": 5,
+      "medianShortViews": 4973,
+      "lastShort": "2026-12-07T12:00:01Z",
+      "topShort": {
+        "title": "Clash Royale Daily Puzzle Day 7 SOLVED! Snow Tower for You",
+        "views": 186635,
+        "url": "https://youtube.com/shorts/m9hDx5bCFrA"
+      },
+      "description": "Hey guys Omega here 🤚\nI cover supercell games that include news, info etc. related to some of the mainstream games.\n\nCurrent: Brawl Stars\n\nENJOY!!!!!",
+      "tier": "mid"
+    },
+    {
+      "id": "UCxL_u4szcR-TkZAO50UoSEw",
+      "title": "Mikayla Puzzles",
+      "handle": "@mikayla.puzzles",
+      "named": null,
+      "searchHits": 7,
+      "queries": [
+        "wordle today",
+        "nyt connections today"
+      ],
+      "subscribers": 2420,
+      "totalVideos": 666,
+      "sampled": 50,
+      "shortsShare": 92,
+      "shortsLast30d": 46,
+      "longInSample": 4,
+      "medianShortViews": 3168,
+      "lastShort": "2026-12-07T21:00:37Z",
+      "topShort": {
+        "title": "NOOO! This can’t be it😫 November 27, 2026 Connections",
+        "views": 18903,
+        "url": "https://youtube.com/shorts/trf-z0lwjmA"
+      },
+      "description": "Is it obvious I love games & puzzles✨",
+      "tier": "peer"
+    },
+    {
+      "id": "UCjbiFmzDWzlDEOl2eKpLNXw",
+      "title": "UnscrambleX: Word Unscrambler",
+      "handle": "@unscramblex",
+      "named": null,
+      "searchHits": 7,
+      "queries": [
+        "nyt connections today",
+        "nyt strands today"
+      ],
+      "subscribers": 10,
+      "totalVideos": 111,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 38,
+      "longInSample": 0,
+      "medianShortViews": 21,
+      "lastShort": "2026-12-08T05:23:16Z",
+      "topShort": {
+        "title": "NYT Strands Today #1007, Dec 5, 2026: Hints, Spangram & Answers (Carry-all)",
+        "views": 740,
+        "url": "https://youtube.com/shorts/4e0BUu5CaXU"
+      },
+      "description": "UnscrambleX: Word Unscrambler makes short word puzzles and Scrabble tips. Each video shows how to unscramble a word: the words you can make from its letters, the highest scoring Scrabble words and any",
+      "tier": "peer"
+    },
+    {
+      "id": "UC_r7wjyIgKVYoVpAusFNVjQ",
+      "title": "Crosswordlin'",
+      "handle": "@crosswordlin",
+      "named": null,
+      "searchHits": 7,
+      "queries": [
+        "nyt connections today",
+        "nyt strands today"
+      ],
+      "subscribers": 235,
+      "totalVideos": 3704,
+      "sampled": 50,
+      "shortsShare": 80,
+      "shortsLast30d": 40,
+      "longInSample": 10,
+      "medianShortViews": 18,
+      "lastShort": "2026-12-07T17:50:07Z",
+      "topShort": {
+        "title": "NYT Connections December 3, 2026",
+        "views": 94,
+        "url": "https://youtube.com/shorts/qHLvQ3MkoOI"
+      },
+      "description": "Solving the New York Times Crossword Puzzles, Connections, Strands, and more!!!",
+      "tier": "peer"
+    },
+    {
+      "id": "UCAWnFCJGAP7YPti-gQSe1ng",
+      "title": "Chris Remo",
+      "handle": "@chrisremo",
+      "named": null,
+      "searchHits": 6,
+      "queries": [
+        "wordle today",
+        "nyt connections today"
+      ],
+      "subscribers": 21700,
+      "totalVideos": 7827,
+      "sampled": 50,
+      "shortsShare": 28,
+      "shortsLast30d": 14,
+      "longInSample": 36,
+      "medianShortViews": 1359,
+      "lastShort": "2026-12-08T12:00:20Z",
+      "topShort": {
+        "title": "Wordle 1994 - 4 December 2026 #Shorts #wordle #wordpuzzle #newyorktimespuzzle #wordgames",
+        "views": 1545,
+        "url": "https://youtube.com/shorts/OQAb0NkF5jc"
+      },
+      "description": "Each morning, I solve the New York Times Crossword, and share tips to help you improve at solving crosswords as well!",
+      "tier": "mid"
+    },
+    {
+      "id": "UC412LKdq7qdE2Y8aGS7QCbA",
+      "title": "Tyrese Pope",
+      "handle": "@tyresenope",
+      "named": null,
+      "searchHits": 6,
+      "queries": [
+        "wordle today",
+        "nyt connections today"
+      ],
+      "subscribers": 30600,
+      "totalVideos": 1558,
+      "sampled": 50,
+      "shortsShare": 98,
+      "shortsLast30d": 49,
+      "longInSample": 1,
+      "medianShortViews": 3519,
+      "lastShort": "2026-12-08T02:45:21Z",
+      "topShort": {
+        "title": "Hated this one #wordletok #wordgames #connections #wordle #nytgames",
+        "views": 18489,
+        "url": "https://youtube.com/shorts/Qq3BbSm0dx8"
+      },
+      "description": "I just be doin stuff",
+      "tier": "mid"
+    },
+    {
+      "id": "UCPU--IJS1G7CQlXyDhv6GZg",
+      "title": "LetterPerch",
+      "handle": "@letterperch",
+      "named": null,
+      "searchHits": 6,
+      "queries": [
+        "nyt connections today",
+        "nyt strands today"
+      ],
+      "subscribers": 3,
+      "totalVideos": 49,
+      "sampled": 49,
+      "shortsShare": 100,
+      "shortsLast30d": 49,
+      "longInSample": 0,
+      "medianShortViews": 584,
+      "lastShort": "2026-12-07T18:04:54Z",
+      "topShort": {
+        "title": "Spelling Bee hints today: Dec 5, 2026 (no spoilers) #shorts",
+        "views": 1181,
+        "url": "https://youtube.com/shorts/CogPROeL-zw"
+      },
+      "description": "Daily word-game hints with no spoilers. Every morning: a short video with one gentle nudge for each of today's puzzles (a 7-letter word hive, a 16-word grouping puzzle and a theme word search). Step-b",
+      "tier": "peer"
+    },
+    {
+      "id": "UCQJ25mE1rDKPa1ZDmC1bv_w",
+      "title": "Jake Lyons",
+      "handle": "@jakelyonsgeo",
+      "named": null,
+      "searchHits": 6,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 113000,
+      "totalVideos": 1275,
+      "sampled": 50,
+      "shortsShare": 86,
+      "shortsLast30d": 43,
+      "longInSample": 7,
+      "medianShortViews": 130573,
+      "lastShort": "2026-12-08T13:11:02Z",
+      "topShort": {
+        "title": "Can I name the movie from a random frame? #shorts",
+        "views": 1300146,
+        "url": "https://youtube.com/shorts/OiLq4obB788"
+      },
+      "description": "Hi! I'm Jake, a GeoGuessr caster and former pro player with a love for all things geography/trivia. Welcome to the channel :)",
+      "tier": "big"
+    },
+    {
+      "id": "UCuYwRmZNF0eZp8FZIcic-AA",
+      "title": "Otonto",
+      "handle": "@otontoyt",
+      "named": null,
+      "searchHits": 6,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 100,
+      "totalVideos": 19,
+      "sampled": 19,
+      "shortsShare": 89,
+      "shortsLast30d": 6,
+      "longInSample": 2,
+      "medianShortViews": 161,
+      "lastShort": "2026-11-18T09:15:19Z",
+      "topShort": {
+        "title": "DAY 3 Until I Get 25000 Points in the GEOGUESSR DAILY CHALLENGE#geoguessr #25k #capcut",
+        "views": 460,
+        "url": "https://youtube.com/shorts/IDm_NqBUjPs"
+      },
+      "description": "Geoguessr🌎 and Brawl Stars🏆\n\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCYyB8mgpDlIb7u0FdGUB5_Q",
+      "title": "Tryaz Gaming",
+      "handle": "@tryazgaming",
+      "named": null,
+      "searchHits": 5,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 59700,
+      "totalVideos": 1346,
+      "sampled": 50,
+      "shortsShare": 94,
+      "shortsLast30d": 36,
+      "longInSample": 3,
+      "medianShortViews": 67803,
+      "lastShort": "2026-12-07T13:32:06Z",
+      "topShort": {
+        "title": "New Puzzle - Day 8: High & Outside #clashroyale #tutorial",
+        "views": 233175,
+        "url": "https://youtube.com/shorts/yDcnjHjjtOk"
+      },
+      "description": "Super Creator for Clash Royale, Brawl Stars & Squad Busters!\nCreator Code: Tryaz\nhttps://lnktr.ee/tryazgaming",
+      "tier": "mid"
+    },
+    {
+      "id": "UCktm2_D6k6h0qwHbUj-LxeA",
+      "title": "iGalaxy",
+      "handle": "@igalaxy413",
+      "named": null,
+      "searchHits": 5,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 70300,
+      "totalVideos": 977,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 7510,
+      "lastShort": "2026-12-08T13:28:37Z",
+      "topShort": {
+        "title": "How to Beat the Daily Puzzle in Clash Royale (Day 1)",
+        "views": 50025,
+        "url": "https://youtube.com/shorts/CaO5jPLYPmw"
+      },
+      "description": "Subscribe to Watch iGalaxy LIVE on TWITCH: @iGalaxy413 💚",
+      "tier": "mid"
+    },
+    {
+      "id": "UC59FlATZSZi9gK-EWlfC9Ww",
+      "title": "Morgan Puzzle",
+      "handle": "@morganpuzzle",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 6820,
+      "totalVideos": 688,
+      "sampled": 50,
+      "shortsShare": 90,
+      "shortsLast30d": 45,
+      "longInSample": 5,
+      "medianShortViews": 2834,
+      "lastShort": "2026-12-08T03:22:42Z",
+      "topShort": {
+        "title": "I didn’t see this coming!!! #wordle #wordgame #nytwordle #wordlesolve #nytgames",
+        "views": 6571,
+        "url": "https://youtube.com/shorts/NlcK0LhZokw"
+      },
+      "description": "",
+      "tier": "mid"
+    },
+    {
+      "id": "UCxkboOZ8NlHCx_WpRnm17Vw",
+      "title": "GeoTom",
+      "handle": "@geotom77",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "krillion",
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 3050,
+      "totalVideos": 178,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 30,
+      "longInSample": 0,
+      "medianShortViews": 25848,
+      "lastShort": "2026-12-08T11:33:36Z",
+      "topShort": {
+        "title": "guaranteed deep cut methods #krillion #deepcut #rarestanswer #quiz #krillionmethod",
+        "views": 1070075,
+        "url": "https://youtube.com/shorts/Nqi-kimjcrI"
+      },
+      "description": "Founder of Flagpie and GeoSlice — daily geography shorts and weekly long-form, subscribe! ",
+      "tier": "peer"
+    },
+    {
+      "id": "UCc9qoxUWH_xsihT6WSvwEZg",
+      "title": "Akbar16",
+      "handle": "@akbar16th",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 34,
+      "totalVideos": 207,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 28,
+      "longInSample": 0,
+      "medianShortViews": 26,
+      "lastShort": "2026-12-08T12:55:14Z",
+      "topShort": {
+        "title": "Geoguessr Daily Challenge Indonesia Episode 163 #shorts #geoguessr #indonesia #geoguessrindonesia",
+        "views": 288,
+        "url": "https://youtube.com/shorts/cNWm1TE0Ub0"
+      },
+      "description": "Hi, my name is Akbar, i live in Indonesia\nDon't forget to like, share, and subscribe, guys!",
+      "tier": "peer"
+    },
+    {
+      "id": "UCHXZKyjCzeIY7gvdP7pGG2g",
+      "title": "Sneaky Mortar",
+      "handle": "@sneakymortar",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 44300,
+      "totalVideos": 673,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 32,
+      "longInSample": 0,
+      "medianShortViews": 266002,
+      "lastShort": "2026-12-08T11:05:05Z",
+      "topShort": {
+        "title": "6 Elixir Golems vs 9 elixir (final part 2) 💚",
+        "views": 1140486,
+        "url": "https://youtube.com/shorts/9eIxteZlPII"
+      },
+      "description": "Subscribe for Clash Royale videos 💚",
+      "tier": "mid"
+    },
+    {
+      "id": "UC8-11gGG4xH57eDO358un5Q",
+      "title": "RoyaleAPI",
+      "handle": "@royaleapi",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 41500,
+      "totalVideos": 208,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 8,
+      "longInSample": 0,
+      "medianShortViews": 18392,
+      "lastShort": "2026-12-03T10:20:17Z",
+      "topShort": {
+        "title": "Dynamic Duo — Solution for Clash Royale Daily Puzzle 6 (Week 1 Day 6)",
+        "views": 90435,
+        "url": "https://youtube.com/shorts/YpIs1JNKim4"
+      },
+      "description": "RoyaleAPI is the definitive source about decks, players and teams in Clash Royale. Explore advanced statistics about decks and cards based on millions of games per week.\n\nWe created the first public A",
+      "tier": "mid"
+    },
+    {
+      "id": "UCvFvK0VNengVImAh1Z2vTgw",
+      "title": "BugsCRL",
+      "handle": "@bugscrl",
+      "named": null,
+      "searchHits": 4,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 1080,
+      "totalVideos": 144,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 10,
+      "longInSample": 0,
+      "medianShortViews": 4616,
+      "lastShort": "2026-12-03T10:00:31Z",
+      "topShort": {
+        "title": "HOW TO COMPLETE DAY SIX OF THE CLASH ROYALE DAILY PUZZLE... #fyp#clashroyale",
+        "views": 41374,
+        "url": "https://youtube.com/shorts/laZ-9ziTz-Q"
+      },
+      "description": "Clash Royale Content Creator\n📧bugscrlbusiness@gmail.com\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCgZWohXkuNGpZmKGDMhwQ8A",
+      "title": "ZackMC",
+      "handle": "@jackmc9",
+      "named": null,
+      "searchHits": 3,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 4930,
+      "totalVideos": 9,
+      "sampled": 9,
+      "shortsShare": 100,
+      "shortsLast30d": 9,
+      "longInSample": 0,
+      "medianShortViews": 430418,
+      "lastShort": "2026-12-08T12:38:51Z",
+      "topShort": {
+        "title": "Roblox Funniest YouTuber Wordle (Animated) 😹",
+        "views": 630676,
+        "url": "https://youtube.com/shorts/la4-vipGFuw"
+      },
+      "description": "\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCbeIZJpZ9cIldaSBjL7I2Dw",
+      "title": "Evan Drake",
+      "handle": "@drakeeatz",
+      "named": null,
+      "searchHits": 3,
+      "queries": [
+        "wordle today",
+        "nyt connections today"
+      ],
+      "subscribers": 25300,
+      "totalVideos": 1303,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 1755,
+      "lastShort": "2026-12-08T14:21:42Z",
+      "topShort": {
+        "title": "Wordle with 8th graders! #wordle #middleschool #teacher #brainteaser #8thgrade",
+        "views": 36087,
+        "url": "https://youtube.com/shorts/Jh_rfMmFysg"
+      },
+      "description": "Dad. Husband. Teacher. Coach. Foodie. ",
+      "tier": "mid"
+    },
+    {
+      "id": "UCyoW_EfdNy0Z3FudNgeEqdA",
+      "title": "RoyalPear",
+      "handle": "@royalpear",
+      "named": null,
+      "searchHits": 3,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 6800000,
+      "totalVideos": 799,
+      "sampled": 50,
+      "shortsShare": 80,
+      "shortsLast30d": 18,
+      "longInSample": 10,
+      "medianShortViews": 742623,
+      "lastShort": "2026-12-07T16:00:39Z",
+      "topShort": {
+        "title": "everything that happened before GTA 6",
+        "views": 3643963,
+        "url": "https://youtube.com/shorts/PSKB00k0mMY"
+      },
+      "description": "use code pear in the fortnite item shop\n\nbusiness inquiries ► RoyalPear@clickmedia.group\n#epicpartner  \n",
+      "tier": "big"
+    },
+    {
+      "id": "UConjJERHtdW4auIddDrKeRg",
+      "title": "Mrkid Clash",
+      "handle": "@mrkidclash",
+      "named": null,
+      "searchHits": 3,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 13700,
+      "totalVideos": 852,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 28,
+      "longInSample": 0,
+      "medianShortViews": 21090,
+      "lastShort": "2026-12-08T12:40:24Z",
+      "topShort": {
+        "title": "Which Archers Modifier Is Best? | Clash Royale C.H.A.O.S",
+        "views": 100345,
+        "url": "https://youtube.com/shorts/TGfUxDzuQ_8"
+      },
+      "description": "🙂\n\nIf you like my content, please subscribe💟.......... 🐣\n\n\nClash of clans💚\nClash Royale💙\nBrawl Stars❤️\n\n\n(❀❛ ֊ ❛„)♡\n╔═╦╗╔╦╗╔═╦═╦╦╦╦╗╔═╗\n║╚╣║║║╚╣╚╣╔╣╔╣║╚╣═╣ \n╠╗║╚╝║║╠╗║╚╣║║║║║═╣\n╚═╩══╩═╩═╩═╩╝╚╩═╩═",
+      "tier": "mid"
+    },
+    {
+      "id": "UCC-UOdK8-mIjxBQm_ot1T-Q",
+      "title": "Cracking The Cryptic",
+      "handle": "@crackingthecryptic",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 710000,
+      "totalVideos": 8531,
+      "sampled": 50,
+      "shortsShare": 42,
+      "shortsLast30d": 21,
+      "longInSample": 28,
+      "medianShortViews": 17634,
+      "lastShort": "2026-12-08T14:00:36Z",
+      "topShort": {
+        "title": "MinuteCryptic in a Minute - 27 November 2026 - #greekmythology",
+        "views": 29179,
+        "url": "https://youtube.com/shorts/48TsTqSjdbE"
+      },
+      "description": "The Biggest Sudoku Channel On YouTube.\nTwo videos every day (8.30pm & 11pm UK time)\n\nHosts (Simon Anthony & Mark Goodliffe) attempt to solve a world-class puzzle live in each of these videos. \n\nMark G",
+      "tier": "big"
+    },
+    {
+      "id": "UCBIZ_dckHhCEesmkC2aXxYg",
+      "title": "CCS GAMING ",
+      "handle": "@ccsgaming2026",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 23,
+      "totalVideos": 293,
+      "sampled": 50,
+      "shortsShare": 94,
+      "shortsLast30d": 47,
+      "longInSample": 2,
+      "medianShortViews": 71,
+      "lastShort": "2026-12-08T12:30:26Z",
+      "topShort": {
+        "title": "Brain Out Level 153 Walkthrough 🧠 | Brain Out Level 153 Answer & Solution | CCS Gaming",
+        "views": 419,
+        "url": "https://youtube.com/shorts/41uxHoTHPv4"
+      },
+      "description": "🎮 Welcome to CCS Gaming!\n\n🔥 Your place for mobile gaming, exciting gameplay, racing, action, challenges and more!\n\nHere you’ll find:\n🏁 Racing & driving games\n💥 Action & adventure gameplay\n🎯 Chall",
+      "tier": "peer"
+    },
+    {
+      "id": "UCG1hiyNbOA63jDY7-mOolAw",
+      "title": "Diandra's Puzzles",
+      "handle": "@dramaticallydelusional",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 1440,
+      "totalVideos": 454,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 2226,
+      "lastShort": "2026-12-07T21:15:32Z",
+      "topShort": {
+        "title": "That third word had me SO confused 😭 | 2nd December 2026 #unwordle #wordgames #puzzle",
+        "views": 27447,
+        "url": "https://youtube.com/shorts/0phIO83AORM"
+      },
+      "description": "✨ Dramatic Facial Expressions and Delusional Positivity ✨",
+      "tier": "peer"
+    },
+    {
+      "id": "UC0zYyPKJkWZ5i6hl8tEB1vQ",
+      "title": "HoLeeKebab",
+      "handle": "@holeekebab",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 695,
+      "totalVideos": 92,
+      "sampled": 50,
+      "shortsShare": 92,
+      "shortsLast30d": 42,
+      "longInSample": 4,
+      "medianShortViews": 6292,
+      "lastShort": "2026-12-08T11:00:04Z",
+      "topShort": {
+        "title": "I'm addicted to this game  #viral #trending #gaming #GuesstheFlag",
+        "views": 75268,
+        "url": "https://youtube.com/shorts/gG0grZlBk7k"
+      },
+      "description": "I enjoy videogames\n\n\nTwitch: https://www.twitch.tv/holeekebab\nInstagram: https://www.instagram.com/holeekebab_gaming/\nTikTok: https://www.tiktok.com/@holeekebabgaming\n\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCkcrQo2Ddfz2pbQl1_StDZA",
+      "title": "Junko Clipzz",
+      "handle": "@dailyjynxziclipzz",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 37500,
+      "totalVideos": 1649,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 66551,
+      "lastShort": "2026-12-08T01:21:15Z",
+      "topShort": {
+        "title": "Jynxzi Reacts to Nick Eh 30's GTA 6 Progress 💀😭#jynxzi #nickeh30 #gta6 #shorts",
+        "views": 5903816,
+        "url": "https://youtube.com/shorts/ZebmI-S2PQU"
+      },
+      "description": "Welcome to my channel! Here, I take the wildest, funniest, and most insane moments from Jynxzi’s streams and turn them into entertaining clips you won’t find anywhere else. Every short is carefully ed",
+      "tier": "mid"
+    },
+    {
+      "id": "UC4NIfE1myBrYGboCpQfItsw",
+      "title": "iboclips",
+      "handle": "@iboclipss",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 287000,
+      "totalVideos": 3654,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 449822,
+      "lastShort": "2026-12-08T03:25:04Z",
+      "topShort": {
+        "title": "Jynxzi Breaks Down NickEh30's GTA 6 Playthrough! 💀😭",
+        "views": 7588011,
+        "url": "https://youtube.com/shorts/KyrsKQAh2dE"
+      },
+      "description": "Welcome to Iboclips!\n\nBringing you daily Jynxzi-related content!\n\nJynxzi's Socials:\n\nTikTok: tiktok.com/@jynxziontwitch\nTwitch: twitch.tv/jynxzi\nYouTube: https://www.youtube.com/@Jynxzi\n\nContact:\n📧ib",
+      "tier": "big"
+    },
+    {
+      "id": "UCDZK0XGNAAM7_xieQPWzcCQ",
+      "title": "Stadium Status",
+      "handle": "@stadiumstatuspodcast",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 106000,
+      "totalVideos": 1509,
+      "sampled": 50,
+      "shortsShare": 90,
+      "shortsLast30d": 45,
+      "longInSample": 5,
+      "medianShortViews": 165952,
+      "lastShort": "2026-12-07T23:00:00Z",
+      "topShort": {
+        "title": "NBA MYSTERY DRAFT! 🔥 #NBA #TRIVIA #BASKETBALL #SHORTS #VIRAL",
+        "views": 1391696,
+        "url": "https://youtube.com/shorts/QUjTFdwdK_A"
+      },
+      "description": "Draft Contest: StadiumStatusDraft.com\nFrom the creator of the @Joe.felixx YouTube Channel! Formerly known as From The Stands!\n📩 Brand and Partnership Inquiries: info@felixxmedia.com\n",
+      "tier": "big"
+    },
+    {
+      "id": "UCm0RMY8aJy_j2uSfou8prow",
+      "title": "Will Kleman",
+      "handle": "@author.willkleman",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 101000,
+      "totalVideos": 295,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 271264,
+      "lastShort": "2026-12-07T22:49:09Z",
+      "topShort": {
+        "title": "Synchronized Plank Walkin’ is a lost art🏴‍☠️⚓️",
+        "views": 3380458,
+        "url": "https://youtube.com/shorts/G7f4zt_91n0"
+      },
+      "description": "Currently in a Cutaway",
+      "tier": "big"
+    },
+    {
+      "id": "UCaW8siGx8XiSTsuYNJfYquA",
+      "title": "highkeyoli",
+      "handle": "@highkeyoli",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 1020000,
+      "totalVideos": 819,
+      "sampled": 50,
+      "shortsShare": 98,
+      "shortsLast30d": 30,
+      "longInSample": 1,
+      "medianShortViews": 619244,
+      "lastShort": "2026-12-07T14:55:52Z",
+      "topShort": {
+        "title": "krillion had a minecraft question??? #minecraft",
+        "views": 4533590,
+        "url": "https://youtube.com/shorts/vqYrBWGPWOc"
+      },
+      "description": "DAILY MINECRAFT VIDEOS!\n\npreviously highkeyhateme\n",
+      "tier": "big"
+    },
+    {
+      "id": "UC04MTQZN8WugPrlO7a9C-rQ",
+      "title": "Fuslie TOO",
+      "handle": "@fuslietoo",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 128000,
+      "totalVideos": 1589,
+      "sampled": 50,
+      "shortsShare": 32,
+      "shortsLast30d": 10,
+      "longInSample": 34,
+      "medianShortViews": 41137,
+      "lastShort": "2026-12-01T16:00:19Z",
+      "topShort": {
+        "title": "Am I actually GOOD at Krillion now?",
+        "views": 1262279,
+        "url": "https://youtube.com/shorts/h_eQBSwKDrc"
+      },
+      "description": "hi it's me fuslie :) welcome to my official 2nd channel.. fuslie TOO! i'll upload random vids, shorts, and stream highlights here so you don't miss anything! HOPE YOU LIKE!!\n\nother channels:\nSUBSCRIBE",
+      "tier": "big"
+    },
+    {
+      "id": "UC2ytdNW_w6n4ouLWISia2_w",
+      "title": "MCPlayGuy",
+      "handle": "@mcplayguy",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 106000,
+      "totalVideos": 205,
+      "sampled": 50,
+      "shortsShare": 60,
+      "shortsLast30d": 2,
+      "longInSample": 20,
+      "medianShortViews": 626118,
+      "lastShort": "2026-11-28T15:00:30Z",
+      "topShort": {
+        "title": "The Perfect Run in Minecraft Krillion",
+        "views": 4001445,
+        "url": "https://youtube.com/shorts/Z_zJECuo-fE"
+      },
+      "description": "Guy who plays MC.\nI'm a slimy storyteller. I love it when I'm inspired or I inspire.\n\naka MrPlayGuy / mc play guy / Mace Guy.\njoin my discord! ♥\n",
+      "tier": "big"
+    },
+    {
+      "id": "UCjcdQ-LbExgw8xgmrAWMwQA",
+      "title": "somerandomguy",
+      "handle": "@somerandomguyio",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 248,
+      "totalVideos": 18,
+      "sampled": 18,
+      "shortsShare": 89,
+      "shortsLast30d": 12,
+      "longInSample": 1,
+      "medianShortViews": 25,
+      "lastShort": "2026-12-05T08:49:59Z",
+      "topShort": {
+        "title": "What the perfect Krillion looks like (7 ONE IN A KRILLIONS and no adblock)",
+        "views": 545681,
+        "url": "https://youtube.com/shorts/YQoYj4ky7Yk"
+      },
+      "description": "subscrib\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCZ4r66kJbxML6RaWnFEf0cw",
+      "title": "Jkokes",
+      "handle": "@jkokess",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "krillion"
+      ],
+      "subscribers": 1570,
+      "totalVideos": 17,
+      "sampled": 17,
+      "shortsShare": 88,
+      "shortsLast30d": 10,
+      "longInSample": 2,
+      "medianShortViews": 50753,
+      "lastShort": "2026-12-07T09:25:00Z",
+      "topShort": {
+        "title": "CHATGPT GOT ONE IN A KRILLION ON EVERY ANSWER #krillion",
+        "views": 2027539,
+        "url": "https://youtube.com/shorts/4PCeN7Sz7wY"
+      },
+      "description": "2 Mans Locked In Real Talk",
+      "tier": "peer"
+    },
+    {
+      "id": "UCthLVzVcZnGrdYT3yPUl0dw",
+      "title": "NeverMyFault",
+      "handle": "@nevermyfault",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 2140000,
+      "totalVideos": 790,
+      "sampled": 50,
+      "shortsShare": 96,
+      "shortsLast30d": 43,
+      "longInSample": 2,
+      "medianShortViews": 88798,
+      "lastShort": "2026-12-07T21:00:18Z",
+      "topShort": {
+        "title": "Minecraft Player Made Minecraft 2 With Mods🤣",
+        "views": 2577698,
+        "url": "https://youtube.com/shorts/AqLSItCgkI0"
+      },
+      "description": "Jesus is King✝️\nSkits And Gameplay :)\n📧agency@nevermyfaultmgmt.com\n",
+      "tier": "big"
+    },
+    {
+      "id": "UCS81RMY_aTeHGdXaPrgqyfg",
+      "title": "Bananasplit28",
+      "handle": "@bananasplit2894",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 64,
+      "totalVideos": 42,
+      "sampled": 42,
+      "shortsShare": 52,
+      "shortsLast30d": 15,
+      "longInSample": 20,
+      "medianShortViews": 83,
+      "lastShort": "2026-12-08T01:00:12Z",
+      "topShort": {
+        "title": "Day 11 of Trying for 25k Daily Geoguessr",
+        "views": 269,
+        "url": "https://youtube.com/shorts/gU21AqlEFjA"
+      },
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCYSfbjj-2uhiJs_zpPo4sOg",
+      "title": "GabeReel_",
+      "handle": "@gabereelyt",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "geoguessr daily challenge"
+      ],
+      "subscribers": 121,
+      "totalVideos": 329,
+      "sampled": 50,
+      "shortsShare": 22,
+      "shortsLast30d": 10,
+      "longInSample": 39,
+      "medianShortViews": 19,
+      "lastShort": "2026-12-05T10:36:07Z",
+      "topShort": {
+        "title": "IM SORRY LUCIA💔…",
+        "views": 1399,
+        "url": "https://youtube.com/shorts/T60unMiv7Gs"
+      },
+      "description": "follow my twitch NOWW\n\n\nSub to my twitch: https://www.twitch.tv/gabereel_\nDiscord server: https://discord.gg/tbKSJRF\nTikTok: https://www.tiktok.com/@ttvgabereel_\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCdSqzc0hy1I3c0p0EgZDz8A",
+      "title": "Dirkyy - Clash Royale",
+      "handle": "@dirkyy_cr",
+      "named": null,
+      "searchHits": 2,
+      "queries": [
+        "daily puzzle game"
+      ],
+      "subscribers": 79700,
+      "totalVideos": 1596,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 45,
+      "longInSample": 0,
+      "medianShortViews": 28687,
+      "lastShort": "2026-12-07T21:23:31Z",
+      "topShort": {
+        "title": "Golem First Play in CRL Worlds ☠️",
+        "views": 101233,
+        "url": "https://youtube.com/shorts/0k18DM9X2n4"
+      },
+      "description": "Professional Clash Royale Yapper\n\n✅ Creator Code: DIRKY ✅\n\nPlease consider following for daily Clash Royale Content!\n",
+      "tier": "mid"
+    },
+    {
+      "id": "UCGUgkSUQSfc0tpw-VZ4TaFA",
+      "title": "CritterPal Daily",
+      "handle": "@critterpaldaily",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 12,
+      "totalVideos": 16,
+      "sampled": 16,
+      "shortsShare": 100,
+      "shortsLast30d": 16,
+      "longInSample": 0,
+      "medianShortViews": 1214,
+      "lastShort": "2026-12-07T23:50:09Z",
+      "topShort": {
+        "title": "Krillion 145",
+        "views": 1387,
+        "url": "https://youtube.com/shorts/erFgEmHIj5Y"
+      },
+      "description": "Daily Wordle and Krillion, played inside CritterPal, the pixel pet that lives on your Mac. New game every day. critterpal.app",
+      "tier": "peer"
+    },
+    {
+      "id": "UCsLBdfGy4Cu5BAKxmZi82-w",
+      "title": "Bianca Gilly",
+      "handle": "@biancagilly",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 3780,
+      "totalVideos": 1273,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 30,
+      "longInSample": 0,
+      "medianShortViews": 1843,
+      "lastShort": "2026-12-08T11:55:29Z",
+      "topShort": {
+        "title": "1st Nov - Get Wordle in 3 with me!",
+        "views": 3907,
+        "url": "https://youtube.com/shorts/Pi2qDt9muCY"
+      },
+      "description": "Guess. Laugh. Learn. 💃\n🤞 Wordle in 3: can I get it?\n📍 Brissy mum juggling life.\n📚 Author: Learn to Data kids series.\n👇 Grab your copy!",
+      "tier": "peer"
+    },
+    {
+      "id": "UC9m8BoAFJniy0OhOrvJKGWw",
+      "title": "DavidPlays",
+      "handle": "@davidplaysroblox1",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 1720000,
+      "totalVideos": 441,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 43,
+      "longInSample": 0,
+      "medianShortViews": 3194577,
+      "lastShort": "2026-12-07T21:00:25Z",
+      "topShort": {
+        "title": "Funny Roblox YouTuber Wordle (Animated)",
+        "views": 16414244,
+        "url": "https://youtube.com/shorts/dGZ62PNWsjw"
+      },
+      "description": "I play Roblox! ",
+      "tier": "big"
+    },
+    {
+      "id": "UC52Pu5EDvYkGONvm62sjUiQ",
+      "title": "Leo3Dmation",
+      "handle": "@leo3dmation",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 2270000,
+      "totalVideos": 68,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 25,
+      "longInSample": 0,
+      "medianShortViews": 25503,
+      "lastShort": "2026-12-07T20:16:56Z",
+      "topShort": {
+        "title": "My crush caught having crush on me",
+        "views": 448022,
+        "url": "https://youtube.com/shorts/1MfWexID59Q"
+      },
+      "description": "I am a Small Roblox 3d animator i like making animation videos about roblox funny videos\n\n\nKeep supporting me thank you bro...\n\n",
+      "tier": "big"
+    },
+    {
+      "id": "UC-NGF3ZXkz4I1dnY8IZhazw",
+      "title": "ProfessorR13Gaming",
+      "handle": "@professorr13gaming",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 62,
+      "totalVideos": 134,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 29,
+      "longInSample": 0,
+      "medianShortViews": 1251,
+      "lastShort": "2026-12-08T06:20:05Z",
+      "topShort": {
+        "title": "Why an All-Grey Row 1 Is Actually Good 🧠 #shorts",
+        "views": 3818,
+        "url": "https://youtube.com/shorts/6AZMdroH8LY"
+      },
+      "description": "A casual gamer, playing mobile games, casually.",
+      "tier": "peer"
+    },
+    {
+      "id": "UCLbFdtoJk16s0gFBqdYs31g",
+      "title": "SumClipsForU",
+      "handle": "@sumclipsforu",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 93,
+      "totalVideos": 18,
+      "sampled": 18,
+      "shortsShare": 100,
+      "shortsLast30d": 18,
+      "longInSample": 0,
+      "medianShortViews": 19116,
+      "lastShort": "2026-12-07T21:31:06Z",
+      "topShort": {
+        "title": "CaseOh Thought It was GGs… 😭 #caseoh #wordle",
+        "views": 155149,
+        "url": "https://youtube.com/shorts/Jil_w0Rn_x4"
+      },
+      "description": "Daily edited highlights, clutch Wordle guesses, and the funniest moments from CaseOh and top streamers across Twitch and YouTube. Every clip is custom-cut, captioned, and edited for maximum chaos.\n\nNe",
+      "tier": "peer"
+    },
+    {
+      "id": "UCfPc15vooVEOFb1-muL0Y1w",
+      "title": "Rewindplug",
+      "handle": "@rewindplug",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 98,
+      "totalVideos": 19,
+      "sampled": 19,
+      "shortsShare": 100,
+      "shortsLast30d": 5,
+      "longInSample": 0,
+      "medianShortViews": 14284,
+      "lastShort": "2026-12-08T01:00:30Z",
+      "topShort": {
+        "title": "CaseOh Couldn't Believe This Word in Roblox Spelling Bee 😭💀 #shorts",
+        "views": 44868,
+        "url": "https://youtube.com/shorts/YWt0d9_Tr7I"
+      },
+      "description": "The ultimate plug for stream moments & gaming highlights 🔌⚡\n\nWe skip the fluff to bring you the best clips weekly. Subscribe to stay plugged in!\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCZHnIXPpMPpBHvCzXbBUKPw",
+      "title": "CaseOh_Laughs",
+      "handle": "@caseohlaughs",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 8230,
+      "totalVideos": 92,
+      "sampled": 50,
+      "shortsShare": 96,
+      "shortsLast30d": 17,
+      "longInSample": 2,
+      "medianShortViews": 87958,
+      "lastShort": "2026-12-08T03:59:09Z",
+      "topShort": {
+        "title": "CaseOh Ruins Wordle AGAIN 💀 #caseoh",
+        "views": 2259158,
+        "url": "https://youtube.com/shorts/-sekv30D72U"
+      },
+      "description": "Bringing you the funniest and most chaotic CaseOh Wordle moments!  \nStream highlights, clutch wins, epic fails, and daily Wordle clips. \n\nFan-made channel and not affiliated with CaseOh. \nSubscribe so",
+      "tier": "mid"
+    },
+    {
+      "id": "UCY7IL_7LxuheCLB85W5xZvQ",
+      "title": "Inso Roblox",
+      "handle": "@insoroblox",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 921000,
+      "totalVideos": 131,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 4,
+      "longInSample": 0,
+      "medianShortViews": 201355,
+      "lastShort": "2026-12-08T03:43:31Z",
+      "topShort": {
+        "title": "A Monster Hunts Us Every Year 😨",
+        "views": 4731267,
+        "url": "https://youtube.com/shorts/z5pXEwLGplU"
+      },
+      "description": "Roblox is the best\n\nI make animated roblox videos of funny or interesting stories!\n\nEvery video is made for the purpose of entertainment. Animations, editing, scripting are done by me and my team!\n\n\n\n",
+      "tier": "big"
+    },
+    {
+      "id": "UCFZNn_m773s6z1NBgNH74aA",
+      "title": "JustMike",
+      "handle": "@justmikeyt",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 729000,
+      "totalVideos": 113,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 7,
+      "longInSample": 0,
+      "medianShortViews": 126097,
+      "lastShort": "2026-12-08T01:48:49Z",
+      "topShort": {
+        "title": "Roblox Noob Wordle (Animated) #roblox",
+        "views": 1107996,
+        "url": "https://youtube.com/shorts/0w2smT7kj1s"
+      },
+      "description": "Subscribe For 1m😎\n\nEvery video is made and edited by me :)\n\nBusiness and collabs: infothatmike@gmail.com\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n12/01/2025 - 0 Subscribers✅\n12/04/2025 - 1K Subscribers✅\n1",
+      "tier": "big"
+    },
+    {
+      "id": "UCbCJPY8UxZo6vMUuRwvQswQ",
+      "title": "Taybs",
+      "handle": "@taybsreal",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 468000,
+      "totalVideos": 201,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 7,
+      "longInSample": 0,
+      "medianShortViews": 27978,
+      "lastShort": "2026-12-08T11:36:51Z",
+      "topShort": {
+        "title": "Craziest Roblox Gaming Wordle",
+        "views": 30970,
+        "url": "https://youtube.com/shorts/LfWiFO-kj4c"
+      },
+      "description": "subscribe to help me hit 1 MILLION!\n\nSUB GOALS:\n- 1,000 ✅ Feb 10th, 2026\n- 10,000 ✅ March 10th, 2026\n- 50,000 ✅ March 16th, 2026\n- 100,000 ✅ March 19th, 2026\n- 150,000 ✅ April 5th, 2026\n- 250,000 ✅ Ma",
+      "tier": "big"
+    },
+    {
+      "id": "UCdXTeWLkI7_07-rIvKxDVwQ",
+      "title": "Flatbed Rescue Cars",
+      "handle": "@flatbedrescuecars",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 1450,
+      "totalVideos": 86,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 1,
+      "longInSample": 0,
+      "medianShortViews": null,
+      "lastShort": "2026-12-07T16:30:00Z",
+      "topShort": null,
+      "description": "\n\n\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCy0Ko4N-nptnZR-ajH71gcA",
+      "title": "L8Games",
+      "handle": "@l8games",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 731000,
+      "totalVideos": 3537,
+      "sampled": 50,
+      "shortsShare": 98,
+      "shortsLast30d": 30,
+      "longInSample": 1,
+      "medianShortViews": 103851,
+      "lastShort": "2026-12-07T19:00:31Z",
+      "topShort": {
+        "title": "Pokemon Minecraft Guess Who! (EVERY PIKACHU Pokemon Edition)",
+        "views": 801408,
+        "url": "https://youtube.com/shorts/buDV4Gi6BN4"
+      },
+      "description": "L8Games - Minecraft and Gaming Videos with Nick and Jordan! \n\nWe are the first and only YouTubers. We also make up the 2 players who play \"Video Games.\"\nIf you have heard the term \"gamers,\" that refer",
+      "tier": "big"
+    },
+    {
+      "id": "UCS0eDdJu8nB4WsfZtdyGSrQ",
+      "title": "Shrinidhi",
+      "handle": "@shrinidhia",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 72,
+      "totalVideos": 468,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 18,
+      "longInSample": 0,
+      "medianShortViews": 153,
+      "lastShort": "2026-12-08T11:21:45Z",
+      "topShort": {
+        "title": "Wordle Answer October 30 #nytwordle #words #words #riddlejourney #riddlejourney",
+        "views": 1252,
+        "url": "https://youtube.com/shorts/OvB0JqIvjnI"
+      },
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCE_24y6qupfff2pQnoV3oZw",
+      "title": "Gamer City",
+      "handle": "@gamercityofficial",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 1180,
+      "totalVideos": 2478,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 50,
+      "longInSample": 0,
+      "medianShortViews": 23,
+      "lastShort": "2026-12-08T03:35:17Z",
+      "topShort": {
+        "title": "Wordle - November 29, 2026 #wordle #wordleanswer #wordlepuzzle",
+        "views": 526,
+        "url": "https://youtube.com/shorts/TtJdy4WJLi0"
+      },
+      "description": "Just a gamer having fun and sharing it with the world.\nWatch, laugh, and enjoy the ride! 🎮\n",
+      "tier": "peer"
+    },
+    {
+      "id": "UCPIiBz1t_WYDFv1j5fnkxWQ",
+      "title": "JahPulju",
+      "handle": "@jahpulju",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 1520,
+      "totalVideos": 1189,
+      "sampled": 50,
+      "shortsShare": 100,
+      "shortsLast30d": 30,
+      "longInSample": 0,
+      "medianShortViews": 995,
+      "lastShort": "2026-12-08T05:01:54Z",
+      "topShort": {
+        "title": "i'm nutty about the wordle",
+        "views": 3253,
+        "url": "https://youtube.com/shorts/o12hPashFRc"
+      },
+      "description": "",
+      "tier": "peer"
+    },
+    {
+      "id": "UCXdqSJ5EbxZdYRJCR87XgtA",
+      "title": "ThienMinnieBlox",
+      "handle": "@thienminniebloxers",
+      "named": null,
+      "searchHits": 1,
+      "queries": [
+        "wordle today"
+      ],
+      "subscribers": 4730,
+      "totalVideos": 28,
+      "sampled": 28,
+      "shortsShare": 100,
+      "shortsLast30d": 3,
+      "longInSample": 0,
+      "medianShortViews": 32998,
+      "lastShort": "2026-12-07T20:31:42Z",
+      "topShort": {
+        "title": "ROBLOX YOUTUBER MATCH 😂 #roblox",
+        "views": 1357356,
+        "url": "https://youtube.com/shorts/NbpYvTr4L6w"
+      },
+      "description": "Hey, we play roblox!",
+      "tier": "peer"
+    }
+  ]
+}
