@@ -1,0 +1,51 @@
+name: Competitor tracking
+
+on:
+  schedule:
+    - cron: "40 15 * * *" # daily 23:40 Singapore time
+  push:
+    branches: [main]
+    paths: ["competitors/tracked.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: competitors
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            poster
+            competitors
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Snapshot tracked channels
+        env:
+          POSTER_URL: https://tired-linguist-poster.netlify.app
+          POSTER_API_KEY: ${{ secrets.POSTER_API_KEY }}
+        run: node poster/competitors-track.mjs
+
+      - name: Save the snapshot
+        run: |
+          [ -s .poster-changed ] || { echo "Nothing to save."; exit 0; }
+          git config user.name "poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $(cat .poster-changed)
+          git commit -m "competitors: daily snapshot" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
