@@ -395,9 +395,11 @@ function buildChartData() {
         if (p && p.views != null) addInto(buckets, day, r.brand, k, [p.views, p.likes, p.comments]);
       }
     }
-    // End at the last day with posts: today's videos have had no time to collect views yet.
-    const all = rows.map((r) => sgDayOf(r.date)).sort();
-    days = dayList(all[0], all[all.length - 1]);
+    // Run from the first to the last day that has any views: old posts with no numbers,
+    // and today's scheduled or just-posted videos, would otherwise pin the line at 0.
+    const withViews = Object.values(buckets).flatMap((b) => Object.entries(b).filter(([, v]) => v.views > 0).map(([d]) => d)).sort();
+    if (!withViews.length) return { days: [], series: [] };
+    days = dayList(withViews[0], withViews[withViews.length - 1]);
   } else {
     const snaps = historyDays || [];
     if (!snaps.length) return { days: [], series: [] };
