@@ -1,0 +1,49 @@
+name: Competitor discovery
+
+on:
+  push:
+    branches: [main]
+    paths: ["competitors/request.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: competitors
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            poster
+            competitors
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Find and profile competitor channels
+        env:
+          POSTER_URL: https://tired-linguist-poster.netlify.app
+          POSTER_API_KEY: ${{ secrets.POSTER_API_KEY }}
+        run: node poster/competitors-discover.mjs
+
+      - name: Save the report
+        run: |
+          [ -s .poster-changed ] || { echo "Nothing to save."; exit 0; }
+          git config user.name "poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $(cat .poster-changed)
+          git commit -m "competitors: discovery report" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
