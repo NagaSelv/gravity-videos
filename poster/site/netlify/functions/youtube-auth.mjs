@@ -49,6 +49,7 @@ export default async (req) => {
       handle: ch.snippet.customUrl || null,
       thumbnail: ch.snippet.thumbnails?.default?.url || null,
       refreshToken: tokens.refresh_token,
+      scopes: tokens.scope || null,
       connectedAt: new Date().toISOString(),
       needsReconnect: false,
     });

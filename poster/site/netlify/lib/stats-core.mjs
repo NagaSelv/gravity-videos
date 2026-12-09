@@ -115,7 +115,7 @@ async function youtubeStats(posts) {
             const rep = await res.json().catch(() => ({}));
             if (!res.ok) {
               const msg = rep?.error?.message || `YouTube Analytics ${res.status}`;
-              if (res.status === 403 || /scope|insufficient/i.test(msg)) analyticsMissing.add(ch.title);
+              if (/scope|insufficient/i.test(msg)) analyticsMissing.add(ch.title);
               else errors.push(`${name} watch time: ${msg}`);
               break;
             }
