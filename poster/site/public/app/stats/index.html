@@ -35,6 +35,7 @@
   th.yt,td.yt0{border-left:2px solid color-mix(in srgb,var(--yt) 45%,transparent)}
   th.ig,td.ig0{border-left:2px solid color-mix(in srgb,var(--ig) 45%,transparent)}
   th.tt,td.tt0{border-left:2px solid color-mix(in srgb,var(--tt) 45%,transparent)}
+  .tablebar{display:flex;justify-content:flex-end;margin:0 0 8px}
   th.all,td.all0{border-left:2px solid var(--line,#8884)} td small{display:block;font-size:.75em;opacity:.7}
   th.grp.yt{color:var(--yt)} th.grp.ig{color:var(--ig)} th.grp.tt{color:var(--tt)}
   td.l,th.l{text-align:left}
@@ -115,19 +116,14 @@
     <p class="muted" id="chartNote" style="margin:6px 0 0"></p>
   </section>
 
+  <div class="tablebar"><button id="moreCols" class="plat" aria-pressed="false">More columns</button></div>
   <div class="wrap">
     <table>
       <thead>
-        <tr>
-          <th class="grp l" colspan="3"></th>
-          <th class="grp yt" colspan="4">YouTube</th>
-          <th class="grp ig" colspan="6">Instagram</th>
-          <th class="grp tt" colspan="5">TikTok</th>
-          <th class="grp all" colspan="1">All</th>
-        </tr>
+        <tr id="grps"></tr>
         <tr id="cols"></tr>
       </thead>
-      <tbody id="rows"><tr><td class="l muted" colspan="19">Loading…</td></tr></tbody>
+      <tbody id="rows"><tr><td class="l muted" colspan="13">Loading…</td></tr></tbody>
     </table>
   </div>
   <p class="muted">YouTube and Instagram counts come straight from each platform and are cached for 30 minutes. TikTok counts come from Buffer, which refreshes them about once a day. <b>Watched</b> is the average time each view lasted, and the share of the video that is.</p>
@@ -144,23 +140,27 @@ const COLS = [
   { key: "title", label: "Video", cls: "l", get: (r) => r.title },
   { key: "brand", label: "Account", cls: "l", get: (r) => r.brand },
   { key: "ytv", label: "Views", cls: "yt", get: (r) => r.youtube?.views },
-  { key: "ytl", label: "Likes", get: (r) => r.youtube?.likes },
-  { key: "ytc", label: "Comments", get: (r) => r.youtube?.comments },
+  { key: "ytl", detail: true, label: "Likes", get: (r) => r.youtube?.likes },
+  { key: "ytc", detail: true, label: "Comments", get: (r) => r.youtube?.comments },
   { key: "ytw", label: "Watched", get: (r) => r.youtube?.watchPct ?? r.youtube?.avgWatch },
   { key: "igv", label: "Views", cls: "ig", get: (r) => r.instagram?.views },
-  { key: "igl", label: "Likes", get: (r) => r.instagram?.likes },
-  { key: "igc", label: "Comments", get: (r) => r.instagram?.comments },
-  { key: "igs", label: "Saves", get: (r) => r.instagram?.saved },
-  { key: "igsh", label: "Shares", get: (r) => r.instagram?.shares },
+  { key: "igl", detail: true, label: "Likes", get: (r) => r.instagram?.likes },
+  { key: "igc", detail: true, label: "Comments", get: (r) => r.instagram?.comments },
+  { key: "igs", detail: true, label: "Saves", get: (r) => r.instagram?.saved },
+  { key: "igsh", detail: true, label: "Shares", get: (r) => r.instagram?.shares },
   { key: "igw", label: "Watched", get: (r) => r.instagram?.watchPct ?? r.instagram?.avgWatch },
   { key: "ttv", label: "Views", cls: "tt", get: (r) => r.tiktok?.views },
-  { key: "ttl", label: "Likes", get: (r) => r.tiktok?.likes },
-  { key: "ttc", label: "Comments", get: (r) => r.tiktok?.comments },
-  { key: "ttsh", label: "Shares", get: (r) => r.tiktok?.shares },
+  { key: "ttl", detail: true, label: "Likes", get: (r) => r.tiktok?.likes },
+  { key: "ttc", detail: true, label: "Comments", get: (r) => r.tiktok?.comments },
+  { key: "ttsh", detail: true, label: "Shares", get: (r) => r.tiktok?.shares },
   { key: "ttw", label: "Watched", get: (r) => r.tiktok?.watchPct ?? r.tiktok?.avgWatch },
   { key: "allw", label: "Watch time", cls: "all", get: (r) => allWatch(r) },
 ];
 let data = null, sort = { key: "date", asc: false }, brand = "All";
+// Likes, comments, saves and shares are hidden unless "More columns" is on (remembered per browser)
+let moreCols = false;
+try { moreCols = localStorage.getItem("stats.moreCols") === "1"; } catch {}
+const shownCols = () => COLS.filter((c) => moreCols || !c.detail);
 let query = new URLSearchParams(location.search).get("q") || "";
 const matches = (r) => {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -205,7 +205,8 @@ function watched(p) {
   if (!p || p.avgWatch == null) return `<td class="muted">–</td>`;
   const pct = p.watchPct != null ? ` · ${Math.round(p.watchPct)}%` : "";
   const tot = totalWatch(p);
-  return `<td title="Average watched per view · total watch time">${p.avgWatch.toFixed(1)}s${pct}${tot ? `<small>${fmtDur(tot)} total</small>` : ""}</td>`;
+  const tip = `Average watched per view${tot ? ` · ${fmtDur(tot)} total watch time` : ""}`;
+  return `<td title="${tip}">${p.avgWatch.toFixed(1)}s${pct}</td>`;
 }
 
 function cell(platform, value, col0) {
@@ -213,23 +214,28 @@ function cell(platform, value, col0) {
   return `<td class="${cls}">${value}</td>`;
 }
 
-function stateCell(p, platform, span) {
+function stateCell(p, cls, span) {
   const label = p.state === "scheduled" ? `<span class="pill warn">scheduled</span>` : p.state === "deleted" ? `<span class="pill bad">deleted</span>` : `<span class="pill bad" title="${esc(p.error || "")}">error</span>`;
-  return `<td class="${platform === "youtube" ? "yt0" : "ig0"} l" colspan="${span}">${label}</td>`;
+  return `<td class="${cls} l" colspan="${span}">${label}</td>`;
 }
 
 function render() {
   const rows = visibleRows();
   updateExportLabel();
   drawChart();
+  const cols = shownCols();
+  if (!cols.some((x) => x.key === sort.key)) sort = { key: "date", asc: false };
   const c = COLS.find((x) => x.key === sort.key);
+  const span = (pre) => cols.filter((x) => x.key.startsWith(pre) && x.key !== "allw").length;
+  $("grps").innerHTML = `<th class="grp l" colspan="3"></th><th class="grp yt" colspan="${span("yt")}">YouTube</th><th class="grp ig" colspan="${span("ig")}">Instagram</th><th class="grp tt" colspan="${span("tt")}">TikTok</th><th class="grp all">All</th>`;
+  const nCols = cols.length;
   rows.sort((a, b) => {
     const va = c.get(a), vb = c.get(b);
     const cmp = typeof va === "number" || typeof vb === "number" ? (va ?? -1) - (vb ?? -1) : String(va ?? "").localeCompare(String(vb ?? ""));
     return sort.asc ? cmp : -cmp;
   });
 
-  $("cols").innerHTML = COLS.map((x) => `<th data-k="${x.key}" class="${x.cls || ""} ${sort.key === x.key ? "sorted" + (sort.asc ? " asc" : "") : ""}">${x.label}</th>`).join("");
+  $("cols").innerHTML = cols.map((x) => `<th data-k="${x.key}" class="${x.cls || ""} ${sort.key === x.key ? "sorted" + (sort.asc ? " asc" : "") : ""}">${x.label}</th>`).join("");
 
   const sum = (f) => rows.reduce((t, r) => t + (f(r) || 0), 0);
   const igViewsKnown = rows.some((r) => r.instagram?.views != null);
@@ -246,18 +252,20 @@ function render() {
   ].filter(Boolean).map(([k, v, raw]) => `<div class="tile"><div class="k">${k}</div><div class="v">${raw ? v : num(v)}</div></div>`).join("");
 
   $("rows").innerHTML = rows.length ? rows.map((r) => {
-    const yt = r.youtube, ig = r.instagram;
-    const ytCells = !yt ? `<td class="yt0"></td><td></td><td></td><td></td>`
-      : ["scheduled", "deleted", "error"].includes(yt.state) ? stateCell(yt, "youtube", 4)
-      : [num(yt.views), num(yt.likes), num(yt.comments)].map((v, i) => cell("youtube", i === 0 ? `<a href="${esc(yt.url)}" target="_blank">${v}</a>` : v, i === 0)).join("") + watched(yt);
-    const igCells = !ig ? `<td class="ig0"></td><td></td><td></td><td></td><td></td><td></td>`
-      : ig.state === "deleted" || ig.state === "error" ? stateCell(ig, "instagram", 6)
-      : [ig.views, ig.likes, ig.comments, ig.saved, ig.shares].map((v, i) => cell("instagram", i === 0 && ig.url ? `<a href="${esc(ig.url)}" target="_blank">${num(v) || "·"}</a>` : num(v), i === 0)).join("") + watched(ig);
-    const tt = r.tiktok;
-    const ttCells = !tt ? `<td class="tt0"></td><td></td><td></td><td></td><td></td>`
-      : [tt.views, tt.likes, tt.comments, tt.shares].map((v, i) => `<td class="${i === 0 ? "tt0" : ""}">${num(v)}</td>`).join("") + watched(tt);
+    const yt = r.youtube, ig = r.instagram, tt = r.tiktok;
+    // One platform's cells: views (linked), the detail counts when shown, then Watched
+    const group = (p, cls, details, url) => {
+      const n = 2 + (moreCols ? details.length : 0);
+      if (!p) return `<td class="${cls}"></td>` + "<td></td>".repeat(n - 1);
+      if (["scheduled", "deleted", "error"].includes(p.state)) return stateCell(p, cls, n);
+      const v = url ? `<a href="${esc(url)}" target="_blank">${num(p.views) || "·"}</a>` : num(p.views);
+      return `<td class="${cls}">${v}</td>` + (moreCols ? details.map((d) => `<td>${num(p[d])}</td>`).join("") : "") + watched(p);
+    };
+    const ytCells = group(yt, "yt0", ["likes", "comments"], yt?.url);
+    const igCells = group(ig, "ig0", ["likes", "comments", "saved", "shares"], ig?.url);
+    const ttCells = group(tt, "tt0", ["likes", "comments", "shares"], null);
     return `<tr><td class="l">${fmtDate(r.date)}</td><td class="l title" title="${esc(r.title)}">${esc(r.title)}</td><td class="l muted">${esc(r.brand)}</td>${ytCells}${igCells}${ttCells}<td class="all0" title="Total watch time, all platforms">${fmtDur(allWatch(r))}</td></tr>`;
-  }).join("") : `<tr><td class="l muted" colspan="19">No videos match.</td></tr>`;
+  }).join("") : `<tr><td class="l muted" colspan="${nCols}">No videos match.</td></tr>`;
 }
 
 function visibleRows() {
@@ -576,6 +584,16 @@ $("asTable").addEventListener("click", () => { asTable = !asTable; drawChart(); 
 window.addEventListener("resize", () => { clearTimeout(window.__rz); window.__rz = setTimeout(drawChart, 150); });
 
 load(false);
+
+function setMoreCols(on) {
+  moreCols = on;
+  try { localStorage.setItem("stats.moreCols", on ? "1" : "0"); } catch {}
+  $("moreCols").textContent = on ? "Fewer columns" : "More columns";
+  $("moreCols").setAttribute("aria-pressed", String(on));
+  if (data) render();
+}
+$("moreCols").addEventListener("click", () => setMoreCols(!moreCols));
+setMoreCols(moreCols);
 </script>
 </body>
 </html>
