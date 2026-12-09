@@ -119,16 +119,16 @@
       <thead>
         <tr>
           <th class="grp l" colspan="3"></th>
-          <th class="grp yt" colspan="3">YouTube</th>
-          <th class="grp ig" colspan="5">Instagram</th>
-          <th class="grp tt" colspan="4">TikTok</th>
+          <th class="grp yt" colspan="4">YouTube</th>
+          <th class="grp ig" colspan="6">Instagram</th>
+          <th class="grp tt" colspan="5">TikTok</th>
         </tr>
         <tr id="cols"></tr>
       </thead>
-      <tbody id="rows"><tr><td class="l muted" colspan="15">Loading…</td></tr></tbody>
+      <tbody id="rows"><tr><td class="l muted" colspan="18">Loading…</td></tr></tbody>
     </table>
   </div>
-  <p class="muted">YouTube and Instagram counts come straight from each platform and are cached for 30 minutes. TikTok counts come from Buffer, which refreshes them about once a day.</p>
+  <p class="muted">YouTube and Instagram counts come straight from each platform and are cached for 30 minutes. TikTok counts come from Buffer, which refreshes them about once a day. <b>Watched</b> is the average time each view lasted, and the share of the video that is.</p>
 </main>
 
 <script>
@@ -144,15 +144,18 @@ const COLS = [
   { key: "ytv", label: "Views", cls: "yt", get: (r) => r.youtube?.views },
   { key: "ytl", label: "Likes", get: (r) => r.youtube?.likes },
   { key: "ytc", label: "Comments", get: (r) => r.youtube?.comments },
+  { key: "ytw", label: "Watched", get: (r) => r.youtube?.watchPct ?? r.youtube?.avgWatch },
   { key: "igv", label: "Views", cls: "ig", get: (r) => r.instagram?.views },
   { key: "igl", label: "Likes", get: (r) => r.instagram?.likes },
   { key: "igc", label: "Comments", get: (r) => r.instagram?.comments },
   { key: "igs", label: "Saves", get: (r) => r.instagram?.saved },
   { key: "igsh", label: "Shares", get: (r) => r.instagram?.shares },
+  { key: "igw", label: "Watched", get: (r) => r.instagram?.watchPct ?? r.instagram?.avgWatch },
   { key: "ttv", label: "Views", cls: "tt", get: (r) => r.tiktok?.views },
   { key: "ttl", label: "Likes", get: (r) => r.tiktok?.likes },
   { key: "ttc", label: "Comments", get: (r) => r.tiktok?.comments },
   { key: "ttsh", label: "Shares", get: (r) => r.tiktok?.shares },
+  { key: "ttw", label: "Watched", get: (r) => r.tiktok?.watchPct ?? r.tiktok?.avgWatch },
 ];
 let data = null, sort = { key: "date", asc: false }, brand = "All";
 let query = new URLSearchParams(location.search).get("q") || "";
@@ -183,6 +186,13 @@ function brandOf(r) {
   if (s.includes("gravity")) return "Gravity";
   if (s.includes("tired")) return "The Tired Linguist";
   return "Other";
+}
+
+// "2.5s · 4%": average seconds watched, and the share of the video that is
+function watched(p) {
+  if (!p || p.avgWatch == null) return `<td class="muted">–</td>`;
+  const pct = p.watchPct != null ? ` · ${Math.round(p.watchPct)}%` : "";
+  return `<td title="Average watched per view">${p.avgWatch.toFixed(1)}s${pct}</td>`;
 }
 
 function cell(platform, value, col0) {
@@ -223,17 +233,17 @@ function render() {
 
   $("rows").innerHTML = rows.length ? rows.map((r) => {
     const yt = r.youtube, ig = r.instagram;
-    const ytCells = !yt ? `<td class="yt0"></td><td></td><td></td>`
-      : ["scheduled", "deleted", "error"].includes(yt.state) ? stateCell(yt, "youtube", 3)
-      : [num(yt.views), num(yt.likes), num(yt.comments)].map((v, i) => cell("youtube", i === 0 ? `<a href="${esc(yt.url)}" target="_blank">${v}</a>` : v, i === 0)).join("");
-    const igCells = !ig ? `<td class="ig0"></td><td></td><td></td><td></td><td></td>`
-      : ig.state === "deleted" || ig.state === "error" ? stateCell(ig, "instagram", 5)
-      : [ig.views, ig.likes, ig.comments, ig.saved, ig.shares].map((v, i) => cell("instagram", i === 0 && ig.url ? `<a href="${esc(ig.url)}" target="_blank">${num(v) || "·"}</a>` : num(v), i === 0)).join("");
+    const ytCells = !yt ? `<td class="yt0"></td><td></td><td></td><td></td>`
+      : ["scheduled", "deleted", "error"].includes(yt.state) ? stateCell(yt, "youtube", 4)
+      : [num(yt.views), num(yt.likes), num(yt.comments)].map((v, i) => cell("youtube", i === 0 ? `<a href="${esc(yt.url)}" target="_blank">${v}</a>` : v, i === 0)).join("") + watched(yt);
+    const igCells = !ig ? `<td class="ig0"></td><td></td><td></td><td></td><td></td><td></td>`
+      : ig.state === "deleted" || ig.state === "error" ? stateCell(ig, "instagram", 6)
+      : [ig.views, ig.likes, ig.comments, ig.saved, ig.shares].map((v, i) => cell("instagram", i === 0 && ig.url ? `<a href="${esc(ig.url)}" target="_blank">${num(v) || "·"}</a>` : num(v), i === 0)).join("") + watched(ig);
     const tt = r.tiktok;
-    const ttCells = !tt ? `<td class="tt0"></td><td></td><td></td><td></td>`
-      : [tt.views, tt.likes, tt.comments, tt.shares].map((v, i) => `<td class="${i === 0 ? "tt0" : ""}">${num(v)}</td>`).join("");
+    const ttCells = !tt ? `<td class="tt0"></td><td></td><td></td><td></td><td></td>`
+      : [tt.views, tt.likes, tt.comments, tt.shares].map((v, i) => `<td class="${i === 0 ? "tt0" : ""}">${num(v)}</td>`).join("") + watched(tt);
     return `<tr><td class="l">${fmtDate(r.date)}</td><td class="l title" title="${esc(r.title)}">${esc(r.title)}</td><td class="l muted">${esc(r.brand)}</td>${ytCells}${igCells}${ttCells}</tr>`;
-  }).join("") : `<tr><td class="l muted" colspan="15">No videos match.</td></tr>`;
+  }).join("") : `<tr><td class="l muted" colspan="18">No videos match.</td></tr>`;
 }
 
 function visibleRows() {
@@ -245,18 +255,20 @@ function updateExportLabel() {
   $("exportCsv").textContent = filtered ? `Export ${visibleRows().length} to CSV` : "Export CSV";
 }
 
+const rnd = (v) => (v == null ? "" : Math.round(v * 10) / 10);
+
 function exportCsv() {
   if (!data) return;
   const head = ["date", "title", "account", "post_file",
-    "youtube_status", "youtube_views", "youtube_likes", "youtube_comments", "youtube_url",
-    "instagram_status", "instagram_views", "instagram_reach", "instagram_likes", "instagram_comments", "instagram_saves", "instagram_shares", "instagram_url",
-    "tiktok_account", "tiktok_views", "tiktok_reach", "tiktok_likes", "tiktok_comments", "tiktok_shares", "tiktok_avg_watch_sec"];
+    "youtube_status", "youtube_views", "youtube_likes", "youtube_comments", "youtube_avg_watch_sec", "youtube_watch_pct", "youtube_url",
+    "instagram_status", "instagram_views", "instagram_reach", "instagram_likes", "instagram_comments", "instagram_saves", "instagram_shares", "instagram_avg_watch_sec", "instagram_watch_pct", "instagram_url",
+    "tiktok_account", "tiktok_views", "tiktok_reach", "tiktok_likes", "tiktok_comments", "tiktok_shares", "tiktok_avg_watch_sec", "tiktok_watch_pct"];
   const rows = visibleRows().map((r) => {
     const y = r.youtube || {}, i = r.instagram || {}, t = r.tiktok || {};
     return [r.date || "", r.title, r.brand, r.file,
-      r.youtube ? y.state || "" : "", y.views, y.likes, y.comments, y.url,
-      r.instagram ? i.state || "" : "", i.views, i.reach, i.likes, i.comments, i.saved, i.shares, i.url,
-      t.account, t.views, t.reach, t.likes, t.comments, t.shares, t.avgWatch];
+      r.youtube ? y.state || "" : "", y.views, y.likes, y.comments, y.avgWatch, rnd(y.watchPct), y.url,
+      r.instagram ? i.state || "" : "", i.views, i.reach, i.likes, i.comments, i.saved, i.shares, i.avgWatch, rnd(i.watchPct), i.url,
+      t.account, t.views, t.reach, t.likes, t.comments, t.shares, t.avgWatch, rnd(t.watchPct)];
   });
   const q = (v) => {
     const t = v == null ? "" : String(v);
@@ -301,6 +313,7 @@ async function load(refresh) {
   if (d.notes?.instagramInsights) notes.push(`Instagram views, saves and shares couldn't be read. Likes and comments are shown. Instagram said: <i>${esc(d.notes.instagramInsights)}</i>`);
   if (d.notes?.tiktok === "missing_key") notes.push("TikTok numbers need a Buffer API key: add BUFFER_API_KEY in Netlify.");
   else if (d.notes?.tiktok) notes.push(`TikTok numbers couldn't be read from Buffer: <i>${esc(d.notes.tiktok)}</i>`);
+  if (d.notes?.youtubeWatchMissing?.length) notes.push(`YouTube watch time needs one more permission: on the dashboard, click <b>Connect a channel</b> again for ${d.notes.youtubeWatchMissing.map(esc).join(", ")} and allow access.`);
   if (d.notes?.youtubeErrors?.length) notes.push("YouTube: " + d.notes.youtubeErrors.map(esc).join("; "));
   $("notes").innerHTML = notes.map((n) => `<div class="note">${n}</div>`).join("");
   renderChips();

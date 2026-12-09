@@ -3,6 +3,7 @@ import { getStore } from "@netlify/blobs";
 export const SCOPES = [
   "https://www.googleapis.com/auth/youtube.upload",
   "https://www.googleapis.com/auth/youtube.readonly",
+  "https://www.googleapis.com/auth/yt-analytics.readonly", // watch time (Stats page)
 ];
 
 export function siteUrl(req) {

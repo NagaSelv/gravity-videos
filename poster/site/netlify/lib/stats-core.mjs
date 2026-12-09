@@ -65,6 +65,7 @@ async function youtubeStats(posts) {
 
   const out = {};
   const errors = [];
+  const analyticsMissing = new Set();
   await Promise.all(
     [...byChannel].map(async ([name, ids]) => {
       const ch = findChannel(name) || channels[0];
@@ -74,7 +75,7 @@ async function youtubeStats(posts) {
         for (let i = 0; i < ids.length; i += 50) {
           const batch = ids.slice(i, i + 50);
           const res = await fetch(
-            `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=${batch.join(",")}`,
+            `https://www.googleapis.com/youtube/v3/videos?part=statistics,status,contentDetails&id=${batch.join(",")}`,
             { headers: { authorization: `Bearer ${token}` } }
           );
           const data = await res.json();
@@ -89,16 +90,56 @@ async function youtubeStats(posts) {
               likes: +s.likeCount || 0,
               comments: +s.commentCount || 0,
               state: scheduled ? "scheduled" : v.status?.privacyStatus || "public",
+              durationSec: isoSeconds(v.contentDetails?.duration),
             };
           }
           for (const id of batch) if (!found.has(id)) out[id] = { state: "deleted" };
+        }
+        // Watch time comes from the YouTube Analytics API (needs the yt-analytics.readonly permission).
+        try {
+          const live = ids.filter((id) => out[id] && out[id].state !== "deleted");
+          for (let i = 0; i < live.length; i += 50) {
+            const batch = live.slice(i, i + 50);
+            const qs = new URLSearchParams({
+              ids: "channel==MINE",
+              startDate: "2026-01-01",
+              endDate: new Date().toISOString().slice(0, 10),
+              metrics: "views,averageViewDuration,averageViewPercentage",
+              dimensions: "video",
+              filters: `video==${batch.join(",")}`,
+              maxResults: "200",
+            });
+            const res = await fetch(`https://youtubeanalytics.googleapis.com/v2/reports?${qs}`, {
+              headers: { authorization: `Bearer ${token}` },
+            });
+            const rep = await res.json().catch(() => ({}));
+            if (!res.ok) {
+              const msg = rep?.error?.message || `YouTube Analytics ${res.status}`;
+              if (res.status === 403 || /scope|insufficient/i.test(msg)) analyticsMissing.add(ch.title);
+              else errors.push(`${name} watch time: ${msg}`);
+              break;
+            }
+            for (const [vid, , avgDur, avgPct] of rep.rows || []) {
+              if (!out[vid]) continue;
+              out[vid].avgWatch = avgDur;
+              out[vid].watchPct = avgPct;
+            }
+          }
+        } catch (e) {
+          errors.push(`${name} watch time: ${e.message}`);
         }
       } catch (e) {
         errors.push(`${name}: ${e.message}`);
       }
     })
   );
-  return { stats: out, errors };
+  return { stats: out, errors, analyticsMissing: [...analyticsMissing] };
+}
+
+// "PT1M5S" → 65
+function isoSeconds(iso) {
+  const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/.exec(iso || "");
+  return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : null;
 }
 
 async function instagramStats(posts) {
@@ -112,6 +153,7 @@ async function instagramStats(posts) {
 
   const out = {};
   let insightsError = null;
+  let watchError = null;
   const jobs = [];
   for (const p of posts) {
     for (const [key, r] of Object.entries(p.results || {})) {
@@ -122,9 +164,10 @@ async function instagramStats(posts) {
         (async () => {
           const q = (path, params) =>
             fetch(`${FB_GRAPH}/${path}?${new URLSearchParams({ ...params, access_token: token })}`).then((x) => x.json());
-          const [m, ins] = await Promise.all([
+          const [m, ins, watch] = await Promise.all([
             q(r.mediaId, { fields: "like_count,comments_count" }),
             q(`${r.mediaId}/insights`, { metric: "views,reach,saved,shares" }),
+            q(`${r.mediaId}/insights`, { metric: "ig_reels_avg_watch_time" }),
           ]);
           if (m.error) {
             out[r.mediaId] = { state: /does not exist|unsupported get/i.test(m.error.message) ? "deleted" : "error", error: m.error.message };
@@ -133,6 +176,9 @@ async function instagramStats(posts) {
           const s = { likes: m.like_count ?? null, comments: m.comments_count ?? null, state: "public" };
           if (ins.error) insightsError ??= ins.error.message;
           for (const metric of ins.data || []) s[metric.name] = metric.values?.[0]?.value ?? metric.total_value?.value ?? null;
+          const ms = watch.data?.[0]?.values?.[0]?.value ?? watch.data?.[0]?.total_value?.value;
+          if (ms != null) s.avgWatch = ms / 1000;
+          else if (watch.error) watchError ??= watch.error.message;
           out[r.mediaId] = s;
         })().catch((e) => {
           out[r.mediaId] = { state: "error", error: e.message };
@@ -141,7 +187,7 @@ async function instagramStats(posts) {
     }
   }
   await Promise.all(jobs);
-  return { stats: out, insightsError };
+  return { stats: out, insightsError, watchError };
 }
 
 // ---- TikTok (posted through Buffer; read with a personal Buffer API key) ----
@@ -218,14 +264,15 @@ async function tiktokStats() {
 
     const posts = [];
     let after = null;
+    let withDuration = true; // video length, for "share watched"; dropped if Buffer's API doesn't have the field
     for (let page = 0; page < BUFFER_PAGES; page++) {
       const chFilter = tiktokChannels.size ? `, channelIds: ${JSON.stringify([...tiktokChannels.keys()])}` : "";
-      const d = await buffer(
+      const query = () => buffer(
         `query {
           posts(first: 100${after ? `, after: ${JSON.stringify(after)}` : ""}, input: { organizationId: ${JSON.stringify(orgId)}, filter: { status: [sent]${chFilter} } }) {
             edges { node {
               id text dueAt sentAt channelId
-              assets { __typename ... on VideoAsset { source thumbnail } }
+              assets { __typename ... on VideoAsset { source thumbnail${withDuration ? " video { durationMs }" : ""} } }
               metrics { type value }
               metricsUpdatedAt
             } }
@@ -233,6 +280,14 @@ async function tiktokStats() {
           }
         }`
       );
+      let d;
+      try {
+        d = await query();
+      } catch (e) {
+        if (!withDuration) throw e;
+        withDuration = false;
+        d = await query();
+      }
       for (const { node } of d.posts.edges) {
         if (tiktokChannels.size && !tiktokChannels.has(node.channelId)) continue;
         const m = Object.fromEntries((node.metrics || []).map((x) => [x.type, x.value]));
@@ -250,6 +305,7 @@ async function tiktokStats() {
           shares: m.shares ?? null,
           reach: m.reach ?? null,
           avgWatch: m.averageTimeWatched ?? null,
+          durationSec: (node.assets || []).find((a) => a.video?.durationMs)?.video.durationMs / 1000 || null,
           updatedAt: node.metricsUpdatedAt || null,
           state: "public",
         });
@@ -291,6 +347,12 @@ export async function buildStats() {
     const candidates = ytDeleted ? [] : (ttByVideo.get(videoKey(repoPathOf(p.video || p.videoUrl))) || []).filter((t) => !usedTt.has(t.id));
     const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
     if (ttPost) usedTt.add(ttPost.id);
+    const ytS = ytRes ? yt.stats[ytRes.videoId] || {} : {};
+    const igS = igRes ? ig.stats[igRes.mediaId] || {} : {};
+    const pctOf = (avg, dur) => (avg != null && dur ? Math.min(100, (100 * avg) / dur) : null);
+    if (ttPost) ttPost.watchPct = pctOf(ttPost.avgWatch, ttPost.durationSec);
+    // Instagram reports no video length; its Reel is the same edit as the YouTube Short.
+    if (igRes) igS.watchPct = pctOf(igS.avgWatch, ytS.durationSec);
     rows.push({
       file: p.file,
       date: p.publishAt || igRes?.publishedAt || ytRes?.uploadedAt || null,
@@ -303,6 +365,7 @@ export async function buildStats() {
   // TikTok posts with no matching post file (e.g. posted before the poster existed) get their own rows.
   for (const t of tt.posts) {
     if (usedTt.has(t.id)) continue;
+    t.watchPct = t.avgWatch != null && t.durationSec ? Math.min(100, (100 * t.avgWatch) / t.durationSec) : null;
     rows.push({ file: "", date: t.date, title: t.title || "(TikTok post)", youtube: null, instagram: null, tiktok: t });
   }
   rows.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
@@ -313,6 +376,8 @@ export async function buildStats() {
       youtubeErrors: yt.errors,
       instagramInsights: ig.insightsError, // views/reach/saves/shares need instagram_manage_insights
       tiktok: tt.missingKey ? "missing_key" : tt.error,
+      youtubeWatchMissing: yt.analyticsMissing, // channels to reconnect for watch time
+      instagramWatch: ig.watchError,
       tiktokUpdatedAt: tt.posts.reduce((m, t) => (t.updatedAt && t.updatedAt > m ? t.updatedAt : m), "") || null,
     },
   };
