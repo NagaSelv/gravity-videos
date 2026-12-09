@@ -1,0 +1,324 @@
+{
+ "raw": "/home/claude/d14g/raw.mp4",
+ "day": 14,
+ "label": "day 14 · gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning · score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the two words. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 80.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d14g/k80.png",
+  "crops": [
+   [
+    120,
+    780,
+    120
+   ],
+   [
+    1830,
+    2240,
+    1195
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 14 · gravity",
+  "words": [
+   "2 words.",
+   "bonus on it."
+  ],
+  "words_y": 800,
+  "words_size": 118,
+  "highlight": [
+   [
+    18,
+    412,
+    690,
+    462
+   ],
+   [
+    895,
+    398,
+    1058,
+    442
+   ]
+  ],
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 360,
+  "mascot_xy": [
+   690,
+   790
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "did you get both?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 2.5,
+   "dur": 2.0,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 2.5,
+   "e": 6.5,
+   "dur": 2.6,
+   "cap": "block two: best 3 words, 270.|wed, for. 120.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 11.5,
+   "dur": 2.0,
+   "cap": "block three: hot. 30.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 11.5,
+   "e": 22.2,
+   "dur": 2.4,
+   "cap": "block four: nut. 30.|best possible again.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 22.2,
+   "e": 34.0,
+   "dur": 3.2,
+   "cap": "one word from the streak bonus.|block five: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ],
+    [
+     2.0,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 34.0,
+   "e": 41.8,
+   "dur": 2.4,
+   "cap": "streak gone.|block six: dub. 30. best possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 41.8,
+   "e": 62.5,
+   "dur": 3.0,
+   "cap": "block seven: best 2 words, 120.|18 seconds. hat, hey. both.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.9,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 62.5,
+   "e": 69.5,
+   "dur": 2.4,
+   "cap": "block eight: lot. 30.|one more for the bonus.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 69.5,
+   "e": 80.0,
+   "dur": 2.6,
+   "cap": "block nine: best 2 words, 120.|the bonus rides on it.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.5,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 80.0,
+   "e": 86.5,
+   "dur": 2.0,
+   "cap": "this is where I ask you.|two words. one drop.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 86.5,
+   "e": 87.8,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 87.8,
+   "e": 92.0,
+   "dur": 2.8,
+   "cap": "cad, has. 120.|best possible drop.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 92.0,
+   "e": 96.0,
+   "dur": 3.4,
+   "cap": "streak bonus. +300.|the whole board clears.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 96.0,
+   "e": 101.5,
+   "dur": 1.8,
+   "cap": "block ten: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 104.5,
+   "e": 108.6,
+   "dur": 3.0,
+   "cap": "780. try 1 of 3.|new best for today.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "lot: a token you drew.",
+    "now it just means many."
+   ],
+   "small": [
+    "old english hlot. the meaning bleached."
+   ]
+  }
+ ]
+}
