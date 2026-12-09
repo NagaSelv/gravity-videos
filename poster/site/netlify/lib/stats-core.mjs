@@ -180,6 +180,13 @@ function repoPathOf(v) {
   return m ? decodeURIComponent(m[1]) : v;
 }
 
+// One key per video: a platform-specific edit ("day09_geoguessr_tiktok.mp4") or a re-cut
+// ("day13_krillion_v2_tiktok.mp4") matches the post file's video ("day09_geoguessr.mp4").
+function videoKey(path) {
+  if (!path) return null;
+  return String(path).toLowerCase().replace(/(?:_v\d+)?(?:_tiktok)?(?:_v\d+)?\.(mp4|mov)$/i, ".$1");
+}
+
 // The repo path of the video Buffer posted, e.g. "tired-linguist/day08_krillion.mp4".
 // Buffer's thumbnail URL carries the original GitHub link in its url= parameter.
 function videoPathOf(node) {
@@ -264,8 +271,9 @@ export async function buildStats() {
   const ttByVideo = new Map();
   for (const t of tt.posts) {
     if (!t.video) continue;
-    if (!ttByVideo.has(t.video)) ttByVideo.set(t.video, []);
-    ttByVideo.get(t.video).push(t);
+    const k = videoKey(t.video);
+    if (!ttByVideo.has(k)) ttByVideo.set(k, []);
+    ttByVideo.get(k).push(t);
   }
   const usedTt = new Set();
 
@@ -278,7 +286,9 @@ export async function buildStats() {
     const igRes = Object.entries(res).find(([k, r]) => k.startsWith("instagram:") && r?.mediaId)?.[1];
     if (!ytRes && !igRes) continue;
     const rowBrand = brandOf(`${ytRes?.channel || ""} ${igRes?.channel || ""}`);
-    const candidates = (ttByVideo.get(repoPathOf(p.video || p.videoUrl)) || []).filter((t) => !usedTt.has(t.id));
+    // A post file whose YouTube upload was deleted (and replaced) doesn't take the TikTok numbers.
+    const ytDeleted = ytRes && yt.stats[ytRes.videoId]?.state === "deleted";
+    const candidates = ytDeleted ? [] : (ttByVideo.get(videoKey(repoPathOf(p.video || p.videoUrl))) || []).filter((t) => !usedTt.has(t.id));
     const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
     if (ttPost) usedTt.add(ttPost.id);
     rows.push({
