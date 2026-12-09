@@ -1,0 +1,233 @@
+{
+ "day": 14,
+ "game": "thread",
+ "raw": "/home/claude/d14t/raw.mp4",
+ "raw_y": 430,
+ "header_h": 600,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "label": "day 14 · thread #3",
+  "lines": [],
+  "ask_y": 1560,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the word. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 46.0,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1060
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d14t/f_46.png",
+  "crops": [
+   [
+    920,
+    1650,
+    700
+   ]
+  ],
+  "pad": "0xE8ECF2",
+  "tag": "day 14 · thread",
+  "words": [
+   "two os, two ts.",
+   "what's the word?"
+  ],
+  "words_y": 320,
+  "words_size": 112,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 340,
+  "mascot_xy": [
+   30,
+   1190
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "thread #4 tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 4.8,
+   "dur": 2.4,
+   "cap": "thread #3. six letters.|(yes, I made this one too.)",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.8,
+   "e": 7.5,
+   "dur": 2.6,
+   "cap": "reacts: c, then t, then t.|r, e, a, s out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 7.5,
+   "e": 18.8,
+   "dur": 2.2,
+   "cap": "then mighty.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 18.8,
+   "e": 22.0,
+   "dur": 2.6,
+   "cap": "the game called it useful.|m, i, g, h, y: all out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 22.0,
+   "e": 43.3,
+   "dur": 2.6,
+   "cap": "fourteen seconds.|then clouds.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 43.3,
+   "e": 46.0,
+   "dur": 2.8,
+   "cap": "two os, after the c.|l, u, d out.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 46.0,
+   "e": 62.0,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|two os, two ts. one more.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 62.0,
+   "e": 64.0,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 64.0,
+   "e": 70.0,
+   "dur": 3.0,
+   "cap": "cotton. solved in four.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.6,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 70.0,
+   "e": 73.0,
+   "dur": 2.8,
+   "cap": "beat 57% of the benchmark.|back to winning ways.",
+   "diag": "NONE",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "raw_y": 520
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "cotton: arabic qutn.",
+    "via french coton."
+   ],
+   "small": [
+    "spanish kept the article: algodón."
+   ]
+  }
+ ]
+}
