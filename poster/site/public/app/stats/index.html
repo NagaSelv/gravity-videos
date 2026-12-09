@@ -35,6 +35,7 @@
   th.yt,td.yt0{border-left:2px solid color-mix(in srgb,var(--yt) 45%,transparent)}
   th.ig,td.ig0{border-left:2px solid color-mix(in srgb,var(--ig) 45%,transparent)}
   th.tt,td.tt0{border-left:2px solid color-mix(in srgb,var(--tt) 45%,transparent)}
+  th.all,td.all0{border-left:2px solid var(--line,#8884)} td small{display:block;font-size:.75em;opacity:.7}
   th.grp.yt{color:var(--yt)} th.grp.ig{color:var(--ig)} th.grp.tt{color:var(--tt)}
   td.l,th.l{text-align:left}
   td.title{max-width:340px;overflow:hidden;text-overflow:ellipsis}
@@ -122,10 +123,11 @@
           <th class="grp yt" colspan="4">YouTube</th>
           <th class="grp ig" colspan="6">Instagram</th>
           <th class="grp tt" colspan="5">TikTok</th>
+          <th class="grp all" colspan="1">All</th>
         </tr>
         <tr id="cols"></tr>
       </thead>
-      <tbody id="rows"><tr><td class="l muted" colspan="18">Loading…</td></tr></tbody>
+      <tbody id="rows"><tr><td class="l muted" colspan="19">Loading…</td></tr></tbody>
     </table>
   </div>
   <p class="muted">YouTube and Instagram counts come straight from each platform and are cached for 30 minutes. TikTok counts come from Buffer, which refreshes them about once a day. <b>Watched</b> is the average time each view lasted, and the share of the video that is.</p>
@@ -156,6 +158,7 @@ const COLS = [
   { key: "ttc", label: "Comments", get: (r) => r.tiktok?.comments },
   { key: "ttsh", label: "Shares", get: (r) => r.tiktok?.shares },
   { key: "ttw", label: "Watched", get: (r) => r.tiktok?.watchPct ?? r.tiktok?.avgWatch },
+  { key: "allw", label: "Watch time", cls: "all", get: (r) => allWatch(r) },
 ];
 let data = null, sort = { key: "date", asc: false }, brand = "All";
 let query = new URLSearchParams(location.search).get("q") || "";
@@ -188,11 +191,21 @@ function brandOf(r) {
   return "Other";
 }
 
-// "2.5s · 4%": average seconds watched, and the share of the video that is
+// Total seconds watched on one platform: average per view × views
+const totalWatch = (p) => (p && p.avgWatch != null && p.views != null ? p.avgWatch * p.views : null);
+function allWatch(r) {
+  const xs = [r.youtube, r.instagram, r.tiktok].map(totalWatch).filter((x) => x != null);
+  return xs.length ? xs.reduce((a, b) => a + b, 0) : null;
+}
+// 45s, 12m, 2.1h
+const fmtDur = (sec) => sec == null ? "" : sec < 60 ? `${Math.round(sec)}s` : sec < 3600 ? `${Math.round(sec / 60)}m` : `${(sec / 3600).toFixed(1)}h`;
+
+// "2.5s · 4%": average seconds watched per view and the share of the video that is; below it, the total
 function watched(p) {
   if (!p || p.avgWatch == null) return `<td class="muted">–</td>`;
   const pct = p.watchPct != null ? ` · ${Math.round(p.watchPct)}%` : "";
-  return `<td title="Average watched per view">${p.avgWatch.toFixed(1)}s${pct}</td>`;
+  const tot = totalWatch(p);
+  return `<td title="Average watched per view · total watch time">${p.avgWatch.toFixed(1)}s${pct}${tot ? `<small>${fmtDur(tot)} total</small>` : ""}</td>`;
 }
 
 function cell(platform, value, col0) {
@@ -228,8 +241,9 @@ function render() {
     ["Instagram likes", sum((r) => r.instagram?.likes)],
     ["TikTok views", sum((r) => r.tiktok?.views)],
     ["TikTok likes", sum((r) => r.tiktok?.likes)],
+    ["Watch time (all)", fmtDur(sum(allWatch)) || "–", true],
     ["Comments (all)", sum((r) => r.youtube?.comments) + sum((r) => r.instagram?.comments) + sum((r) => r.tiktok?.comments)],
-  ].filter(Boolean).map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${num(v)}</div></div>`).join("");
+  ].filter(Boolean).map(([k, v, raw]) => `<div class="tile"><div class="k">${k}</div><div class="v">${raw ? v : num(v)}</div></div>`).join("");
 
   $("rows").innerHTML = rows.length ? rows.map((r) => {
     const yt = r.youtube, ig = r.instagram;
@@ -242,8 +256,8 @@ function render() {
     const tt = r.tiktok;
     const ttCells = !tt ? `<td class="tt0"></td><td></td><td></td><td></td><td></td>`
       : [tt.views, tt.likes, tt.comments, tt.shares].map((v, i) => `<td class="${i === 0 ? "tt0" : ""}">${num(v)}</td>`).join("") + watched(tt);
-    return `<tr><td class="l">${fmtDate(r.date)}</td><td class="l title" title="${esc(r.title)}">${esc(r.title)}</td><td class="l muted">${esc(r.brand)}</td>${ytCells}${igCells}${ttCells}</tr>`;
-  }).join("") : `<tr><td class="l muted" colspan="18">No videos match.</td></tr>`;
+    return `<tr><td class="l">${fmtDate(r.date)}</td><td class="l title" title="${esc(r.title)}">${esc(r.title)}</td><td class="l muted">${esc(r.brand)}</td>${ytCells}${igCells}${ttCells}<td class="all0" title="Total watch time, all platforms">${fmtDur(allWatch(r))}</td></tr>`;
+  }).join("") : `<tr><td class="l muted" colspan="19">No videos match.</td></tr>`;
 }
 
 function visibleRows() {
@@ -262,13 +276,15 @@ function exportCsv() {
   const head = ["date", "title", "account", "post_file",
     "youtube_status", "youtube_views", "youtube_likes", "youtube_comments", "youtube_avg_watch_sec", "youtube_watch_pct", "youtube_url",
     "instagram_status", "instagram_views", "instagram_reach", "instagram_likes", "instagram_comments", "instagram_saves", "instagram_shares", "instagram_avg_watch_sec", "instagram_watch_pct", "instagram_url",
-    "tiktok_account", "tiktok_views", "tiktok_reach", "tiktok_likes", "tiktok_comments", "tiktok_shares", "tiktok_avg_watch_sec", "tiktok_watch_pct"];
+    "tiktok_account", "tiktok_views", "tiktok_reach", "tiktok_likes", "tiktok_comments", "tiktok_shares", "tiktok_avg_watch_sec", "tiktok_watch_pct",
+    "youtube_total_watch_min", "instagram_total_watch_min", "tiktok_total_watch_min", "all_total_watch_min"];
   const rows = visibleRows().map((r) => {
     const y = r.youtube || {}, i = r.instagram || {}, t = r.tiktok || {};
     return [r.date || "", r.title, r.brand, r.file,
       r.youtube ? y.state || "" : "", y.views, y.likes, y.comments, y.avgWatch, rnd(y.watchPct), y.url,
       r.instagram ? i.state || "" : "", i.views, i.reach, i.likes, i.comments, i.saved, i.shares, i.avgWatch, rnd(i.watchPct), i.url,
-      t.account, t.views, t.reach, t.likes, t.comments, t.shares, t.avgWatch, rnd(t.watchPct)];
+      t.account, t.views, t.reach, t.likes, t.comments, t.shares, t.avgWatch, rnd(t.watchPct),
+      ...[r.youtube, r.instagram, r.tiktok].map((p) => rnd(totalWatch(p) == null ? null : totalWatch(p) / 60)), rnd(allWatch(r) == null ? null : allWatch(r) / 60)];
   });
   const q = (v) => {
     const t = v == null ? "" : String(v);
