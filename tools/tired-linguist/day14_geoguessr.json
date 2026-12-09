@@ -1,0 +1,417 @@
+{
+ "raw": "/home/claude/d14geo/raw.mp4",
+ "day": 14,
+ "label": "day 14 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "falling over",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "you won't believe where I went."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 138.5,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   500
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d14geo/g138.png",
+  "crops": [
+   [
+    330,
+    1330,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 14 · geoguessr",
+  "words": [
+   "read the sign.",
+   "which country?"
+  ],
+  "words_y": 1180,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "falling over",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "what gave it away for you?",
+ "pieces": [
+  {
+   "s": 6,
+   "e": 19,
+   "dur": 2.4,
+   "cap": "round 1: a road, stalls,|an airtel payments bank.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 19,
+   "e": 41,
+   "dur": 2.6,
+   "cap": "a shop sign in bengali.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     300,
+     1690
+    ]
+   ]
+  },
+  {
+   "s": 41,
+   "e": 50.5,
+   "dur": 1.8,
+   "cap": "I pinned north india.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 50.5,
+   "e": 54,
+   "dur": 2.4,
+   "cap": "east india. 2,141.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 55,
+   "e": 84,
+   "dur": 2.4,
+   "cap": "round 2: stop signs,|white walls, villas.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 84,
+   "e": 90.5,
+   "dur": 1.6,
+   "cap": "I pinned france.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 90.5,
+   "e": 94,
+   "dur": 2.2,
+   "cap": "italy. 2,955.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 94,
+   "e": 136.5,
+   "dur": 2.6,
+   "cap": "round 3: flats, parked cars,|a blue water truck.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 136.5,
+   "e": 141,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|a sign in cyrillic.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     300,
+     1690
+    ]
+   ]
+  },
+  {
+   "s": 141,
+   "e": 145.5,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 145.5,
+   "e": 149,
+   "dur": 2.8,
+   "cap": "I pinned central asia.|mongolia. 1,187.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 180,
+   "dur": 2.4,
+   "cap": "round 4: a highway, hills,|nothing to read.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 184,
+   "e": 235.5,
+   "dur": 2.4,
+   "cap": "a minute more of road.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 235.5,
+   "e": 246,
+   "dur": 1.8,
+   "cap": "I pinned the united states.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 246,
+   "e": 249,
+   "dur": 2.8,
+   "cap": "lesotho. 0 points.|yesterday: south africa, same pin.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 251,
+   "e": 284,
+   "dur": 2.6,
+   "cap": "round 5: a winter location.|a postkutsche. a müller.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 284,
+   "e": 295,
+   "dur": 1.8,
+   "cap": "I pinned south germany.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 295,
+   "e": 300.5,
+   "dur": 2.4,
+   "cap": "germany. 4,135.|the best round.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 301,
+   "e": 306,
+   "dur": 3.2,
+   "cap": "10,418. better than yesterday.|still, a couple of howlers.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "delgüür: 'shop'.",
+    "the double ü: mongolian."
+   ],
+   "small": [
+    "дэлгүүр. long vowels are written twice."
+   ]
+  }
+ ]
+}
