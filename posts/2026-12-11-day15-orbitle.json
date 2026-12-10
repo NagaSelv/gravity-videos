@@ -1,26 +1,38 @@
 {
- "video": "tired-linguist/day15_orbitle.mp4",
- "thumbnail": "tired-linguist/day15_orbitle_thumb.png",
- "publishAt": "2026-12-11T08:15:00+08:00",
- "youtube": {
-  "channel": "@thetiredlinguist",
-  "title": "F I T ? ? ?: what's the six-letter word? · Day 15 · Orbitle",
-  "description": "Orbitle daily word puzzle: F I T and three blanks, with two letters still in orbit. What's the six-letter word? Comment your guess.\n\nPlay Orbitle inside Gravity! The Word Game, free on Google Play: https://play.google.com/store/apps/details?id=com.norahlyn.gravity&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dtiredlinguist%26utm_content%3Dday15\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: new cosmetics, and back to a two-guess solve.\n\n#Shorts #orbitle #gravity #wordgame #wordpuzzle #dailypuzzle #puzzlegame #androidgames",
-  "tags": [
-   "the tired linguist",
-   "orbitle",
-   "gravity word game",
-   "daily word puzzle",
-   "linguistics"
-  ],
-  "categoryId": "20",
-  "madeForKids": false,
-  "privacy": "public"
- },
- "instagram": {
-  "account": "@thetiredlinguist",
-  "shareToFeed": true,
-  "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_orbitle_thumb.png",
-  "caption": "F I T ? ? ?: what's the six-letter word?\nDay 15 · Orbitle\n\nOrbitle daily word puzzle: F I T and three blanks, with two letters still in orbit. What's the six-letter word? Comment your guess.\n\nI made this game. Orbitle is inside Gravity! The Word Game, free on Google Play.\n\n#orbitle #gravity #wordgame #wordpuzzle #dailypuzzle #puzzlegame #androidgames #linguistics #morphology #thetiredlinguist"
- }
+  "video": "tired-linguist/day15_orbitle.mp4",
+  "thumbnail": "tired-linguist/day15_orbitle_thumb.png",
+  "publishAt": "2026-12-11T08:15:00+08:00",
+  "youtube": {
+    "channel": "@thetiredlinguist",
+    "title": "F I T ? ? ?: what's the six-letter word? · Day 15 · Orbitle",
+    "description": "Orbitle daily word puzzle: F I T and three blanks, with two letters still in orbit. What's the six-letter word? Comment your guess.\n\nPlay Orbitle inside Gravity! The Word Game, free on Google Play: https://play.google.com/store/apps/details?id=com.norahlyn.gravity&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dtiredlinguist%26utm_content%3Dday15\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: new cosmetics, and back to a two-guess solve.\n\n#Shorts #orbitle #gravity #wordgame #wordpuzzle #dailypuzzle #puzzlegame #androidgames",
+    "tags": [
+      "the tired linguist",
+      "orbitle",
+      "gravity word game",
+      "daily word puzzle",
+      "linguistics"
+    ],
+    "categoryId": "20",
+    "madeForKids": false,
+    "privacy": "public"
+  },
+  "instagram": {
+    "account": "@thetiredlinguist",
+    "shareToFeed": true,
+    "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_orbitle_thumb.png",
+    "caption": "F I T ? ? ?: what's the six-letter word?\nDay 15 · Orbitle\n\nOrbitle daily word puzzle: F I T and three blanks, with two letters still in orbit. What's the six-letter word? Comment your guess.\n\nI made this game. Orbitle is inside Gravity! The Word Game, free on Google Play.\n\n#orbitle #gravity #wordgame #wordpuzzle #dailypuzzle #puzzlegame #androidgames #linguistics #morphology #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "F79B3OE5FHs",
+      "url": "https://youtube.com/shorts/F79B3OE5FHs",
+      "publishAt": "2026-12-11T00:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-10T05:45:25.254Z",
+      "thumbnail": "set"
+    }
+  }
 }
