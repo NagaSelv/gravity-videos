@@ -1,6 +1,6 @@
 // GET /api/stats → per-video numbers (cached 30 min; ?refresh=1 forces a fresh fetch).
 // GET /api/stats/history → the daily snapshots, for the growth chart.
-import { json, requireOwnerOrKey } from "../lib/session.mjs";
+import { json, isAuthed, hasApiKey, hasStatsKey } from "../lib/session.mjs";
 import { buildStats, cache, saveSnapshot, historyStore } from "../lib/stats-core.mjs";
 
 const CACHE_MS = 30 * 60 * 1000;
@@ -14,8 +14,8 @@ async function history() {
 }
 
 export default async (req) => {
-  const denied = requireOwnerOrKey(req); // the daily stats report (nst-stats Action) uses the API key
-  if (denied) return denied;
+  // Owner (logged in), the poster API key, or the read-only stats key used by the daily report (nst-stats).
+  if (!(isAuthed(req) || hasApiKey(req) || hasStatsKey(req))) return json({ error: "unauthorised" }, 401);
   const url = new URL(req.url);
   if (url.pathname === "/api/stats/history") return history();
   const refresh = url.searchParams.get("refresh") === "1";

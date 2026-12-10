@@ -95,6 +95,14 @@ export function hasApiKey(req) {
   return safeEqual(auth.slice(7), key);
 }
 
+/** True when the request carries the read-only stats key (the daily stats report in nst-stats). */
+export function hasStatsKey(req) {
+  const key = process.env.STATS_API_KEY;
+  const auth = req.headers.get("authorization") || "";
+  if (!key || !auth.startsWith("Bearer ")) return false;
+  return safeEqual(auth.slice(7), key);
+}
+
 export function requireOwnerOrKey(req) {
   return isAuthed(req) || hasApiKey(req) ? null : json({ error: "unauthorised" }, 401);
 }
