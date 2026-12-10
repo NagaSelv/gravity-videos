@@ -1,0 +1,338 @@
+{
+ "raw": "/home/claude/d15g/raw.mp4",
+ "day": 15,
+ "label": "day 15 · gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning · score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the two words. answer coming up.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 28.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d15g/k28.png",
+  "crops": [
+   [
+    120,
+    780,
+    120
+   ],
+   [
+    1830,
+    2240,
+    1195
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 15 · gravity",
+  "words": [
+   "2 words.",
+   "180 points."
+  ],
+  "words_y": 800,
+  "words_size": 118,
+  "highlight": [
+   [
+    18,
+    412,
+    690,
+    462
+   ]
+  ],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 360,
+  "mascot_xy": [
+   690,
+   790
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "another four-figure day.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 3.2,
+   "dur": 2.0,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 3.2,
+   "e": 7.5,
+   "dur": 2.8,
+   "cap": "block two: best 3 words, 360.|cad, ado. 120.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 7.5,
+   "e": 13.5,
+   "dur": 2.2,
+   "cap": "block three: hot. 30.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 13.5,
+   "e": 24.0,
+   "dur": 2.8,
+   "cap": "block four: best 2 words, 180.|sixteen seconds turning it.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 24.0,
+   "e": 27.0,
+   "dur": 2.2,
+   "cap": "this is where I ask you.|two words. one drop.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 27.0,
+   "e": 28.6,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 28.6,
+   "e": 32.0,
+   "dur": 2.8,
+   "cap": "tiny, tin. 180.|best possible drop.",
+   "reacts": [
+    [
+     0.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 32.0,
+   "e": 35.0,
+   "dur": 3.0,
+   "cap": "streak bonus. +300.|the whole board clears.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 35.0,
+   "e": 41.0,
+   "dur": 1.8,
+   "cap": "block five: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 41.0,
+   "e": 46.0,
+   "dur": 2.6,
+   "cap": "block six: meh, nag. 120.|best possible. four seconds.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 46.0,
+   "e": 51.5,
+   "dur": 2.0,
+   "cap": "block seven: pet. 30.|best possible.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 51.5,
+   "e": 56.0,
+   "dur": 2.4,
+   "cap": "block eight: rut. 30.|one more for the bonus.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 56.0,
+   "e": 70.8,
+   "dur": 2.8,
+   "cap": "block nine: best 2 words, 120.|fifteen seconds of turning.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 70.8,
+   "e": 73.5,
+   "dur": 2.6,
+   "cap": "toy. 30. the best was 120.|but it kept the streak.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.5,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 73.5,
+   "e": 76.5,
+   "dur": 3.0,
+   "cap": "streak bonus again. +300.|board clear number two.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 76.5,
+   "e": 79.8,
+   "dur": 1.8,
+   "cap": "block ten: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 80.0,
+   "e": 81.8,
+   "dur": 3.0,
+   "cap": "1,140. try 1 of 3.|another 1,000-point day.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "ado: once 'at do'.",
+    "'to do', up north."
+   ],
+   "small": [
+    "at did to's job there, as in old norse."
+   ]
+  }
+ ]
+}
