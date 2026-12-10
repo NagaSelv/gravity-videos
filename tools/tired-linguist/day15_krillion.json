@@ -1,0 +1,398 @@
+{
+ "raw": "/home/claude/d15k/raw.mp4",
+ "day": 15,
+ "label": "day 15 · krillion dive #148",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   2170
+  ]
+ ],
+ "scale": 0.726,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #148",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1420,
+  "sub": [
+   "rarer answers sink deeper. 25 seconds."
+  ],
+  "ask": "name a rare one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 64.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d15k/k64.png",
+  "crops": [
+   [
+    255,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 15 · krillion",
+  "words": [
+   "east asian food.",
+   "go rare."
+  ],
+  "words_y": 380,
+  "words_size": 84,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 240,
+  "mascot_xy": [
+   810,
+   1650
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "what would you have dived with?",
+ "pieces": [
+  {
+   "s": 1.0,
+   "e": 3.4,
+   "dur": 1.6,
+   "cap": "dive #148. prompt 1:|a fizzy drink.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 7.0,
+   "e": 11.6,
+   "dur": 1.8,
+   "cap": "kombucha.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 11.6,
+   "e": 15.6,
+   "dur": 2.0,
+   "cap": "schooler. 30.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 16.5,
+   "e": 24.5,
+   "dur": 1.8,
+   "cap": "prompt 2: a city|that ends in o.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 24.5,
+   "e": 31.5,
+   "dur": 2.4,
+   "cap": "typed lesotho.|a country. deleted.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 31.5,
+   "e": 41.5,
+   "dur": 2.2,
+   "cap": "eight seconds of nothing.|monaco, with 5 left.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 41.5,
+   "e": 46.5,
+   "dur": 2.0,
+   "cap": "schooler. 30.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 46.5,
+   "e": 52.5,
+   "dur": 1.6,
+   "cap": "prompt 3: an electronic|device you wear.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 52.5,
+   "e": 58.0,
+   "dur": 1.6,
+   "cap": "pacemaker.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 58.0,
+   "e": 62.5,
+   "dur": 2.0,
+   "cap": "rare. 60.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 62.5,
+   "e": 66.0,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|east asian food or drink.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 66.0,
+   "e": 78.3,
+   "dur": 2.4,
+   "cap": "fifteen seconds of nothing.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 78.3,
+   "e": 79.9,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 79.9,
+   "e": 84.5,
+   "dur": 2.0,
+   "cap": "sashimi, 7 seconds left.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 84.5,
+   "e": 89.5,
+   "dur": 2.4,
+   "cap": "schooler. 30.|just glad it landed.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 89.5,
+   "e": 101.5,
+   "dur": 2.2,
+   "cap": "prompt 5: rub or wipe|your body clean with it.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 101.5,
+   "e": 105.6,
+   "dur": 1.8,
+   "cap": "typed leaf. sent leaves.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 105.6,
+   "e": 111.0,
+   "dur": 2.0,
+   "cap": "rare. 60.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 111.0,
+   "e": 123.0,
+   "dur": 2.0,
+   "cap": "prompt 6: a field of science.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 123.0,
+   "e": 128.5,
+   "dur": 1.6,
+   "cap": "string theory.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 128.5,
+   "e": 133.5,
+   "dur": 2.0,
+   "cap": "rare. 60. third rare.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 133.5,
+   "e": 152.0,
+   "dur": 2.4,
+   "cap": "prompt 7: a game, no equipment.|sixteen seconds of nothing.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 152.0,
+   "e": 159.0,
+   "dur": 2.4,
+   "cap": "tag. plankton. 10.|'the answer everyone blurts out.'",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 159.2,
+   "e": 164.0,
+   "dur": 3.0,
+   "cap": "280. better than 32%.|three rares, one plankton.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "lesotho ends in o.",
+    "you say le-soo-too."
+   ],
+   "small": [
+    "in sesotho, o says oo; th is a puffed t."
+   ]
+  }
+ ]
+}
