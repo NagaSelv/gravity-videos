@@ -1,26 +1,38 @@
 {
- "video": "tired-linguist/day15_krillion.mp4",
- "thumbnail": "tired-linguist/day15_krillion_thumb.png",
- "publishAt": "2026-12-11T20:15:00+08:00",
- "youtube": {
-  "channel": "@thetiredlinguist",
-  "title": "An East Asian food or drink: name a rare one · Day 15 · Krillion",
-  "description": "Krillion daily trivia: name an East Asian food or drink, and rarer answers sink deeper. I blanked for 15 seconds. Comment a rare one.\n\nI also make a daily word puzzle: https://liminawordgame.com/?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day15-krillion\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: 280, better than 32% of players, three rares and one plankton.\n\n#Shorts #krillion #trivia #wordgame #dailypuzzle #puzzlegame",
-  "tags": [
-   "the tired linguist",
-   "krillion",
-   "daily trivia",
-   "word game",
-   "linguistics"
-  ],
-  "categoryId": "20",
-  "madeForKids": false,
-  "privacy": "public"
- },
- "instagram": {
-  "account": "@thetiredlinguist",
-  "shareToFeed": true,
-  "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_krillion_thumb.png",
-  "caption": "East Asian food or drink. Name a rare one.\nDay 15 · Krillion dive 148\n\nKrillion daily trivia: name an East Asian food or drink, and rarer answers sink deeper. I blanked for 15 seconds. Comment a rare one. 280, better than 32% of players.\n\nI also make a daily word puzzle: liminawordgame.com\n\n#krillion #trivia #wordgame #dailypuzzle #puzzlegame #linguistics #writingsystems #thetiredlinguist"
- }
+  "video": "tired-linguist/day15_krillion.mp4",
+  "thumbnail": "tired-linguist/day15_krillion_thumb.png",
+  "publishAt": "2026-12-11T20:15:00+08:00",
+  "youtube": {
+    "channel": "@thetiredlinguist",
+    "title": "An East Asian food or drink: name a rare one · Day 15 · Krillion",
+    "description": "Krillion daily trivia: name an East Asian food or drink, and rarer answers sink deeper. I blanked for 15 seconds. Comment a rare one.\n\nI also make a daily word puzzle: https://liminawordgame.com/?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day15-krillion\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: 280, better than 32% of players, three rares and one plankton.\n\n#Shorts #krillion #trivia #wordgame #dailypuzzle #puzzlegame",
+    "tags": [
+      "the tired linguist",
+      "krillion",
+      "daily trivia",
+      "word game",
+      "linguistics"
+    ],
+    "categoryId": "20",
+    "madeForKids": false,
+    "privacy": "public"
+  },
+  "instagram": {
+    "account": "@thetiredlinguist",
+    "shareToFeed": true,
+    "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_krillion_thumb.png",
+    "caption": "East Asian food or drink. Name a rare one.\nDay 15 · Krillion dive 148\n\nKrillion daily trivia: name an East Asian food or drink, and rarer answers sink deeper. I blanked for 15 seconds. Comment a rare one. 280, better than 32% of players.\n\nI also make a daily word puzzle: liminawordgame.com\n\n#krillion #trivia #wordgame #dailypuzzle #puzzlegame #linguistics #writingsystems #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "1fS-u8jq1Sw",
+      "url": "https://youtube.com/shorts/1fS-u8jq1Sw",
+      "publishAt": "2026-12-11T12:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-10T08:20:39.152Z",
+      "thumbnail": "set"
+    }
+  }
 }
