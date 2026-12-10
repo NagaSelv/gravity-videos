@@ -1,0 +1,810 @@
+1
+00:00:00,170 --> 00:00:03,667
+There are around seven thousand
+languages in the world.
+
+2
+00:00:03,687 --> 00:00:05,449
+Most of them have never met.
+
+3
+00:00:05,469 --> 00:00:10,443
+Their speakers have never traded,
+never married, never shared a border.
+
+4
+00:00:10,963 --> 00:00:15,511
+And yet, if you walked into almost
+any of them and said "mama," there's a
+
+5
+00:00:15,531 --> 00:00:17,866
+good chance someone would look up.
+
+6
+00:00:18,386 --> 00:00:20,387
+That shouldn't happen.
+
+7
+00:00:20,407 --> 00:00:22,877
+Words are supposed to be arbitrary.
+
+8
+00:00:22,997 --> 00:00:26,950
+There's nothing about a dog that
+makes it a "dog" rather than a chien,
+
+9
+00:00:26,970 --> 00:00:28,740
+an inu or a perro.
+
+10
+00:00:28,860 --> 00:00:32,863
+So when unrelated languages
+land on the same word,
+
+11
+00:00:32,883 --> 00:00:34,853
+something interesting is going on.
+
+12
+00:00:35,873 --> 00:00:38,740
+Today we're going to look at
+the words that languages share —
+
+13
+00:00:38,760 --> 00:00:42,190
+and the four very different
+reasons they end up sharing them.
+
+14
+00:00:42,310 --> 00:00:44,760
+One of those reasons is babies.
+
+15
+00:00:44,880 --> 00:00:46,910
+One is confusion.
+
+16
+00:00:46,930 --> 00:00:48,350
+One is trade.
+
+17
+00:00:48,453 --> 00:00:51,643
+And one is pure, ridiculous luck.
+
+18
+00:00:52,220 --> 00:00:55,446
+Like the Australian language
+where the word for dog is...
+
+19
+00:00:55,566 --> 00:00:56,566
+dog.
+
+20
+00:00:59,936 --> 00:01:05,854
+In 1959 the anthropologist George
+Murdock went looking for patterns in the
+
+21
+00:01:05,874 --> 00:01:10,984
+words for "mother" and "father" across
+hundreds of the world's cultures.
+
+22
+00:01:11,004 --> 00:01:13,734
+What he found was striking.
+
+23
+00:01:13,854 --> 00:01:19,082
+Over and over, the words
+used sounds like m, n, p, b,
+
+24
+00:01:19,102 --> 00:01:22,472
+t and d, wrapped around an open "ah."
+
+25
+00:01:22,992 --> 00:01:26,832
+A year later, the linguist Roman
+Jakobson offered an explanation,
+
+26
+00:01:26,852 --> 00:01:28,952
+and it starts with babies.
+
+27
+00:01:28,972 --> 00:01:33,162
+The easiest sounds for a baby to
+make are the ones at the front of the
+
+28
+00:01:33,182 --> 00:01:34,252
+mouth.
+
+29
+00:01:34,272 --> 00:01:37,799
+Close your lips and push air
+through your nose: that's m.
+
+30
+00:01:37,819 --> 00:01:41,745
+Close your lips and pop
+them open: that's p or b.
+
+31
+00:01:41,865 --> 00:01:47,074
+Add the most relaxed vowel there is —
+"ah" — and you get ma, pa, ba.
+
+32
+00:01:47,094 --> 00:01:51,656
+Babies repeat syllables,
+so you get mama, papa, baba.
+
+33
+00:01:52,176 --> 00:01:54,466
+Jakobson added a lovely detail.
+
+34
+00:01:54,486 --> 00:01:57,526
+A feeding baby,
+lips pressed to breast or bottle,
+
+35
+00:01:57,546 --> 00:01:59,966
+can only make a soft
+murmur through the nose.
+
+36
+00:01:59,986 --> 00:02:04,596
+He suggested that nasal mmm
+gets tied to food and comfort —
+
+37
+00:02:04,616 --> 00:02:06,526
+and to the person providing them.
+
+38
+00:02:07,046 --> 00:02:07,801
+Here's the twist.
+
+39
+00:02:07,821 --> 00:02:10,425
+Babies aren't naming their parents.
+
+40
+00:02:10,445 --> 00:02:13,685
+Parents are deciding what babies meant.
+
+41
+00:02:13,705 --> 00:02:15,776
+Across languages and generations,
+
+42
+00:02:15,796 --> 00:02:19,719
+adults keep hearing "mama"
+and "papa" and say: that's me.
+
+43
+00:02:19,739 --> 00:02:23,819
+The words aren't inherited from
+some ancient mother tongue.
+
+44
+00:02:23,839 --> 00:02:26,297
+They're reinvented, again and again.
+
+45
+00:02:26,817 --> 00:02:30,477
+Which is why it doesn't always line
+up the way English speakers expect.
+
+46
+00:02:30,497 --> 00:02:33,433
+In Georgian, mama means father.
+
+47
+00:02:33,453 --> 00:02:35,683
+Same sounds, different parent.
+
+48
+00:02:35,703 --> 00:02:39,043
+The babies just babble; the adults decide.
+
+49
+00:02:40,763 --> 00:02:44,432
+Here's a word you probably
+don't think of as a word: huh?
+
+50
+00:02:44,952 --> 00:02:50,310
+In 2013, a team at the Max Planck
+Institute for Psycholinguistics —
+
+51
+00:02:50,330 --> 00:02:54,132
+Mark Dingemanse, Francisco
+Torreira and Nick Enfield —
+
+52
+00:02:54,152 --> 00:02:58,055
+recorded real, everyday conversations
+in ten languages from five
+
+53
+00:02:58,075 --> 00:02:59,300
+continents.
+
+54
+00:02:59,420 --> 00:03:02,028
+They were looking at a moment
+that happens to everyone:
+
+55
+00:03:02,048 --> 00:03:04,048
+you didn't quite catch what someone said,
+
+56
+00:03:04,068 --> 00:03:05,878
+and you need them to say it again.
+
+57
+00:03:06,398 --> 00:03:09,985
+In every one of those languages,
+people reached for the same thing:
+
+58
+00:03:10,005 --> 00:03:14,321
+one short syllable, usually
+built on an "eh" or "ah" vowel,
+
+59
+00:03:14,341 --> 00:03:16,975
+sometimes with a breathy h in front.
+
+60
+00:03:16,995 --> 00:03:20,338
+In most of them, the pitch
+rises, like a question.
+
+61
+00:03:20,648 --> 00:03:24,140
+And when the team compiled
+published descriptions,
+
+62
+00:03:24,160 --> 00:03:29,488
+they found the same kind of word
+in 31 languages around the world —
+
+63
+00:03:29,508 --> 00:03:31,658
+all strikingly similar.
+
+64
+00:03:32,176 --> 00:03:34,026
+Now, is that just a grunt?
+
+65
+00:03:34,046 --> 00:03:36,543
+The researchers argue no.
+
+66
+00:03:36,563 --> 00:03:40,789
+It differs in small, learnable
+ways from one language to the next.
+
+67
+00:03:40,809 --> 00:03:42,472
+English huh?
+
+68
+00:03:42,492 --> 00:03:44,916
+is not quite Dutch hɜ?,
+
+69
+00:03:44,936 --> 00:03:47,856
+and children have to learn which
+version their language uses.
+
+70
+00:03:47,876 --> 00:03:49,816
+That makes it a word.
+
+71
+00:03:50,336 --> 00:03:52,799
+So why is it so similar everywhere?
+
+72
+00:03:52,919 --> 00:03:54,959
+Not because it's built into our brains,
+
+73
+00:03:54,979 --> 00:03:57,319
+but because the job is
+the same everywhere.
+
+74
+00:03:57,339 --> 00:03:59,409
+When you've just lost the thread,
+
+75
+00:03:59,429 --> 00:04:02,969
+you need something you can say
+instantly, with almost no effort.
+
+76
+00:04:02,989 --> 00:04:04,389
+Huh?
+
+77
+00:04:04,409 --> 00:04:08,153
+sits about as close as speech gets
+to the mouth's resting position —
+
+78
+00:04:08,173 --> 00:04:10,363
+and it still sounds like a question.
+
+79
+00:04:10,483 --> 00:04:12,638
+There aren't many ways
+to solve that problem.
+
+80
+00:04:12,658 --> 00:04:15,693
+Languages keep converging on the best one,
+
+81
+00:04:15,713 --> 00:04:19,983
+the way sharks and dolphins ended
+up with the same shape for swimming.
+
+82
+00:04:21,703 --> 00:04:23,035
+Quick test.
+
+83
+00:04:23,055 --> 00:04:27,485
+One of these shapes is called
+bouba and the other is kiki.
+
+84
+00:04:27,505 --> 00:04:28,755
+Which is which?
+
+85
+00:04:29,275 --> 00:04:32,422
+If you said the round one is bouba,
+you're in good company.
+
+86
+00:04:32,442 --> 00:04:37,022
+The psychologist Wolfgang Köhler
+ran an early version of this test in
+
+87
+00:04:37,092 --> 00:04:38,262
+1929.
+
+88
+00:04:38,382 --> 00:04:40,615
+It's been repeated in
+many languages since,
+
+89
+00:04:40,635 --> 00:04:43,065
+and most people make the same match.
+
+90
+00:04:43,085 --> 00:04:45,789
+Some sounds just feel round, or sharp.
+
+91
+00:04:45,809 --> 00:04:50,109
+For a long time, linguists
+treated that as a fun party trick.
+
+92
+00:04:50,229 --> 00:04:53,999
+The official line, going back over
+a century to Ferdinand de Saussure,
+
+93
+00:04:54,019 --> 00:04:58,229
+was that the link between a word's
+sound and its meaning is arbitrary.
+
+94
+00:04:58,749 --> 00:05:03,411
+Then in 2016, Damián Blasi and
+colleagues tested that at scale.
+
+95
+00:05:03,431 --> 00:05:07,125
+They took basic word lists
+from over 4,000 languages —
+
+96
+00:05:07,145 --> 00:05:09,691
+nearly two-thirds of all
+the languages on Earth —
+
+97
+00:05:09,711 --> 00:05:13,304
+and checked whether particular sounds
+turn up in particular words more
+
+98
+00:05:13,324 --> 00:05:15,121
+often than chance would predict.
+
+99
+00:05:15,641 --> 00:05:16,546
+They do.
+
+100
+00:05:16,566 --> 00:05:20,200
+Words for nose tend to contain an n.
+
+101
+00:05:20,320 --> 00:05:22,417
+Words for tongue tend to have an l.
+
+102
+00:05:22,437 --> 00:05:27,457
+The word for small leans towards
+an "ee" sound, like in teeny.
+
+103
+00:05:27,477 --> 00:05:29,565
+Full likes a p or a b.
+
+104
+00:05:29,585 --> 00:05:34,551
+And, oddly, bone, knee and
+horn tend to contain a k.
+
+105
+00:05:34,571 --> 00:05:38,609
+This isn't every language —
+English tongue has no l —
+
+106
+00:05:38,629 --> 00:05:41,299
+but the pattern is far
+stronger than coincidence.
+
+107
+00:05:41,319 --> 00:05:45,076
+And it shows up in language families
+that have never been in contact,
+
+108
+00:05:45,096 --> 00:05:48,759
+which suggests people keep arriving
+at these pairings independently.
+
+109
+00:05:49,165 --> 00:05:51,479
+Arbitrary, it turns out,
+was an overstatement.
+
+110
+00:05:53,199 --> 00:05:57,979
+So far, every shared word has
+been reinvented independently.
+
+111
+00:05:57,999 --> 00:06:03,277
+But the most common way languages
+end up sharing words is much simpler:
+
+112
+00:06:03,297 --> 00:06:06,365
+they borrow them,
+along with the thing they name.
+
+113
+00:06:06,385 --> 00:06:08,003
+Take tea.
+
+114
+00:06:08,023 --> 00:06:13,285
+The linguist Östen Dahl mapped
+the word for "tea" in 230
+
+115
+00:06:13,305 --> 00:06:14,125
+languages.
+
+116
+00:06:14,145 --> 00:06:18,591
+Most of them — 194 — trace back to China:
+
+117
+00:06:18,611 --> 00:06:23,391
+110 to a form like cha,
+and 84 to a form like te.
+
+118
+00:06:23,411 --> 00:06:26,751
+The other 36 use something else entirely.
+
+119
+00:06:27,271 --> 00:06:29,636
+Two forms, one origin.
+
+120
+00:06:29,656 --> 00:06:30,656
+How?
+
+121
+00:06:30,879 --> 00:06:34,279
+The character 茶 is written
+the same across Chinese,
+
+122
+00:06:34,299 --> 00:06:35,786
+but it's pronounced differently.
+
+123
+00:06:35,806 --> 00:06:38,609
+In Mandarin and Cantonese, it's chá.
+
+124
+00:06:38,629 --> 00:06:42,685
+In Min Nan, spoken on the
+coast of Fujian, it's te.
+
+125
+00:06:42,705 --> 00:06:47,095
+The cha form travelled overland,
+along the Silk Road,
+
+126
+00:06:47,115 --> 00:06:50,908
+picking up an ending on the way:
+Persian chay, Russian chay,
+
+127
+00:06:50,928 --> 00:06:54,845
+Hindi chai, Arabic shay,
+even Swahili chai.
+
+128
+00:06:55,365 --> 00:06:58,135
+The te form went by sea.
+
+129
+00:06:58,155 --> 00:07:01,722
+Dutch traders bought tea through
+ports where Min Nan was spoken,
+
+130
+00:07:01,742 --> 00:07:06,647
+and brought both leaf and word to
+Europe: French thé, German Tee,
+
+131
+00:07:06,667 --> 00:07:08,912
+Spanish té — and English tea.
+
+132
+00:07:09,432 --> 00:07:12,117
+The lovely exception proves the rule.
+
+133
+00:07:12,137 --> 00:07:16,366
+Portugal also went by sea —
+but through Macau, where people said chá.
+
+134
+00:07:16,386 --> 00:07:19,620
+So Portuguese says chá to this day.
+
+135
+00:07:19,740 --> 00:07:22,226
+It was never really land versus sea.
+
+136
+00:07:22,246 --> 00:07:25,080
+It was which port you sailed from.
+
+137
+00:07:26,800 --> 00:07:29,454
+And then there's the fourth reason.
+
+138
+00:07:29,474 --> 00:07:32,424
+Sometimes it's just luck.
+
+139
+00:07:33,374 --> 00:07:39,325
+In 1963, a young linguist named
+Robert Dixon went searching in north
+
+140
+00:07:39,345 --> 00:07:42,914
+Queensland, Australia, for the
+last speakers of a language called
+
+141
+00:07:42,934 --> 00:07:44,024
+Mbabaram.
+
+142
+00:07:44,144 --> 00:07:47,807
+He found one: a man named Albert Bennett.
+
+143
+00:07:47,927 --> 00:07:51,207
+And almost the first thing
+Bennett said to him was:
+
+144
+00:07:51,227 --> 00:07:53,117
+"You know what we call 'dog'?
+
+145
+00:07:53,414 --> 00:07:54,797
+We call it dog."
+
+146
+00:07:56,160 --> 00:07:57,780
+Dixon's heart sank.
+
+147
+00:07:57,800 --> 00:08:01,786
+He assumed decades of speaking English
+had blurred Bennett's memory of the
+
+148
+00:08:01,806 --> 00:08:02,806
+language.
+
+149
+00:08:03,249 --> 00:08:04,874
+But Bennett was right.
+
+150
+00:08:05,431 --> 00:08:09,751
+Later, Dixon's colleague Ken Hale
+worked out where the word came from.
+
+151
+00:08:09,771 --> 00:08:14,177
+In neighbouring languages,
+the word for dog is gudaga.
+
+152
+00:08:14,297 --> 00:08:16,734
+It's still used in Yidiny today.
+
+153
+00:08:16,854 --> 00:08:21,018
+Mbabaram had worn its words down
+through regular sound changes.
+
+154
+00:08:21,038 --> 00:08:25,460
+What seems to have happened is
+this: certain vowels shifted,
+
+155
+00:08:25,480 --> 00:08:28,360
+and sounds dropped away
+from the edges of words.
+
+156
+00:08:28,380 --> 00:08:32,550
+Run gudaga through those
+changes, and out comes...
+
+157
+00:08:32,570 --> 00:08:33,570
+dog.
+
+158
+00:08:33,800 --> 00:08:35,007
+No borrowing.
+
+159
+00:08:35,027 --> 00:08:37,291
+No shared ancestor with English.
+
+160
+00:08:37,311 --> 00:08:41,445
+Just two completely separate histories
+that happened to land on the same
+
+161
+00:08:41,465 --> 00:08:43,352
+three sounds for the same animal.
+
+162
+00:08:43,372 --> 00:08:47,028
+Dixon called it a
+one-in-a-million coincidence.
+
+163
+00:08:47,048 --> 00:08:49,988
+And it's a useful warning.
+
+164
+00:08:50,108 --> 00:08:53,864
+When two words look alike,
+it's tempting to assume they're related.
+
+165
+00:08:53,884 --> 00:08:58,298
+Linguists only trust a connection
+when it shows up as a pattern across
+
+166
+00:08:58,318 --> 00:09:02,184
+many words — never from one lucky match.
+
+167
+00:09:02,876 --> 00:09:06,664
+So that's four ways the world's
+languages end up sharing words.
+
+168
+00:09:07,184 --> 00:09:11,108
+Mama and papa: because every
+baby has the same mouth,
+
+169
+00:09:11,128 --> 00:09:13,258
+and every parent wants to be named.
+
+170
+00:09:13,778 --> 00:09:17,418
+Huh?: because every conversation
+has the same problem,
+
+171
+00:09:17,438 --> 00:09:19,508
+and there's only one good solution.
+
+172
+00:09:20,028 --> 00:09:23,948
+Tea: because words ride along
+with the things people trade.
+
+173
+00:09:24,468 --> 00:09:28,818
+And dog: because sometimes,
+across seven thousand languages,
+
+174
+00:09:28,838 --> 00:09:31,148
+the dice land the same way twice.
+
+175
+00:09:31,668 --> 00:09:35,411
+The next time a word in another
+language sounds oddly familiar,
+
+176
+00:09:35,431 --> 00:09:37,638
+it's worth asking which of these it is.
+
+177
+00:09:37,658 --> 00:09:42,078
+The answer is almost always a
+better story than the coincidence.
+
+178
+00:09:42,598 --> 00:09:46,557
+If there's a word you've always suspected
+is secretly the same everywhere,
+
+179
+00:09:46,577 --> 00:09:49,755
+tell me in the comments —
+it might be the next video.
+
