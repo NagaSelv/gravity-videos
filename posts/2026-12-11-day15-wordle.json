@@ -1,26 +1,38 @@
 {
- "video": "tired-linguist/day15_wordle.mp4",
- "thumbnail": "tired-linguist/day15_wordle_thumb.png",
- "publishAt": "2026-12-11T20:15:00+08:00",
- "youtube": {
-  "channel": "@thetiredlinguist",
-  "title": "? A ? P Y after three guesses: what's the word? · Day 15 · Wordle #2000",
-  "description": "Wordle #2000 daily word puzzle: A second, P and Y at the end, an S somewhere. What's the word? Comment your guess.\n\nI also make a daily word puzzle: https://liminawordgame.com/?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day15-wordle\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: the 2,000th Wordle, in four, and a streak of 3.\n\n#Shorts #wordle #wordle2000 #wordgame #wordpuzzle #dailypuzzle #puzzlegame",
-  "tags": [
-   "the tired linguist",
-   "wordle",
-   "wordle 2000",
-   "daily word puzzle",
-   "linguistics"
-  ],
-  "categoryId": "20",
-  "madeForKids": false,
-  "privacy": "public"
- },
- "instagram": {
-  "account": "@thetiredlinguist",
-  "shareToFeed": true,
-  "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_wordle_thumb.png",
-  "caption": "? A ? P Y. What's the word?\nDay 15 · Wordle 2000\n\nWordle #2000 daily word puzzle: A second, P and Y at the end, an S somewhere. What's the word? Comment your guess. Four guesses, streak 3.\n\nI also make a daily word puzzle: liminawordgame.com\n\n#wordle #wordle2000 #wordgame #wordpuzzle #dailypuzzle #puzzlegame #linguistics #sociolinguistics #thetiredlinguist"
- }
+  "video": "tired-linguist/day15_wordle.mp4",
+  "thumbnail": "tired-linguist/day15_wordle_thumb.png",
+  "publishAt": "2026-12-11T20:15:00+08:00",
+  "youtube": {
+    "channel": "@thetiredlinguist",
+    "title": "? A ? P Y after three guesses: what's the word? · Day 15 · Wordle #2000",
+    "description": "Wordle #2000 daily word puzzle: A second, P and Y at the end, an S somewhere. What's the word? Comment your guess.\n\nI also make a daily word puzzle: https://liminawordgame.com/?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day15-wordle\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: the 2,000th Wordle, in four, and a streak of 3.\n\n#Shorts #wordle #wordle2000 #wordgame #wordpuzzle #dailypuzzle #puzzlegame",
+    "tags": [
+      "the tired linguist",
+      "wordle",
+      "wordle 2000",
+      "daily word puzzle",
+      "linguistics"
+    ],
+    "categoryId": "20",
+    "madeForKids": false,
+    "privacy": "public"
+  },
+  "instagram": {
+    "account": "@thetiredlinguist",
+    "shareToFeed": true,
+    "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day15_wordle_thumb.png",
+    "caption": "? A ? P Y. What's the word?\nDay 15 · Wordle 2000\n\nWordle #2000 daily word puzzle: A second, P and Y at the end, an S somewhere. What's the word? Comment your guess. Four guesses, streak 3.\n\nI also make a daily word puzzle: liminawordgame.com\n\n#wordle #wordle2000 #wordgame #wordpuzzle #dailypuzzle #puzzlegame #linguistics #sociolinguistics #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "7ZsCR3xn928",
+      "url": "https://youtube.com/shorts/7ZsCR3xn928",
+      "publishAt": "2026-12-11T12:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-10T08:15:53.431Z",
+      "thumbnail": "set"
+    }
+  }
 }
