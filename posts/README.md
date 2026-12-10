@@ -20,7 +20,9 @@ which uploads the video to YouTube and schedules it. Results are written back in
 }
 ```
 
-- `video`: path in this repo (or `videoUrl`: any public https URL).
+- `video`: path in this repo (or `videoUrl`: any public https URL). For a video over GitHub's 100 MB file limit,
+  `videoParts`: a list of pieces (repo paths or https URLs, e.g. raw URLs on a temporary branch) that are joined in
+  order (`split -b 95m`). YouTube only.
 - `thumbnail` (optional): path in this repo to a .png or .jpg under 2 MB (or `thumbnailUrl`). Set as the custom
   thumbnail right after the upload. Needs the channel's intermediate features (verified phone number).
   Adding it to a post that's already uploaded sets the thumbnail on the next run. Result under `"results"`:

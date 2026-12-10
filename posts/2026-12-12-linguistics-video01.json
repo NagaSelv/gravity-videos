@@ -1,0 +1,40 @@
+{
+  "videoParts": [
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part00",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part01",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part02",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part03",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part04",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part05",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part06",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part07",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part08",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part09",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part10",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/95ce4e167110bc4aa207b8e814ed3d82bedd245e/video01-1440p.mp4.part11"
+  ],
+  "thumbnail": "linguistics/2026-12-12-video01-thumb.jpg",
+  "publishAt": "2026-12-12T23:00:00+08:00",
+  "youtube": {
+    "channel": "@thetiredlinguist",
+    "title": "The Australian Word for \"Dog\" Is… Dog",
+    "description": "There are about 7,000 languages, and most of them have never been in contact. So why do so many of them say \"mama\"? Why does \"huh?\" sound almost the same around the world? Why does nearly everyone say either \"tea\" or \"chai\"? And why is the word for dog in one Australian language… dog?\n\nIt turns out there are four very different reasons languages end up sharing words: babies, a shared conversational problem, trade, and pure luck.\n\nChapters\n0:00 Languages that never met\n0:58 Mama and papa: it starts with babies\n2:39 Huh?: a word every conversation needs\n4:20 Bouba, kiki, and sounds that fit meanings\n5:52 Tea: two words, one leaf\n7:25 The dog that is called dog\n9:02 Four ways to share a word\n\nSources\n• Murdock, G. P. (1959). Cross-language parallels in parental kin terms. Anthropological Linguistics 1: 1–5.\n• Jakobson, R. (1960). Why \"mama\" and \"papa\"? In B. Kaplan & S. Wapner (eds.), Perspectives in Psychological Theory: Essays in Honor of Heinz Werner, 124–134. New York: International Universities Press.\n• Dingemanse, M., Torreira, F. & Enfield, N. J. (2013). Is \"Huh?\" a universal word? Conversational infrastructure and the convergent evolution of linguistic items. PLOS ONE 8(11): e78273.\n• Köhler, W. (1929). Gestalt Psychology. New York: Liveright.\n• Saussure, F. de (1916). Cours de linguistique générale. Paris: Payot.\n• Blasi, D. E., Wichmann, S., Hammarström, H., Stadler, P. F. & Christiansen, M. H. (2016). Sound–meaning association biases evidenced across thousands of languages. PNAS 113(39): 10818–10823.\n• Dahl, Ö. (2013). Tea. In M. S. Dryer & M. Haspelmath (eds.), The World Atlas of Language Structures Online, chapter 138. https://wals.info/chapter/138\n• Dixon, R. M. W. (1991). Mbabaram. In R. M. W. Dixon & B. J. Blake (eds.), The Handbook of Australian Languages, vol. 4, 348–402. Melbourne: Oxford University Press Australia.\n• Dixon, R. M. W. (2002). Australian Languages: Their Nature and Development. Cambridge University Press.\n• Dixon, R. M. W. (1983). Searching for Aboriginal Languages: Memoirs of a Field Worker. St Lucia: University of Queensland Press. (The Albert Bennett story.)\n\nMap and data credits\n• Maps: Natural Earth (public domain)\n• Language locations: Glottolog (CC BY 4.0)\n• Language dots in the bouba/kiki section: ASJP Database (CC BY 4.0)\n• Tea map: WALS Online, feature 138A (CC BY 4.0)\n\nNarration and music are AI-generated (ElevenLabs). Script researched and fact-checked by a linguist.\n\nIs there a word you suspect is secretly the same everywhere? Tell me in the comments. It might be the next video.\n\n#linguistics #language #etymology",
+    "tags": [
+      "linguistics",
+      "language",
+      "languages",
+      "etymology",
+      "Mbabaram",
+      "huh",
+      "mama papa",
+      "tea chai",
+      "sound symbolism",
+      "bouba kiki",
+      "historical linguistics",
+      "The Tired Linguist"
+    ],
+    "categoryId": "27",
+    "madeForKids": false,
+    "privacy": "public"
+  }
+}

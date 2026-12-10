@@ -64,8 +64,14 @@ async function loadFile(repoPath, url, what) {
   return Buffer.from(await res.arrayBuffer());
 }
 
-const loadVideo = (post) => {
-  if (!post.video && !post.videoUrl) throw new Error('Post needs "video" (repo path) or "videoUrl"');
+const loadVideo = async (post) => {
+  // videoParts: a video split into pieces under GitHub's 100 MB file limit (repo paths or https URLs), joined in order.
+  if (Array.isArray(post.videoParts) && post.videoParts.length) {
+    const parts = [];
+    for (const p of post.videoParts) parts.push(await loadFile(/^https?:/.test(p) ? null : p, /^https?:/.test(p) ? p : null, "video part"));
+    return Buffer.concat(parts);
+  }
+  if (!post.video && !post.videoUrl) throw new Error('Post needs "video" (repo path), "videoUrl" or "videoParts"');
   return loadFile(post.video, post.videoUrl, "video");
 };
 const hasThumbnail = (post) => Boolean(post.thumbnail || post.thumbnailUrl);
