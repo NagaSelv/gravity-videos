@@ -1,0 +1,467 @@
+{
+ "raw": "/home/claude/d15g2/raw.mp4",
+ "day": 15,
+ "label": "day 15 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "the sun gave half of it away."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 28.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d15g2/k28.png",
+  "crops": [
+   [
+    230,
+    1230,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 15 · geoguessr",
+  "words": [
+   "sun in the north.",
+   "which country?"
+  ],
+  "words_y": 1180,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "what gave it away for you?",
+ "pieces": [
+  {
+   "s": 6,
+   "e": 17,
+   "dur": 2.2,
+   "cap": "round 1: dirt roads, dry hills.|nothing to read.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 17,
+   "e": 31.5,
+   "dur": 2.8,
+   "cap": "so: the compass and the sun.|the sun sat in the north.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     230,
+     1620
+    ]
+   ]
+  },
+  {
+   "s": 31.5,
+   "e": 60,
+   "dur": 2.0,
+   "cap": "southern hemisphere, then.|wooden sheds, horses.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 60,
+   "e": 73,
+   "dur": 2.2,
+   "cap": "this is where I ask you.|sun in the north. which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 73,
+   "e": 77,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 77,
+   "e": 87.2,
+   "dur": 1.4,
+   "cap": "I pinned argentina.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 87.2,
+   "e": 89.6,
+   "dur": 2.4,
+   "cap": "chile. 1,401.|wrong side of the andes.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 90,
+   "e": 116,
+   "dur": 2.2,
+   "cap": "round 2: wide roads, flats,|a mountain behind.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 116,
+   "e": 121,
+   "dur": 2.2,
+   "cap": "a yellow sign: skoli.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 145,
+   "e": 164,
+   "dur": 1.4,
+   "cap": "I pinned sweden.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 164.8,
+   "e": 167,
+   "dur": 2.2,
+   "cap": "iceland. 1,632.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 167,
+   "e": 181,
+   "dur": 2.0,
+   "cap": "round 3: concrete road, palms.|the sun again.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 185,
+   "e": 244,
+   "dur": 2.4,
+   "cap": "isuzu trucks, 'not for hire',|a kia bongo.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 258,
+   "e": 282,
+   "dur": 1.6,
+   "cap": "I pinned western australia.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 282.6,
+   "e": 285,
+   "dur": 2.4,
+   "cap": "the philippines. 262.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 292,
+   "e": 302,
+   "dur": 1.8,
+   "cap": "round 4: an orange centre line.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 302,
+   "e": 306.5,
+   "dur": 2.0,
+   "cap": "a toshiba sign.|kanji underneath.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 316,
+   "e": 326,
+   "dur": 1.4,
+   "cap": "I pinned south china.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 326.6,
+   "e": 329,
+   "dur": 2.2,
+   "cap": "japan. 741.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 330,
+   "e": 338,
+   "dur": 1.8,
+   "cap": "round 5: a winter location.|a crowded alley.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 338,
+   "e": 344,
+   "dur": 2.4,
+   "cap": "a sign: s. gregorio armeno.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 344,
+   "e": 360,
+   "dur": 1.6,
+   "cap": "I pinned near rome.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 360.6,
+   "e": 363,
+   "dur": 2.2,
+   "cap": "naples. 4,566.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 363.2,
+   "e": 367.3,
+   "dur": 3.0,
+   "cap": "8,602. eighth bronze.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "skoli: icelandic 'school'.",
+    "I pinned sweden: skola."
+   ],
+   "small": [
+    "norwegian skole. all from latin schola."
+   ]
+  }
+ ]
+}
