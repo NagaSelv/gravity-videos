@@ -1,0 +1,334 @@
+{
+ "raw": "/home/claude/d16k/raw.mp4",
+ "day": 16,
+ "label": "day 16 \u00b7 krillion dive #149",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   2170
+  ]
+ ],
+ "scale": 0.726,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #149",
+  "pill": "spoiler warning \u00b7 answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "hopeful",
+  "pose_t": 0.6,
+  "ask_y": 1480,
+  "sub": [
+   "rarer answers sink deeper. 25 seconds."
+  ],
+  "ask": "name a rare one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 105.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d16k/k105.png",
+  "crops": [
+   [
+    255,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 16 \u00b7 krillion",
+  "words": [
+   "over 150 metres.",
+   "go rare."
+  ],
+  "words_y": 380,
+  "words_size": 84,
+  "pose": "hopeful",
+  "pose_t": 0.6,
+  "mascot_size": 240,
+  "mascot_xy": [
+   810,
+   1650
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "what would you have built?",
+ "pieces": [
+  {
+   "s": 3.0,
+   "e": 12.0,
+   "dur": 2.0,
+   "cap": "dive #149. prompt 1: someone|who lived before 1 ad.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 12.0,
+   "e": 17.0,
+   "dur": 1.6,
+   "cap": "aristotle.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 17.0,
+   "e": 21.0,
+   "dur": 2.0,
+   "cap": "schooler. 30.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 22.0,
+   "e": 34.5,
+   "dur": 2.2,
+   "cap": "prompt 2: a country with|j, q, x or z in its name.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 34.5,
+   "e": 39.0,
+   "dur": 2.4,
+   "cap": "mozambique.|rare. 60.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 40.0,
+   "e": 50.0,
+   "dur": 2.2,
+   "cap": "prompt 3: something|with a built-in drain.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 50.0,
+   "e": 55.0,
+   "dur": 2.6,
+   "cap": "jacuzzi. it suggested hot tub.|schooler. 30.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 56.5,
+   "e": 73.5,
+   "dur": 2.6,
+   "cap": "prompt 4: an animal with 8+|arms, legs or tentacles.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 73.5,
+   "e": 78.5,
+   "dur": 2.4,
+   "cap": "black widow. it said|widow spider. schooler, 30.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 79.5,
+   "e": 91.0,
+   "dur": 2.4,
+   "cap": "prompt 5: a type of paint.|nippon: no echo.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 91.0,
+   "e": 104.0,
+   "dur": 2.6,
+   "cap": "then nail polish.|rare. 60.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 104.0,
+   "e": 108.0,
+   "dur": 2.0,
+   "cap": "prompt 6: a man-made|structure over 150 m.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 108.0,
+   "e": 115.5,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|over 150 m. go rare.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 115.5,
+   "e": 117.0,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 117.0,
+   "e": 130.0,
+   "dur": 2.8,
+   "cap": "christ the redeemer: no echo.|it's about 30 m tall.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 130.0,
+   "e": 136.0,
+   "dur": 2.4,
+   "cap": "out of time on a typo.|nothing landed. 0.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 137.0,
+   "e": 152.5,
+   "dur": 2.4,
+   "cap": "prompt 7: a flower, yellow|or white. jasmine.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 152.5,
+   "e": 155.0,
+   "dur": 2.0,
+   "cap": "schooler. 30.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 155.0,
+   "e": 158.5,
+   "dur": 3.0,
+   "cap": "240. better than 40%.|at least no plankton.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "nippon: japan's own name.",
+    "'origin of the sun'."
+   ],
+   "small": [
+    "english japan came via malay jepang."
+   ]
+  }
+ ]
+}
