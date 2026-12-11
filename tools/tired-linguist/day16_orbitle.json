@@ -1,0 +1,270 @@
+{
+ "raw": "/home/claude/d16o/raw.mp4",
+ "day": 16,
+ "label": "day 16 \u00b7 orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 340.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d16o/k340.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 16 \u00b7 orbitle",
+  "words": [
+   "six letters.",
+   "what's the word?"
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 235,
+  "mascot_xy": [
+   40,
+   900
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "a cheeky one today.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 21,
+   "dur": 3.0,
+   "cap": "orbitle. guess 1.|four blocks to drop.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 21,
+   "e": 30,
+   "dur": 3.2,
+   "cap": "ore \u00b7 ode \u00b7 new \u00b7 sew.|e, d, n, s orbit. o, r, w out.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 30,
+   "e": 66,
+   "dur": 2.4,
+   "cap": "guess 2: half a minute|before the first drop.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 66,
+   "e": 100,
+   "dur": 3.0,
+   "cap": "send \u00b7 gore. g out.|\"narrowing it down!\"",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 100,
+   "e": 186,
+   "dur": 3.0,
+   "cap": "guess 3: lies \u00b7 roe.|i orbits. l out.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 186,
+   "e": 252,
+   "dur": 3.0,
+   "cap": "guess 4: dines \u00b7 woe.|\"no new clues. keep hunting!\"",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 252,
+   "e": 316,
+   "dur": 2.8,
+   "cap": "guess 5: just due.|u orbits, not 2nd.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 316,
+   "e": 340,
+   "dur": 2.6,
+   "cap": "guess 6. six letters in orbit.|most challenging one yet.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 340,
+   "e": 355,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|six letters. what's the word?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 355,
+   "e": 365.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 365.5,
+   "e": 380.3,
+   "dur": 3.0,
+   "cap": "guess 6, four drops.|nudies or undies?",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 380.3,
+   "e": 381.6,
+   "dur": 2.6,
+   "cap": "undies. u can't be 2nd,|so not nudies.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 381.6,
+   "e": 382.3,
+   "dur": 2.6,
+   "cap": "found in 6. one star.|definitely cheeky.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.6,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "undies, nudies:",
+    "swap the first two."
+   ],
+   "small": [
+    "readers notice swaps at the start most."
+   ]
+  }
+ ]
+}
