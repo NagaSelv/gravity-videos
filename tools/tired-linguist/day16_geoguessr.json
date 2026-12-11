@@ -1,0 +1,480 @@
+{
+ "raw": "/home/claude/d16x/raw.mp4",
+ "day": 16,
+ "label": "day 16 \u00b7 geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning \u00b7 today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "I got this one wrong."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 200.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d16x/k200.png",
+  "crops": [
+   [
+    250,
+    1150,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 16 \u00b7 geoguessr",
+  "words": [
+   "a tamil om.",
+   "which country?"
+  ],
+  "words_y": 1180,
+  "words_size": 100,
+  "highlight": [
+   [
+    575,
+    500,
+    685,
+    635
+   ]
+  ],
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "india or sri lanka: how do you tell?",
+ "pieces": [
+  {
+   "s": 6,
+   "e": 44,
+   "dur": 2.6,
+   "cap": "round 1: suburbs, flats,|a stop sign.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 44,
+   "e": 47.5,
+   "dur": 1.4,
+   "cap": "I pinned near manchester.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 47.5,
+   "e": 50,
+   "dur": 2.2,
+   "cap": "france. 2,809.|wrong side of the channel.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 52,
+   "e": 78,
+   "dur": 2.2,
+   "cap": "round 2: hedges,|a narrow lane.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 78,
+   "e": 90,
+   "dur": 2.4,
+   "cap": "an orange diamond sign:|'no road markings'.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 90,
+   "e": 126,
+   "dur": 2.0,
+   "cap": "a bungalow. a white gate.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 126,
+   "e": 133,
+   "dur": 1.4,
+   "cap": "I pinned central ireland.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 133,
+   "e": 136,
+   "dur": 2.6,
+   "cap": "ireland. 4,814.|very proud of this one.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 138,
+   "e": 194,
+   "dur": 2.4,
+   "cap": "round 3: a red dirt road,|thick green bush.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 194,
+   "e": 200,
+   "dur": 2.2,
+   "cap": "a roadside shrine.|ganesha.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     260,
+     1650
+    ]
+   ]
+  },
+  {
+   "s": 200,
+   "e": 206,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     260,
+     1650
+    ]
+   ]
+  },
+  {
+   "s": 206,
+   "e": 210,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     260,
+     1650
+    ]
+   ]
+  },
+  {
+   "s": 210,
+   "e": 221,
+   "dur": 1.6,
+   "cap": "I pinned tamil nadu.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 221,
+   "e": 222.3,
+   "dur": 2.4,
+   "cap": "sri lanka. 3,807.|why is it always sri lanka?",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 201.0,
+   "e": 205.0,
+   "dur": 1.8,
+   "cap": "the om was in tamil.|should have known.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     260,
+     1650
+    ]
+   ]
+  },
+  {
+   "s": 224,
+   "e": 238,
+   "dur": 2.2,
+   "cap": "round 4: a market street.|a green-white-green flag.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 238,
+   "e": 247.5,
+   "dur": 1.4,
+   "cap": "pinned in 24 seconds.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 247.5,
+   "e": 249.5,
+   "dur": 2.2,
+   "cap": "nigeria. 3,585.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 250,
+   "e": 300,
+   "dur": 2.4,
+   "cap": "round 5: a wide highway,|dark wooden houses.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 300,
+   "e": 320,
+   "dur": 2.0,
+   "cap": "mailboxes, birch trees,|a red sign.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 320,
+   "e": 324.3,
+   "dur": 1.4,
+   "cap": "I pinned norway.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 324.3,
+   "e": 326.5,
+   "dur": 2.6,
+   "cap": "iceland. 1,875.|yesterday I pinned sweden.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 328,
+   "e": 331.8,
+   "dur": 3.0,
+   "cap": "16,890. back to silver.|third silver medal.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "om, in tamil script:",
+    "south india or sri lanka."
+   ],
+   "small": [
+    "tamil is official in sri lanka. and singapore."
+   ]
+  }
+ ]
+}
