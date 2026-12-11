@@ -1,0 +1,906 @@
+1
+00:00:00,095 --> 00:00:02,707
+Hold up one hand and count your fingers.
+
+2
+00:00:02,727 --> 00:00:08,507
+One, two, three, four, five.
+
+3
+00:00:09,027 --> 00:00:11,633
+In Malay, five is lima.
+
+4
+00:00:11,653 --> 00:00:15,217
+In Tagalog, in the Philippines, it's lima.
+
+5
+00:00:15,237 --> 00:00:18,731
+Follow the islands out across
+the Pacific to Hawaiʻi,
+
+6
+00:00:18,751 --> 00:00:23,207
+more than eight thousand
+kilometres away, and five is...
+
+7
+00:00:23,227 --> 00:00:23,920
+lima.
+
+8
+00:00:23,940 --> 00:00:27,964
+Go to Aotearoa,
+New Zealand, and it's rima.
+
+9
+00:00:27,984 --> 00:00:32,827
+Now go the other way,
+west across the whole Indian Ocean,
+
+10
+00:00:32,847 --> 00:00:35,827
+to Madagascar,
+just off the coast of Africa.
+
+11
+00:00:35,847 --> 00:00:39,081
+There, five is dimy.
+
+12
+00:00:39,601 --> 00:00:43,389
+That is not a coincidence,
+and it's not borrowing either.
+
+13
+00:00:43,409 --> 00:00:46,189
+These languages are family.
+
+14
+00:00:46,309 --> 00:00:49,769
+And in many of them,
+that same word has a second meaning,
+
+15
+00:00:49,789 --> 00:00:51,899
+one you are looking at right now.
+
+16
+00:00:52,919 --> 00:00:56,462
+In Hawaiian, lima also means hand.
+
+17
+00:00:56,982 --> 00:01:01,188
+So how does one word end up on
+islands thousands of kilometres apart,
+
+18
+00:01:01,208 --> 00:01:05,645
+on opposite sides of the planet,
+long before anyone could write it down?
+
+19
+00:01:06,165 --> 00:01:09,782
+Today we're going to follow one
+small word across more than half the
+
+20
+00:01:09,802 --> 00:01:13,779
+world, and use it to retrace one of
+the greatest journeys people have ever
+
+21
+00:01:13,799 --> 00:01:14,799
+made.
+
+22
+00:01:16,347 --> 00:01:17,964
+First, the hand.
+
+23
+00:01:18,544 --> 00:01:22,897
+Linguists have a word for what's
+going on when one word covers two
+
+24
+00:01:22,917 --> 00:01:26,007
+meanings: colexification.
+
+25
+00:01:26,027 --> 00:01:28,027
+English does it too.
+
+26
+00:01:28,147 --> 00:01:33,397
+A "foot" is part of your body
+and also a unit of measurement.
+
+27
+00:01:33,517 --> 00:01:37,064
+In a large number of the
+languages we're about to visit,
+
+28
+00:01:37,084 --> 00:01:41,474
+one word covers both "hand" and "five".
+
+29
+00:01:41,977 --> 00:01:45,800
+Which makes a lot of sense,
+if you've ever counted on your fingers.
+
+30
+00:01:46,415 --> 00:01:49,023
+The Austronesian Comparative Dictionary,
+
+31
+00:01:49,043 --> 00:01:51,950
+compiled by Robert Blust
+and Stephen Trussel,
+
+32
+00:01:51,970 --> 00:01:55,850
+reconstructs the ancestor
+of this word as lima,
+
+33
+00:01:55,870 --> 00:02:00,787
+and says it meant both "hand" and
+"five" in the earliest stage of the
+
+34
+00:02:00,807 --> 00:02:02,980
+family we can reach.
+
+35
+00:02:03,000 --> 00:02:07,090
+Reconstructed words like this
+are not written down anywhere.
+
+36
+00:02:07,210 --> 00:02:11,675
+They're worked out backwards,
+by comparing their descendants.
+
+37
+00:02:11,695 --> 00:02:16,019
+So whenever we show one on
+screen, it'll carry a star,
+
+38
+00:02:16,039 --> 00:02:21,676
+the linguist's way of saying:
+this is a reconstruction, not a recording.
+
+39
+00:02:21,858 --> 00:02:25,047
+Here's how strong the signal is.
+
+40
+00:02:25,067 --> 00:02:29,863
+The Austronesian Basic Vocabulary
+Database collects word lists for the
+
+41
+00:02:29,883 --> 00:02:34,117
+same set of basic meanings,
+from hundreds of languages.
+
+42
+00:02:34,237 --> 00:02:38,620
+It has about fourteen hundred
+lists with a word for five.
+
+43
+00:02:38,740 --> 00:02:41,533
+In more than eleven hundred of them,
+
+44
+00:02:41,553 --> 00:02:45,123
+the word for five comes
+from that same root.
+
+45
+00:02:45,643 --> 00:02:47,036
+So that's our thread.
+
+46
+00:02:47,056 --> 00:02:50,076
+Now let's find where it starts.
+
+47
+00:02:51,566 --> 00:02:54,102
+The Austronesian family is huge.
+
+48
+00:02:54,122 --> 00:02:56,000
+With roughly twelve hundred languages,
+
+49
+00:02:57,020 --> 00:03:00,730
+it makes up about a fifth of
+all the languages on Earth.
+
+50
+00:03:00,750 --> 00:03:03,622
+And its speakers live mostly on islands,
+
+51
+00:03:03,642 --> 00:03:08,340
+from Madagascar in the west to Rapa Nui,
+Easter Island, in the east.
+
+52
+00:03:08,860 --> 00:03:09,000
+So where did it start?
+
+53
+00:03:10,020 --> 00:03:14,620
+Linguists often look for a family's
+homeland where its languages are most
+
+54
+00:03:14,640 --> 00:03:16,266
+different from one another.
+
+55
+00:03:16,772 --> 00:03:18,586
+Think of it like an old city.
+
+56
+00:03:18,706 --> 00:03:23,096
+The neighbourhoods near the centre
+have had the longest to grow apart.
+
+57
+00:03:23,116 --> 00:03:27,316
+The suburbs on the edge were built
+recently, so they all look alike.
+
+58
+00:03:27,836 --> 00:03:31,451
+For Austronesian, the old city is Taiwan.
+
+59
+00:03:31,471 --> 00:03:35,269
+Its Indigenous languages,
+the Formosan languages,
+
+60
+00:03:35,289 --> 00:03:38,711
+once numbered around
+twenty to twenty-five.
+
+61
+00:03:38,731 --> 00:03:42,768
+About half have since died out,
+but many are still spoken.
+
+62
+00:03:42,888 --> 00:03:45,778
+And they're remarkably
+different from one another.
+
+63
+00:03:45,898 --> 00:03:48,558
+In Robert Blust's classification,
+
+64
+00:03:48,578 --> 00:03:53,988
+nine of the family's ten top-level
+branches are found only on Taiwan.
+
+65
+00:03:54,108 --> 00:03:56,841
+The tenth, Malayo-Polynesian,
+
+66
+00:03:56,861 --> 00:04:00,578
+holds every Austronesian
+language outside Taiwan.
+
+67
+00:04:01,098 --> 00:04:02,405
+And here is our word.
+
+68
+00:04:02,425 --> 00:04:08,191
+In Paiwan, spoken in the mountains
+of southern Taiwan, lima means hand.
+
+69
+00:04:08,326 --> 00:04:09,431
+And five?
+
+70
+00:04:09,551 --> 00:04:12,708
+In many Paiwan villages, also lima.
+
+71
+00:04:13,228 --> 00:04:18,803
+In 2009, Russell Gray, Alexei Drummond
+and Simon Greenhill built a family
+
+72
+00:04:18,823 --> 00:04:21,766
+tree of four hundred
+Austronesian languages,
+
+73
+00:04:21,786 --> 00:04:24,459
+using Bayesian phylogenetic methods,
+
+74
+00:04:24,479 --> 00:04:28,469
+a statistical way of working
+out how languages branched.
+
+75
+00:04:28,489 --> 00:04:31,962
+Their tree placed the
+family's origin in Taiwan,
+
+76
+00:04:31,982 --> 00:04:35,172
+roughly five thousand
+two hundred years ago.
+
+77
+00:04:35,192 --> 00:04:39,389
+It also suggested the expansion
+didn't move at a steady pace.
+
+78
+00:04:39,509 --> 00:04:43,172
+It came in pulses, with pauses in between.
+
+79
+00:04:43,692 --> 00:04:46,658
+That "Out of Taiwan" picture
+is the mainstream view,
+
+80
+00:04:46,678 --> 00:04:48,258
+though not the only one.
+
+81
+00:04:48,278 --> 00:04:51,497
+Some researchers have argued for an older,
+
+82
+00:04:51,517 --> 00:04:55,938
+slower spread starting further
+south, in eastern Indonesia.
+
+83
+00:04:56,233 --> 00:04:59,058
+But the language evidence
+keeps pointing north.
+
+84
+00:05:00,577 --> 00:05:04,555
+From Taiwan, the trail heads
+south, into the Philippines.
+
+85
+00:05:05,075 --> 00:05:09,092
+In Tagalog, five is still lima.
+
+86
+00:05:09,112 --> 00:05:13,982
+But hand is now kamay,
+a completely different word.
+
+87
+00:05:14,002 --> 00:05:17,192
+Somewhere along the way,
+the double meaning split.
+
+88
+00:05:17,212 --> 00:05:20,858
+The number kept the old word,
+and the hand got a new one.
+
+89
+00:05:20,878 --> 00:05:25,696
+Keep going south and west, into the
+islands of Indonesia and Malaysia,
+
+90
+00:05:25,716 --> 00:05:27,626
+and the same thing happens.
+
+91
+00:05:27,746 --> 00:05:31,619
+Malay: five is lima, hand is tangan.
+
+92
+00:05:31,639 --> 00:05:35,700
+Javanese: five is lima, hand is tangan.
+
+93
+00:05:36,220 --> 00:05:39,523
+So why did the hand get a new
+word, but the number didn't?
+
+94
+00:05:40,003 --> 00:05:41,923
+Numbers are often stubborn like this.
+
+95
+00:05:42,043 --> 00:05:47,801
+In 2018, Mark Pagel and Andrew Meade
+measured how quickly basic words get
+
+96
+00:05:47,821 --> 00:05:52,114
+replaced, and in the
+Austronesian family, two, three,
+
+97
+00:05:52,134 --> 00:05:56,960
+four and five all came out among the
+slowest-changing meanings of all.
+
+98
+00:05:57,080 --> 00:06:01,290
+Words we say all the time,
+in a fixed order, tend to stick.
+
+99
+00:06:01,810 --> 00:06:03,762
+The number isn't travelling alone, either.
+
+100
+00:06:03,782 --> 00:06:06,178
+Look at the word for "eye".
+
+101
+00:06:06,298 --> 00:06:07,811
+Tagalog mata.
+
+102
+00:06:07,831 --> 00:06:09,715
+Malay mata.
+
+103
+00:06:09,735 --> 00:06:11,952
+Javanese mata.
+
+104
+00:06:11,972 --> 00:06:18,298
+Or "sky": Tagalog langit,
+Malay langit, Javanese langit.
+
+105
+00:06:18,595 --> 00:06:20,188
+It's not one lucky match.
+
+106
+00:06:20,208 --> 00:06:23,078
+It's a whole vocabulary moving together,
+
+107
+00:06:23,098 --> 00:06:27,152
+and that's what convinces linguists
+these languages share an ancestor
+
+108
+00:06:27,172 --> 00:06:29,708
+rather than a few borrowed words.
+
+109
+00:06:30,228 --> 00:06:32,356
+Stubborn doesn't mean untouchable, though.
+
+110
+00:06:32,476 --> 00:06:35,596
+Cebuano, in the southern
+Philippines, has lima,
+
+111
+00:06:35,616 --> 00:06:41,006
+but word lists also record singko,
+borrowed from Spanish cinco.
+
+112
+00:06:41,126 --> 00:06:44,476
+The old word survives
+right next to the newcomer.
+
+113
+00:06:45,927 --> 00:06:50,197
+Now the trail turns east,
+and the islands get further apart.
+
+114
+00:06:50,814 --> 00:06:52,693
+To reach the remote Pacific,
+
+115
+00:06:52,713 --> 00:06:58,687
+people had to cross wide stretches
+of open ocean and find small islands
+
+116
+00:06:58,707 --> 00:07:00,677
+far from any coast.
+
+117
+00:07:01,680 --> 00:07:03,954
+In Fiji, five is lima.
+
+118
+00:07:03,974 --> 00:07:06,323
+In Tonga, it's nima.
+
+119
+00:07:06,343 --> 00:07:09,257
+In Sāmoa, it's lima again.
+
+120
+00:07:09,862 --> 00:07:13,022
+And out here, the old
+double meaning is back.
+
+121
+00:07:13,142 --> 00:07:17,199
+In Tongan, nima is hand as well as five.
+
+122
+00:07:17,219 --> 00:07:19,949
+In Samoan, lima is both.
+
+123
+00:07:20,875 --> 00:07:24,677
+Then comes the last great push,
+into East Polynesia.
+
+124
+00:07:24,797 --> 00:07:30,248
+A study led by Janet Wilmshurst
+in 2011 re-examined more than
+
+125
+00:07:30,268 --> 00:07:35,417
+fourteen hundred radiocarbon dates
+and found that this happened later,
+
+126
+00:07:35,437 --> 00:07:38,847
+and faster, than earlier work suggested.
+
+127
+00:07:38,967 --> 00:07:43,293
+The Society Islands, around
+Tahiti, were settled first,
+
+128
+00:07:43,313 --> 00:07:47,037
+around the year 1025 to 1120.
+
+129
+00:07:47,157 --> 00:07:49,887
+Then, within a couple of centuries,
+
+130
+00:07:49,907 --> 00:07:53,361
+people reached almost
+everything else: Hawaiʻi,
+
+131
+00:07:53,381 --> 00:07:56,261
+Rapa Nui and Aotearoa New Zealand,
+
+132
+00:07:56,281 --> 00:07:59,951
+all between about 1190 and 1290.
+
+133
+00:08:00,481 --> 00:08:01,859
+And the word went with them.
+
+134
+00:08:01,879 --> 00:08:03,903
+Hawaiian lima.
+
+135
+00:08:04,023 --> 00:08:05,523
+Rapa Nui rima.
+
+136
+00:08:05,543 --> 00:08:07,283
+Māori rima.
+
+137
+00:08:07,403 --> 00:08:12,160
+In Hawaiian and Rapa Nui,
+the same word still means hand.
+
+138
+00:08:12,680 --> 00:08:14,425
+Now look at the sounds.
+
+139
+00:08:14,545 --> 00:08:17,855
+Māori has an r where Hawaiian has an l.
+
+140
+00:08:17,975 --> 00:08:20,125
+And that isn't a one-off.
+
+141
+00:08:20,245 --> 00:08:23,609
+Line up the basic vocabulary
+of the two languages,
+
+142
+00:08:23,629 --> 00:08:25,679
+and it happens again and again.
+
+143
+00:08:25,799 --> 00:08:30,969
+"To fly" is lele in
+Hawaiian and rere in Māori.
+
+144
+00:08:31,089 --> 00:08:33,779
+"Leaf" is lau and rau.
+
+145
+00:08:33,899 --> 00:08:36,469
+The same goes for t and k.
+
+146
+00:08:36,589 --> 00:08:40,969
+"Eye" is mata in Māori
+but maka in Hawaiian.
+
+147
+00:08:40,989 --> 00:08:43,929
+"Blood" is toto and koko.
+
+148
+00:08:44,497 --> 00:08:47,928
+When the same sound difference
+shows up across word after word,
+
+149
+00:08:47,948 --> 00:08:51,051
+linguists call it a sound correspondence.
+
+150
+00:08:51,171 --> 00:08:55,499
+And patterns like these are what let
+them sort languages into a family
+
+151
+00:08:55,519 --> 00:08:57,161
+tree in the first place.
+
+152
+00:08:58,996 --> 00:09:01,291
+Now the strangest leg of the journey.
+
+153
+00:09:01,311 --> 00:09:04,956
+We go back to Southeast
+Asia and head west,
+
+154
+00:09:04,976 --> 00:09:07,397
+across the entire Indian Ocean.
+
+155
+00:09:07,935 --> 00:09:10,468
+Malagasy, the language of Madagascar,
+
+156
+00:09:10,488 --> 00:09:14,415
+is spoken about four hundred
+kilometres off the coast of Africa.
+
+157
+00:09:14,435 --> 00:09:19,515
+But its basic vocabulary
+is clearly Austronesian.
+
+158
+00:09:19,535 --> 00:09:21,115
+Five is dimy.
+
+159
+00:09:21,135 --> 00:09:23,355
+Two is roa.
+
+160
+00:09:23,475 --> 00:09:26,093
+Hand is tanana.
+
+161
+00:09:26,310 --> 00:09:29,773
+So which Austronesian language
+is its closest relative?
+
+162
+00:09:30,310 --> 00:09:35,556
+In 1951, the Norwegian linguist and
+missionary Otto Christian Dahl worked
+
+163
+00:09:35,576 --> 00:09:36,773
+it out.
+
+164
+00:09:36,893 --> 00:09:41,870
+Malagasy's closest relative isn't Malay,
+or any language of the Pacific.
+
+165
+00:09:41,890 --> 00:09:44,296
+It's Maʼanyan.
+
+166
+00:09:44,416 --> 00:09:48,346
+A language from the Barito
+River region of southern Borneo.
+
+167
+00:09:48,936 --> 00:09:50,252
+Put them side by side.
+
+168
+00:09:50,272 --> 00:09:54,840
+Five: Maʼanyan dime, Malagasy dimy.
+
+169
+00:09:54,960 --> 00:09:59,010
+Two: Maʼanyan rueh, Malagasy roa.
+
+170
+00:09:59,130 --> 00:10:03,460
+And notice that both have
+a d where Malay has an l.
+
+171
+00:10:04,138 --> 00:10:05,450
+When did this happen?
+
+172
+00:10:05,470 --> 00:10:10,620
+The linguist Alexander Adelaar suggests
+the migration possibly began in
+
+173
+00:10:10,640 --> 00:10:14,409
+the seventh century, with settlement
+of Madagascar under way by the
+
+174
+00:10:14,429 --> 00:10:15,350
+eighth.
+
+175
+00:10:15,370 --> 00:10:20,740
+Genetic studies find Malagasy ancestry
+is a mix of Southeast Asian and
+
+176
+00:10:20,760 --> 00:10:25,390
+African, which fits a story of people
+and languages meeting on the island
+
+177
+00:10:25,410 --> 00:10:27,780
+and along the East African coast.
+
+178
+00:10:28,300 --> 00:10:31,643
+And Malagasy didn't arrive
+as a pure Borneo language.
+
+179
+00:10:31,663 --> 00:10:35,787
+It also carries loanwords
+from Malay and Javanese,
+
+180
+00:10:35,807 --> 00:10:39,087
+the big trading languages
+of island Southeast Asia,
+
+181
+00:10:39,107 --> 00:10:41,937
+and from languages of South Sulawesi.
+
+182
+00:10:42,057 --> 00:10:45,827
+And it has words from the
+Bantu languages of East Africa.
+
+183
+00:10:45,947 --> 00:10:50,280
+Adelaar points out that the Malay
+loanwords show the ancestors of the
+
+184
+00:10:50,300 --> 00:10:55,130
+Malagasy were in touch with Malay
+speakers, and not only in Borneo.
+
+185
+00:10:55,733 --> 00:11:00,767
+So one word for five ties a river
+valley in Borneo to an island off the
+
+186
+00:11:00,787 --> 00:11:05,210
+coast of Africa, more than
+seven thousand kilometres away.
+
+187
+00:11:06,700 --> 00:11:08,256
+Hold up your hand again.
+
+188
+00:11:08,776 --> 00:11:10,030
+Lima.
+
+189
+00:11:10,050 --> 00:11:11,080
+Rima.
+
+190
+00:11:11,200 --> 00:11:12,370
+Nima.
+
+191
+00:11:12,490 --> 00:11:13,740
+Dimy.
+
+192
+00:11:14,010 --> 00:11:19,110
+A word that started in Taiwan
+more than five thousand years ago,
+
+193
+00:11:19,130 --> 00:11:22,860
+and today stretches from
+Madagascar to Rapa Nui.
+
+194
+00:11:23,484 --> 00:11:24,453
+Nobody planned it.
+
+195
+00:11:24,473 --> 00:11:28,274
+People counted on their fingers,
+and kept counting,
+
+196
+00:11:28,294 --> 00:11:31,687
+island after island,
+and the word came with them.
+
+197
+00:11:32,207 --> 00:11:35,310
+That's what a word list can be,
+if you read it the right way:
+
+198
+00:11:35,330 --> 00:11:38,420
+a map of journeys that nobody wrote down.
+
+199
+00:11:38,955 --> 00:11:41,400
+How do you say five in your languages?
+
+200
+00:11:41,420 --> 00:11:43,360
+And does it have anything
+to do with your hand?
+
+201
+00:11:43,380 --> 00:11:45,520
+Tell me in the comments.
+
