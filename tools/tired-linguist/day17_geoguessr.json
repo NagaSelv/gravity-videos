@@ -1,0 +1,453 @@
+{
+ "raw": "/home/claude/d17g2/raw.mp4",
+ "day": 17,
+ "label": "day 17 \u00b7 geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning \u00b7 today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "my last round. a disaster."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 387.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d17g2/k387.jpg",
+  "crops": [
+   [
+    600,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 17 \u00b7 geoguessr",
+  "words": [
+   "a windmill.",
+   "which country?"
+  ],
+  "words_y": 1100,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "a windmill. I pinned england.",
+ "pieces": [
+  {
+   "s": 6,
+   "e": 108,
+   "dur": 2.6,
+   "cap": "round 1: mountains, brick,|steep streets.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 108,
+   "e": 118,
+   "dur": 2.4,
+   "cap": "an address plate:|'calle 3\u00aa, 3-31'.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 118,
+   "e": 155,
+   "dur": 2.0,
+   "cap": "two and a half minutes|on this round.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 155,
+   "e": 161,
+   "dur": 1.4,
+   "cap": "I pinned bolivia.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 161,
+   "e": 164,
+   "dur": 2.2,
+   "cap": "colombia. 894.|next door, at least.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 165,
+   "e": 189,
+   "dur": 2.4,
+   "cap": "round 2: a red dirt road,|thick green bush.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 189,
+   "e": 192.5,
+   "dur": 1.4,
+   "cap": "pinned in 30 seconds.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 192.5,
+   "e": 195.5,
+   "dur": 2.4,
+   "cap": "rwanda. 325.|I'd pinned west africa.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 196,
+   "e": 250,
+   "dur": 2.4,
+   "cap": "round 3: white houses,|tiled roofs, wide verges.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 250,
+   "e": 288,
+   "dur": 2.0,
+   "cap": "nearly two minutes|on this one.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 288,
+   "e": 300.5,
+   "dur": 1.6,
+   "cap": "I pinned iraq.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 300.5,
+   "e": 302.5,
+   "dur": 2.4,
+   "cap": "romania. 1,249.|europe, not the middle east.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 303,
+   "e": 318,
+   "dur": 2.2,
+   "cap": "round 4: the sky first.|then a dusty road.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 318,
+   "e": 336,
+   "dur": 2.4,
+   "cap": "a purple sign.|the script: thai.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 336,
+   "e": 345.5,
+   "dur": 1.4,
+   "cap": "I pinned cambodia.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 345.5,
+   "e": 349,
+   "dur": 2.4,
+   "cap": "thailand. 3,747.|my best round today.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 350,
+   "e": 384,
+   "dur": 2.6,
+   "cap": "round 5. the last one.|'winter location'.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 384,
+   "e": 393,
+   "dur": 2.4,
+   "cap": "timber frames. a windmill.|'hamlet square'.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 393,
+   "e": 396,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 396,
+   "e": 397.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 397.5,
+   "e": 404,
+   "dur": 1.6,
+   "cap": "I pinned england.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 404,
+   "e": 406.5,
+   "dur": 2.6,
+   "cap": "the usa. 14 points.|last guess disaster.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 407,
+   "e": 409.9,
+   "dur": 3.0,
+   "cap": "6,229. bronze.|the last round did it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "hamlet: a small village.",
+    "hamlet: a danish prince."
+   ],
+   "small": [
+    "unrelated: french hamelet, norse aml\u00f3\u00f0i."
+   ]
+  }
+ ]
+}
