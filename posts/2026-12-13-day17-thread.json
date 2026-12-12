@@ -6,7 +6,13 @@
     "channel": "@thetiredlinguist",
     "title": "Two strands, six letters: what's the word? · Day 17 · Thread #6",
     "description": "Thread daily word puzzle, weekend edition: three guesses in, two strands in the diagram, R-E-E and G-I-M. What's the six-letter word? Comment it.\n\nPlay Thread free: https://liminawordgame.com/thread?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day17\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: my first weekend puzzle.\n\n#Shorts #thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame",
-    "tags": ["the tired linguist", "thread word game", "daily word puzzle", "word game", "linguistics"],
+    "tags": [
+      "the tired linguist",
+      "thread word game",
+      "daily word puzzle",
+      "word game",
+      "linguistics"
+    ],
     "categoryId": "20",
     "madeForKids": false,
     "privacy": "public"
@@ -16,5 +22,17 @@
     "shareToFeed": true,
     "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day17_thread_thumb.png",
     "caption": "Two strands, six letters. What's the word?\nDay 17 · Thread #6\n\nThread daily word puzzle, weekend edition: three guesses in, two strands in the diagram, R-E-E and G-I-M. What's the six-letter word? Comment it.\n\nI made this game. Play it free: liminawordgame.com/thread\n\n#thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame #linguistics #etymology #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "fSHmhswJ-so",
+      "url": "https://youtube.com/shorts/fSHmhswJ-so",
+      "publishAt": "2026-12-12T16:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-12T04:56:28.054Z",
+      "thumbnail": "set"
+    }
   }
 }
