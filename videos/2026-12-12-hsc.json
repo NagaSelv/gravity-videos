@@ -1,0 +1,23 @@
+[
+{"s": 3.0, "e": 7.0, "text": "C, E, T, W.|*No word possible.*"},
+{"s": 7.0, "e": 11.5, "text": "H, T, A, L. Best possible:|*2 words, 180 points!*"},
+{"s": 11.5, "e": 14.0, "text": "*WET!* +30.|Only 1 of the 2 words."},
+{"s": 14.0, "e": 24.0, "text": "W, T, A, E.|Just *1 word* in there. Where?"},
+{"s": 24.0, "e": 35.0, "text": "Still looking...|*20 seconds* and counting."},
+{"s": 35.0, "e": 38.5, "text": "Nothing. *0 words.*|Streak gone."},
+{"s": 38.5, "e": 45.5, "text": "E, D, L, H.|*2 words* on offer, 120 points."},
+{"s": 45.5, "e": 48.5, "text": "*LAW!* +30.|1 of 2 again."},
+{"s": 48.5, "e": 59.0, "text": "D, E, H, N. *1 word*, 30 points.|Come on, find it this time..."},
+{"s": 59.0, "e": 62.5, "text": "*NET!* +30.|*Best possible drop!*"},
+{"s": 62.5, "e": 70.0, "text": "P, R, T, I.|*1 word*, worth 60."},
+{"s": 70.0, "e": 73.0, "text": "*RITE!* +60. Best possible again.|Streak at 3."},
+{"s": 73.0, "e": 80.0, "text": "E, R, Y, W. *2 words*, 120.|2 more words for the *+300 bonus*..."},
+{"s": 80.0, "e": 83.0, "text": "*HAY* and *REP*! Combo x2, +120.|Best possible drop!"},
+{"s": 83.0, "e": 86.5, "text": "*STREAK BONUS! +300*|270 to 570."},
+{"s": 86.5, "e": 91.5, "text": "O, E, B, K.|*No word possible.* Again."},
+{"s": 91.5, "e": 97.5, "text": "L, N, A, P.|*1 word*, 30 points."},
+{"s": 97.5, "e": 100.5, "text": "*LOB!* Best possible drop.|One block left."},
+{"s": 100.5, "e": 104.0, "text": "O, T, N, R.|*1 word*, 30 points."},
+{"s": 104.0, "e": 106.5, "text": "*TOP!* +30.|Best possible again."},
+{"s": 106.5, "e": 109.5, "text": "*630* on try 1 of 3.|New best for today!"}
+]
