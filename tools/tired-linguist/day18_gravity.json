@@ -1,0 +1,314 @@
+{
+ "raw": "/home/claude/d18g/raw.mp4",
+ "day": 18,
+ "label": "day 18 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the words. answer coming up.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 21.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d18g/k21.png",
+  "crops": [
+   [
+    120,
+    780,
+    120
+   ],
+   [
+    1600,
+    2240,
+    1190
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 18 \u00b7 gravity",
+  "words": [
+   "three words.",
+   "one drop."
+  ],
+  "words_y": 800,
+  "words_size": 104,
+  "highlight": [
+   [
+    18,
+    412,
+    690,
+    462
+   ]
+  ],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 300,
+  "mascot_xy": [
+   760,
+   800
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "gits, git, its. one drop.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 3,
+   "dur": 1.8,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "e": 6.5,
+   "dur": 2.6,
+   "cap": "wine and win. 180. combo x2.|best possible drop.",
+   "reacts": [
+    [
+     0.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 6.5,
+   "e": 10.5,
+   "dur": 2.0,
+   "cap": "man. 30.|best possible.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 10.5,
+   "e": 19,
+   "dur": 2.6,
+   "cap": "block four: best 3 words, 360.|thirteen seconds of turning.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 19,
+   "e": 21.8,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|three words. one drop.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 21.8,
+   "e": 22.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 22.5,
+   "e": 25.5,
+   "dur": 3.0,
+   "cap": "gits, git, its. 360. combo x3.|best possible drop.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 25.5,
+   "e": 28.5,
+   "dur": 2.6,
+   "cap": "streak bonus. +300.|board clear. 870.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 28.5,
+   "e": 33,
+   "dur": 1.8,
+   "cap": "block five: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 33,
+   "e": 37,
+   "dur": 2.2,
+   "cap": "mew. 30.|best possible.",
+   "reacts": [
+    [
+     1.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 37,
+   "e": 42.5,
+   "dur": 2.4,
+   "cap": "rid. 30.|best possible again.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 42.5,
+   "e": 53.5,
+   "dur": 2.8,
+   "cap": "block eight: best 1 word, 60.|ten seconds. sum. 30.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 53.5,
+   "e": 59,
+   "dur": 2.8,
+   "cap": "sew and bun. 120. combo x2.|best possible.",
+   "reacts": [
+    [
+     2.1,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 59,
+   "e": 62,
+   "dur": 2.6,
+   "cap": "second streak bonus. +300.|'bonuses in this economy?!'",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 62,
+   "e": 65.5,
+   "dur": 1.6,
+   "cap": "block ten: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 65.7,
+   "e": 67.1,
+   "dur": 3.0,
+   "cap": "1,380. try 2 of 3.|new best for today.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "its: no apostrophe.",
+    "it's: it is."
+   ],
+   "small": [
+    "possessive it's was common till ~1800."
+   ]
+  }
+ ]
+}
