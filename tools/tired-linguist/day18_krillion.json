@@ -1,0 +1,342 @@
+{
+ "raw": "/home/claude/d18k/raw.mp4",
+ "day": 18,
+ "label": "day 18 \u00b7 krillion dive #151",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   2170
+  ]
+ ],
+ "scale": 0.726,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #151",
+  "pill": "spoiler warning \u00b7 answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 1480,
+  "sub": [
+   "rarer answers sink deeper. 25 seconds."
+  ],
+  "ask": "name a rare one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 88.5,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d18k/k88.png",
+  "crops": [
+   [
+    255,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 18 \u00b7 krillion",
+  "words": [
+   "consonant at both ends.",
+   "go rare."
+  ],
+  "words_y": 380,
+  "words_size": 80,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 240,
+  "mascot_xy": [
+   810,
+   1650
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "120. my worst dive.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 8,
+   "dur": 2.2,
+   "cap": "dive #151. prompt 1: a body part|in the digestive system.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 8,
+   "e": 20,
+   "dur": 2.4,
+   "cap": "appendix.|schooler. 30.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 22,
+   "e": 28,
+   "dur": 2.2,
+   "cap": "prompt 2: a talking animal from|lion king, nemo or kung fu panda.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 28,
+   "e": 54,
+   "dur": 2.6,
+   "cap": "a typo: snnake.|the game offered viper. schooler. 30.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 56,
+   "e": 62,
+   "dur": 2.0,
+   "cap": "prompt 3: a brown or black|sauce, dip or condiment.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 62,
+   "e": 79,
+   "dur": 2.6,
+   "cap": "bean paste: no echo.|then mayo. also no echo.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 79,
+   "e": 86,
+   "dur": 2.4,
+   "cap": "soy, with one second left.|soy sauce. plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 86,
+   "e": 92,
+   "dur": 2.2,
+   "cap": "prompt 4: a country that starts|and ends with a consonant.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 92,
+   "e": 95,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|a rare one. consonants at both ends.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 95,
+   "e": 96.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 96.5,
+   "e": 113.5,
+   "dur": 2.6,
+   "cap": "letters typed, deleted, retyped.|out of time. nothing.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ],
+    [
+     1.6,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 113.5,
+   "e": 117,
+   "dur": 2.0,
+   "cap": "prompt 5: an object with a hinge.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 117,
+   "e": 145,
+   "dur": 2.6,
+   "cap": "25 seconds of nothing. then door.|plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 146,
+   "e": 150,
+   "dur": 2.2,
+   "cap": "prompt 6: a sport scored by|height, distance or accuracy.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 175,
+   "dur": 2.4,
+   "cap": "vault, then pole vault.|schooler. 30.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 176,
+   "e": 180,
+   "dur": 2.0,
+   "cap": "prompt 7: something a chat app|lets you do to a message.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 180,
+   "e": 200,
+   "dur": 2.4,
+   "cap": "16 seconds of nothing. delete.|plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 200,
+   "e": 203,
+   "dur": 3.0,
+   "cap": "120. better than 3%.|my worst dive yet.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "appendix: two plurals.",
+    "appendixes, appendices."
+   ],
+   "small": [
+    "surgeons often say -ixes. books get -ices."
+   ]
+  }
+ ]
+}
