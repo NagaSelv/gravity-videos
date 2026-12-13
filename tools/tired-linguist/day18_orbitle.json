@@ -1,0 +1,334 @@
+{
+ "raw": "/home/claude/d18o/raw.mp4",
+ "day": 18,
+ "label": "day 18 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 701.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d18o/k701.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 18 · orbitle",
+  "words": [
+   "m, e, d, l, ?, ?",
+   "what's the word?"
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 235,
+  "mascot_xy": [
+   40,
+   900
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "medley. I couldn't build it.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 24.5,
+   "dur": 3.0,
+   "cap": "orbitle. guess 1:|lent, men.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 24.5,
+   "e": 31,
+   "dur": 2.8,
+   "cap": "m, e docked. the word has two es.|l orbits, not 1st. n, t out.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 48,
+   "e": 61,
+   "dur": 2.0,
+   "cap": "guess 2.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 72.8,
+   "e": 79.5,
+   "dur": 2.6,
+   "cap": "vine, lei. e not 4th.|v and i out.",
+   "reacts": [
+    [
+     1.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 86.5,
+   "e": 95,
+   "dur": 1.6,
+   "cap": "guess 3.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 107.5,
+   "e": 120,
+   "dur": 2.6,
+   "cap": "yen, den. y and d orbit.|neither one goes 1st.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 162.8,
+   "e": 176.5,
+   "dur": 2.6,
+   "cap": "guess 4, after 40 seconds:|net. 'no new clues.'",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 188,
+   "e": 217,
+   "dur": 3.0,
+   "cap": "meet, lit, nip.|e not 3rd. p out.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 283.5,
+   "e": 309,
+   "dur": 2.6,
+   "cap": "guess 6, after a minute:|lee. nothing new.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 309,
+   "e": 314,
+   "dur": 2.4,
+   "cap": "so the game docks d for me.|extra help.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 620,
+   "e": 640,
+   "dur": 2.6,
+   "cap": "a four-minute pause, then|nee. 'no new clues.'",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 643,
+   "e": 660,
+   "dur": 2.6,
+   "cap": "need. d not 4th.|the game docks l.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 664,
+   "e": 702,
+   "dur": 2.4,
+   "cap": "nee again.|nothing new.",
+   "reacts": [
+    [
+     1.2,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 807,
+   "e": 824,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|m, e, d, l. two to go.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 824,
+   "e": 836,
+   "dur": 2.6,
+   "cap": "lit. nothing new.|the game docks e.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 852,
+   "e": 856,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 856,
+   "e": 866.5,
+   "dur": 3.0,
+   "cap": "medley. guess 11.",
+   "reacts": [
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 866.5,
+   "e": 872.8,
+   "dur": 3.0,
+   "cap": "one star.|I couldn't see how to build medley.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "medley kept the d.",
+    "french dropped it: mêlée."
+   ],
+   "small": [
+    "old french medlee, 'a mix'. kin: meddle."
+   ]
+  }
+ ]
+}
