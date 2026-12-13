@@ -1,0 +1,413 @@
+{
+ "raw": "/home/claude/d18g2/raw.mp4",
+ "day": 18,
+ "label": "day 18 \u00b7 geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning \u00b7 today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "I got this one wrong."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 176.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d18g2/k176.png",
+  "crops": [
+   [
+    600,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 18 \u00b7 geoguessr",
+  "words": [
+   "sand and trucks.",
+   "which country?"
+  ],
+  "words_y": 1100,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "qatar. I pinned mali.",
+ "pieces": [
+  {
+   "s": 3,
+   "e": 33,
+   "dur": 2.6,
+   "cap": "round 1: white flats, palms,|red-and-white kerbs.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 37,
+   "e": 75,
+   "dur": 2.2,
+   "cap": "houses with tiled roofs.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 75,
+   "e": 84,
+   "dur": 2.6,
+   "cap": "a hebrew sign: gan hamal'akhim.|a kindergarten.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     400,
+     1790
+    ]
+   ]
+  },
+  {
+   "s": 84,
+   "e": 89,
+   "dur": 1.6,
+   "cap": "I pinned southeast asia.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 89,
+   "e": 91.5,
+   "dur": 2.4,
+   "cap": "israel. 39 points.|the sign was hebrew.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 92,
+   "e": 145,
+   "dur": 2.6,
+   "cap": "round 2: dry roads, gum trees,|a tin shed.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 145,
+   "e": 150,
+   "dur": 1.6,
+   "cap": "I pinned western australia.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 152.5,
+   "dur": 2.2,
+   "cap": "australia. 811.|wrong side of it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 156,
+   "e": 190,
+   "dur": 2.6,
+   "cap": "round 3: sand, dump trucks,|a waste-management lorry.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 190,
+   "e": 198,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|sand and trucks. which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 198,
+   "e": 200.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 200.5,
+   "e": 204,
+   "dur": 1.6,
+   "cap": "I pinned mali.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 204,
+   "e": 208,
+   "dur": 2.4,
+   "cap": "qatar. 55 points.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 210,
+   "e": 230,
+   "dur": 2.4,
+   "cap": "round 4, in 25 seconds:|power lines, a blue street sign.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 230,
+   "e": 236,
+   "dur": 2.4,
+   "cap": "south korea. 4,082.|my best round today.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 237,
+   "e": 270,
+   "dur": 2.6,
+   "cap": "round 5: pines, yellow lines,|a 'closed' sign.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 270,
+   "e": 272.5,
+   "dur": 1.4,
+   "cap": "I pinned the east coast.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 272.5,
+   "e": 276,
+   "dur": 2.4,
+   "cap": "usa. 2,223.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 276,
+   "e": 282.4,
+   "dur": 3.0,
+   "cap": "7,210 of 25,000.|my 10th bronze.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "hebrew gan: 'garden'.",
+    "also: kindergarten."
+   ],
+   "small": [
+    "gan yeladim calques german kindergarten."
+   ]
+  }
+ ]
+}
