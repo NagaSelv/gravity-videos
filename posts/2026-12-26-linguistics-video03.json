@@ -39,5 +39,17 @@
     "categoryId": "27",
     "madeForKids": false,
     "privacy": "public"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "is6WdShBhSw",
+      "url": "https://youtube.com/shorts/is6WdShBhSw",
+      "publishAt": "2026-12-26T15:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-13T18:35:21.023Z",
+      "thumbnail": "set"
+    }
   }
 }
