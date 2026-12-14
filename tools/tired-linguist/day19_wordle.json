@@ -1,0 +1,246 @@
+{
+ "raw": "/home/claude/d19w/raw.mp4",
+ "day": 19,
+ "label": "day 19 \u00b7 wordle #2004",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2004",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2004. five guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 172.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19w/k172.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x121212",
+  "tag": "day 19 \u00b7 wordle",
+  "words": [
+   "?-I-?-?-A + T.",
+   "last guess."
+  ],
+  "words_y": 160,
+  "words_size": 100,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 260,
+  "mascot_xy": [
+   800,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 8 tomorrow?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 5.5,
+   "dur": 2.6,
+   "cap": "wordle #2004. react first.|a, t yellow. r, e, c out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 5.5,
+   "e": 22,
+   "dur": 2.6,
+   "cap": "migh, typed and deleted.|then blind: i yellow.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 22,
+   "e": 84.5,
+   "dur": 3.0,
+   "cap": "a minute of tries. tain. gour.|then gauze: a yellow again.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 90,
+   "e": 108.5,
+   "dur": 2.6,
+   "cap": "tikka: i and a.|a green at the end.",
+   "reacts": [
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 108.5,
+   "e": 170,
+   "dur": 3.0,
+   "cap": "placeholder xs. xixxa.|then pitch: i green.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 170,
+   "e": 175,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|? i ? ? a, and a t somewhere.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 175,
+   "e": 244,
+   "dur": 2.6,
+   "cap": "xixta sat there|for over a minute.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 244,
+   "e": 246,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 246,
+   "e": 250.8,
+   "dur": 3.0,
+   "cap": "vista. in six.|\"phew,\" says wordle.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 250.8,
+   "e": 252.6,
+   "dur": 2.8,
+   "cap": "streak 7. new best.|7-day streak badge.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "vista: italian, 'view'.",
+    "literally 'seen'."
+   ],
+   "small": [
+    "from vedere, latin videre. kin: vision, visit."
+   ]
+  }
+ ]
+}
