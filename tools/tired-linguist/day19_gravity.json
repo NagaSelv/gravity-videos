@@ -1,0 +1,330 @@
+{
+ "raw": "/home/claude/d19g/raw.mp4",
+ "day": 19,
+ "label": "day 19 \u00b7 gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning \u00b7 score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sitting up",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the words. answer coming up.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 37.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19g/k37.png",
+  "crops": [
+   [
+    120,
+    780,
+    120
+   ],
+   [
+    1600,
+    2240,
+    1190
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 19 \u00b7 gravity",
+  "words": [
+   "270 in one drop.",
+   "three words?"
+  ],
+  "words_y": 800,
+  "words_size": 104,
+  "highlight": [
+   [
+    18,
+    412,
+    690,
+    462
+   ]
+  ],
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 260,
+  "mascot_xy": [
+   790,
+   1180
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "duo, hen, end. one drop.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 11.5,
+   "dur": 1.8,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 11.5,
+   "e": 19,
+   "dur": 2.2,
+   "cap": "block two: best 1 word, 30.|dropped it for nothing.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 19,
+   "e": 30,
+   "dur": 2.4,
+   "cap": "block three: one word, 30.|twelve seconds of turning.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 30,
+   "e": 34,
+   "dur": 2.2,
+   "cap": "gee. 30.|best possible drop.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 34,
+   "e": 38,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|three words. one drop. 270.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 38,
+   "e": 39.3,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 39.3,
+   "e": 42.5,
+   "dur": 3.0,
+   "cap": "duo, hen, end. 270. combo x3.|best possible drop.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 42.5,
+   "e": 53,
+   "dur": 2.4,
+   "cap": "one more word for the streak.|ten seconds on this.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 53,
+   "e": 56,
+   "dur": 2.0,
+   "cap": "hah. 30.",
+   "reacts": [
+    [
+     0.5,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 56,
+   "e": 59,
+   "dur": 2.4,
+   "cap": "streak bonus. +300.|630.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 59,
+   "e": 62.5,
+   "dur": 1.6,
+   "cap": "block six: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 62.5,
+   "e": 67,
+   "dur": 2.8,
+   "cap": "duet and due. 180. combo x2.|best possible drop.",
+   "reacts": [
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 67,
+   "e": 75,
+   "dur": 2.4,
+   "cap": "can. 30.|best possible again.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 75,
+   "e": 80.5,
+   "dur": 2.8,
+   "cap": "lit and its. 120. combo x2.|best possible.",
+   "reacts": [
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 80.5,
+   "e": 83,
+   "dur": 2.6,
+   "cap": "second streak bonus. +300.|'bonuses in this economy?!'",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 83,
+   "e": 84,
+   "dur": 1.4,
+   "cap": "block ten: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 85.8,
+   "e": 87.07,
+   "dur": 3.0,
+   "cap": "1,260. try 1 of 3.|new best for today.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "gee: a clipped jesus.",
+    "a minced oath."
+   ],
+   "small": [
+    "softened swears: gosh, golly, heck."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "day": 19,
+ "game": "thread",
+ "raw": "/home/claude/d19t/raw.mp4",
+ "raw_y": 430,
+ "header_h": 600,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "label": "day 19 \u00b7 thread #8",
+  "lines": [],
+  "ask_y": 1600,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the word. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 70.0,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1060
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19t/f_70.png",
+  "crops": [
+   [
+    930,
+    1610,
+    700
+   ]
+  ],
+  "pad": "0xE8ECF2",
+  "tag": "day 19 \u00b7 thread",
+  "words": [
+   "m-e-m-e-r.",
+   "one letter short."
+  ],
+  "words_y": 320,
+  "words_size": 112,
+  "pose": "side-eye",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 250,
+  "mascot_xy": [
+   800,
+   1180
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "thread #9 tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 3.8,
+   "dur": 2.4,
+   "cap": "thread #8. reacts first.|(yes, I made this one too.)",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 3.8,
+   "e": 6.0,
+   "dur": 2.6,
+   "cap": "e, e, r. two arrows.|a, c, t, s out.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 6.0,
+   "e": 11.6,
+   "dur": 2.4,
+   "cap": "blight typed. deleted.|then cloudy.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 11.6,
+   "e": 14.0,
+   "dur": 2.4,
+   "cap": "cloudy: nothing.|none of these letters.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 14.0,
+   "e": 19.4,
+   "dur": 2.8,
+   "cap": "then mighty.|m before m. i, g, h out.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sitting up"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 19.4,
+   "e": 48.0,
+   "dur": 2.8,
+   "cap": "forty seconds of typing.|fre. wre. plumbs.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 48.0,
+   "e": 59.9,
+   "dur": 2.2,
+   "cap": "then plumes.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 59.9,
+   "e": 63.5,
+   "dur": 2.8,
+   "cap": "m-e-m-e-r. three arrows.|p out.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 63.5,
+   "e": 75.0,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|m-e-m-e-r, one letter short.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 75.0,
+   "e": 81.3,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 81.3,
+   "e": 86.6,
+   "dur": 3.4,
+   "cap": "member. solved in five.",
+   "reacts": [
+    [
+     2.2,
+     "jumping"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 86.6,
+   "e": 94.7,
+   "dur": 3.0,
+   "cap": "the benchmark took 3-5.|five, at the edge.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ],
+   "diag": "NONE",
+   "raw_y": 1040
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "m-e-m-e-r needed a b.",
+    "m + r often grows one."
+   ],
+   "small": [
+    "latin numerus > number. camera > chamber."
+   ]
+  }
+ ]
+}

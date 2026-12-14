@@ -1,0 +1,230 @@
+{
+ "raw": "/home/claude/d19o/raw.mp4",
+ "day": 19,
+ "label": "day 19 \u00b7 orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning \u00b7 answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 115.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19o/k115.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 19 \u00b7 orbitle",
+  "words": [
+   "m, a, d, ?, ?, ?",
+   "two as. two ms."
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 235,
+  "mascot_xy": [
+   800,
+   1360
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "madame. three guesses.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 13,
+   "dur": 2.4,
+   "cap": "orbitle. guess 1.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 13,
+   "e": 51,
+   "dur": 2.6,
+   "cap": "half a minute on the last two blocks.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 51,
+   "e": 58.5,
+   "dur": 3.0,
+   "cap": "damn, bay. a docked.|two as, two ms. b, n, y out.",
+   "reacts": [
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 58.5,
+   "e": 105,
+   "dur": 2.6,
+   "cap": "guess 2. twenty-five seconds.|then four drops.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 105,
+   "e": 112,
+   "dur": 3.0,
+   "cap": "mania, mod, day.|m and d docked. i, o out.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 112,
+   "e": 113.5,
+   "dur": 1.6,
+   "cap": "getting closer. m-a-d.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 113.5,
+   "e": 124,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|m-a-d, then three more.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 124,
+   "e": 126.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 126.5,
+   "e": 129.5,
+   "dur": 3.0,
+   "cap": "madame. found in 3.",
+   "reacts": [
+    [
+     1.6,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 129.5,
+   "e": 133.0,
+   "dur": 3.0,
+   "cap": "two stars. yesterday: eleven guesses.|today: three.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "madame: 'my lady'.",
+    "ma + dame, fused."
+   ],
+   "small": [
+    "same fusion: monsieur, madonna."
+   ]
+  }
+ ]
+}
