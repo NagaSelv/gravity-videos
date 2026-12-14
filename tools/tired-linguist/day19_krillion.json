@@ -1,0 +1,350 @@
+{
+ "raw": "/home/claude/d19k/raw.mp4",
+ "day": 19,
+ "label": "day 19 · krillion dive #152",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   2170
+  ]
+ ],
+ "scale": 0.726,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #152",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1480,
+  "sub": [
+   "a linguist plays krillion."
+  ],
+  "ask": "name a rare one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 23.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19k/k23.png",
+  "crops": [
+   [
+    255,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 19 · krillion",
+  "words": [
+   "a song by rihanna & co.",
+   "go rare."
+  ],
+  "words_y": 380,
+  "words_size": 80,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 240,
+  "mascot_xy": [
+   810,
+   1650
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "260. two planktons.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 13,
+   "dur": 2.2,
+   "cap": "dive #152. prompt 1: steer it|without a steering wheel.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 13,
+   "e": 22,
+   "dur": 2.4,
+   "cap": "helicopter.|schooler. 30.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 22,
+   "e": 26,
+   "dur": 2.4,
+   "cap": "prompt 2: a song by rihanna,|bruno mars, adele and co.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 26,
+   "e": 28,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|a rare song by one of them.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 28,
+   "e": 29.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 29.5,
+   "e": 47,
+   "dur": 2.6,
+   "cap": "fifteen seconds of nothing.|then picture. typed, deleted.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 47,
+   "e": 55,
+   "dur": 2.4,
+   "cap": "umbrella, with one second left.|plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 55,
+   "e": 62,
+   "dur": 2.0,
+   "cap": "prompt 3: a type of cheese|or yogurt.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 62,
+   "e": 93,
+   "dur": 2.6,
+   "cap": "camembert.|rare. 60.",
+   "reacts": [
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 93,
+   "e": 100,
+   "dur": 2.4,
+   "cap": "prompt 4: a town in france, spain,|germany, switzerland or austria.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 100,
+   "e": 107,
+   "dur": 2.4,
+   "cap": "mallorca. an island.|deleted.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 107,
+   "e": 115,
+   "dur": 2.4,
+   "cap": "paris, with two seconds left.|plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 115,
+   "e": 121,
+   "dur": 2.0,
+   "cap": "prompt 5: a job where you wear gloves.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 121,
+   "e": 134,
+   "dur": 2.6,
+   "cap": "food tester, deleted.|chemist. rare. 60.",
+   "reacts": [
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 134,
+   "e": 141,
+   "dur": 2.2,
+   "cap": "prompt 6: an animal with a double|letter, like rabbit.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 141,
+   "e": 157,
+   "dur": 2.6,
+   "cap": "gammerhead, deleted.|hammerhead. rare. 60.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.6,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 158,
+   "e": 168,
+   "dur": 2.0,
+   "cap": "prompt 7: a man-made object with legs.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 168,
+   "e": 174,
+   "dur": 2.2,
+   "cap": "tripod.|schooler. 30.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 174.5,
+   "e": 177.4,
+   "dur": 3.0,
+   "cap": "260. better than 23%.|pop and geography: no help.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "mallorca: 'the bigger one'.",
+    "menorca: 'the smaller'."
+   ],
+   "small": [
+    "latin maior, minor. islands, not cities."
+   ]
+  }
+ ]
+}
