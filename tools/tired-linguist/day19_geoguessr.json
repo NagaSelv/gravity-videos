@@ -1,0 +1,391 @@
+{
+ "raw": "/home/claude/d19gg/raw.mp4",
+ "day": 19,
+ "label": "day 19 \u00b7 geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning \u00b7 today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "I got this one wrong."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 17.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d19gg/k17.png",
+  "crops": [
+   [
+    230,
+    1620,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 19 \u00b7 geoguessr",
+  "words": [
+   "a red and gold flag.",
+   "which country?"
+  ],
+  "words_y": 1100,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "north macedonia. I pinned south america.",
+ "pieces": [
+  {
+   "s": 5,
+   "e": 14,
+   "dur": 2.4,
+   "cap": "round 1: tiled roofs,|power lines, a flat road.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 14,
+   "e": 17,
+   "dur": 2.2,
+   "cap": "a flag on a pole.",
+   "reacts": [
+    [
+     0.3,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     230,
+     1620
+    ]
+   ]
+  },
+  {
+   "s": 17,
+   "e": 19.5,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|red and gold. which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "crops": [
+    [
+     230,
+     1620
+    ]
+   ]
+  },
+  {
+   "s": 19.5,
+   "e": 21,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     230,
+     1620
+    ]
+   ]
+  },
+  {
+   "s": 21,
+   "e": 106,
+   "dur": 2.6,
+   "cap": "a minute and a half more:|a domed church, sandy lanes.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 106,
+   "e": 113,
+   "dur": 1.6,
+   "cap": "I pinned south america.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 113,
+   "e": 116.5,
+   "dur": 2.4,
+   "cap": "north macedonia. 6 points.|the flag was right there.",
+   "reacts": [
+    [
+     0.3,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 117,
+   "e": 150,
+   "dur": 2.6,
+   "cap": "round 2: sandy lanes,|walls, a look at the sun.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 156,
+   "dur": 2.6,
+   "cap": "west africa, wrong country.|senegal. 1,896.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 157,
+   "e": 219.5,
+   "dur": 2.8,
+   "cap": "round 3: a gamezilla shop,|a sign with 506 phone numbers.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 223,
+   "e": 247,
+   "dur": 2.0,
+   "cap": "lawtons, a big parking lot.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 247,
+   "e": 251,
+   "dur": 2.6,
+   "cap": "I pinned near washington.|canada. 2,017.",
+   "reacts": [
+    [
+     0.6,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 252,
+   "e": 273,
+   "dur": 2.6,
+   "cap": "round 4: rickshaws,|a sign in bengali script.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 273,
+   "e": 282.5,
+   "dur": 2.6,
+   "cap": "I pinned central india.|bangladesh. 2,227.",
+   "reacts": [
+    [
+     0.6,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 285,
+   "e": 317,
+   "dur": 2.6,
+   "cap": "round 5, a winter location:|a shopping street, autumn trees.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 317,
+   "e": 323,
+   "dur": 2.6,
+   "cap": "sweden. right country.|4,246. my best round.",
+   "reacts": [
+    [
+     0.4,
+     "jumping"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 324.5,
+   "e": 328.5,
+   "dur": 3.0,
+   "cap": "10,392 of 25,000.|my 11th bronze.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "a bengali sign:",
+    "hira enterprise."
+   ],
+   "small": [
+    "hira: 'diamond'. enterprise: english, in bengali letters."
+   ]
+  }
+ ]
+}
