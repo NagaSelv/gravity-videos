@@ -1,0 +1,22 @@
+[
+{"s": 3.0, "e": 5.8, "text": "O, M, T, A. *No word possible.*|H, A, R, W: *2 words*, 120."},
+{"s": 5.8, "e": 8.5, "text": "*MOW!* +30.|Only 1 of the 2 words."},
+{"s": 8.5, "e": 18.0, "text": "S, A, T, L. *2 words*, 180.|Turning it... and turning it..."},
+{"s": 18.0, "e": 29.8, "text": "Still looking for|*both words*..."},
+{"s": 29.8, "e": 33.0, "text": "*SAT!* +30.|1 of 2 again. Streak at 2."},
+{"s": 33.0, "e": 43.6, "text": "E, R, N, H.|*2 words*, 120. Hmm..."},
+{"s": 43.6, "e": 46.5, "text": "*NET!* +30. Streak at 3.|Still 1 word per block."},
+{"s": 46.5, "e": 51.6, "text": "D, C, O, L. *2 words*, 120.|Both would fill the streak: *+300*..."},
+{"s": 51.6, "e": 55.0, "text": "Dropped it. *No word.*|Streak gone. Ouch."},
+{"s": 55.0, "e": 67.8, "text": "F, B, A, H. *2 words*, 120.|Taking my time on this one..."},
+{"s": 67.8, "e": 71.0, "text": "*HAD* and *ADO*! Combo x2, *+120!*|Best possible drop!"},
+{"s": 71.0, "e": 82.0, "text": "C, D, N, A. Best possible:|*3 words, 270 points!*"},
+{"s": 82.0, "e": 85.0, "text": "*RAD* and *NAB*! +120.|2 of 3. Streak at 4!"},
+{"s": 85.0, "e": 95.0, "text": "R, U, C, E. *2 words*, 180.|*1 more word* for the bonus..."},
+{"s": 95.0, "e": 104.2, "text": "Come on...|*just one word*..."},
+{"s": 104.2, "e": 107.0, "text": "*HUE* and *ARC*! Combo x2, *+120.*|(The best drop was 180.)"},
+{"s": 107.0, "e": 110.4, "text": "*STREAK BONUS! +300*|450 to 750!"},
+{"s": 110.4, "e": 113.2, "text": "F, S, O, E: *no word possible.*|O, W, B, R: *2 words*, 120."},
+{"s": 113.2, "e": 115.5, "text": "*FOB!* +30.|1 of 2 to finish."},
+{"s": 115.5, "e": 118.0, "text": "*780* on try 1 of 3.|New best for today!"}
+]
