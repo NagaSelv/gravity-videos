@@ -32,5 +32,12 @@
       "thumbnail": "set"
     }
   },
-  "thumbnail": "linguistics/2026-12-15-short01-thumb.jpg"
+  "thumbnail": "linguistics/2026-12-15-short01-thumb.jpg",
+  "instagram": {
+    "account": "@thetiredlinguist",
+    "caption": "Awful once meant full of awe, and terrific meant terrifying. Both started in terror. One ended up meaning bad, the other great.\n\nWhich word do you think is drifting right now?\n\nSources: Online Etymology Dictionary (\"awful\", \"terrific\"); Mary Shelley, Frankenstein (1818 text).\n\nNarration: AI voice (creator's own voice clone).\n\n#linguistics #etymology #words #english #wordorigins",
+    "shareToFeed": true,
+    "thumbOffset": 1500,
+    "isAiGenerated": true
+  }
 }
