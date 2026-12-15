@@ -1,0 +1,378 @@
+{
+ "raw": "/home/claude/d20k/raw.mp4",
+ "day": 20,
+ "label": "day 20 · krillion dive #153",
+ "layout": "split",
+ "crops": [
+  [
+   255,
+   2170
+  ]
+ ],
+ "scale": 0.726,
+ "pad": "0x050A15",
+ "sfx": 0,
+ "accent": [
+  30,
+  90,
+  170
+ ],
+ "card": {
+  "name": "krillion",
+  "sub": "dive #153",
+  "pill": "spoiler warning · answers at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1480,
+  "sub": [
+   "a linguist plays krillion."
+  ],
+  "ask": "name a rare one in the comments. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 82.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   800
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d20k/k82.png",
+  "crops": [
+   [
+    255,
+    1500,
+    140
+   ]
+  ],
+  "pad": "0x050A15",
+  "tag": "day 20 · krillion",
+  "words": [
+   "a language without",
+   "-an, -ish or -ese."
+  ],
+  "words_y": 380,
+  "words_size": 80,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 240,
+  "mascot_xy": [
+   810,
+   1650
+  ],
+  "dim": 1.0
+ },
+ "end_s": 2.0,
+ "end_line": "200. one zero.",
+ "pieces": [
+  {
+   "s": 2,
+   "e": 6,
+   "dur": 2.2,
+   "cap": "dive #153. prompt 1: something|designed to spray water.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 6,
+   "e": 22.5,
+   "dur": 2.6,
+   "cap": "fighting the keyboard.|seventeen seconds gone.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 22.5,
+   "e": 28.5,
+   "dur": 2.0,
+   "cap": "toy gun. typed, deleted.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 28.5,
+   "e": 35,
+   "dur": 2.6,
+   "cap": "hose, with one second left.|garden hose. plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 35,
+   "e": 50.5,
+   "dur": 2.6,
+   "cap": "prompt 2: a movie with a female|lead. 1,000+ imdb votes.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 50.5,
+   "e": 58,
+   "dur": 2.4,
+   "cap": "shark girl. typed, deleted.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 58,
+   "e": 65.5,
+   "dur": 2.6,
+   "cap": "sluen, with one second left.|nothing landed. 0.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 65.5,
+   "e": 72.5,
+   "dur": 2.0,
+   "cap": "prompt 3: a way to move on foot.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 72.5,
+   "e": 80,
+   "dur": 2.2,
+   "cap": "trot.|schooler. 30.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 80,
+   "e": 84,
+   "dur": 2.4,
+   "cap": "prompt 4: a real language not|ending in -an, -ish or -ese.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 84,
+   "e": 86.8,
+   "dur": 2.4,
+   "cap": "this is where I ask you.|a rare one.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 86.8,
+   "e": 88.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 88.5,
+   "e": 94,
+   "dur": 2.6,
+   "cap": "tamil.|rare. 60.",
+   "reacts": [
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 94,
+   "e": 100.5,
+   "dur": 2.0,
+   "cap": "prompt 5: an animal with spots|or stripes.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 100.5,
+   "e": 116.5,
+   "dur": 2.6,
+   "cap": "tasmanian. typed, deleted.|then ten seconds of nothing.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 116.5,
+   "e": 126,
+   "dur": 2.6,
+   "cap": "leopard, with one second left.|plankton. 10.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 126,
+   "e": 134.5,
+   "dur": 2.0,
+   "cap": "prompt 6: a fictional restaurant,|café or bar.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 134.5,
+   "e": 144,
+   "dur": 2.6,
+   "cap": "café nervosa.|rare. 60.",
+   "reacts": [
+    [
+     1.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 144,
+   "e": 150,
+   "dur": 2.0,
+   "cap": "prompt 7: something that|physically retracts.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 150,
+   "e": 159.5,
+   "dur": 2.6,
+   "cap": "turtle head, cut to turtle.|schooler. 30.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 160.5,
+   "e": 163.9,
+   "dur": 3.0,
+   "cap": "200. better than 14%.|choked on the first two.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "tamil: no -an, -ish, -ese.",
+    "one of singapore's official four."
+   ],
+   "small": [
+    "with english, malay and mandarin."
+   ]
+  }
+ ]
+}
