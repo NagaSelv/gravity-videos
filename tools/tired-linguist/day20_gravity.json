@@ -1,0 +1,347 @@
+{
+ "raw": "/home/claude/d20g/raw.mp4",
+ "day": 20,
+ "label": "day 20 · gravity high score challenge",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  862,
+  740
+ ],
+ "mascot_size": 210,
+ "accent": [
+  0,
+  140,
+  170
+ ],
+ "card": {
+  "name": "gravity",
+  "sub": "high score challenge",
+  "pill": "spoiler warning · score at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1070,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the three words.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 75.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   760
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d20g/k75.png",
+  "crops": [
+   [
+    120,
+    780,
+    120
+   ],
+   [
+    1600,
+    2240,
+    1190
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 20 · gravity",
+  "words": [
+   "best drop: 270.",
+   "I found 120."
+  ],
+  "words_y": 800,
+  "words_size": 104,
+  "highlight": [
+   [
+    18,
+    412,
+    690,
+    462
+   ]
+  ],
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 260,
+  "mascot_xy": [
+   790,
+   1180
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "three words. 270. find them?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 4,
+   "dur": 1.8,
+   "cap": "block one: no word possible.|dropped it.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 4,
+   "e": 7,
+   "dur": 2.0,
+   "cap": "block two: best possible 120.|mow. 30.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 7,
+   "e": 28,
+   "dur": 2.6,
+   "cap": "block three: best possible 180.|twenty seconds of turning.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 28,
+   "e": 31,
+   "dur": 2.0,
+   "cap": "sat. 30.",
+   "reacts": [
+    [
+     0.5,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 31,
+   "e": 45,
+   "dur": 2.6,
+   "cap": "block four: best possible 180.|net. 30.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     2.0,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 45,
+   "e": 53,
+   "dur": 2.2,
+   "cap": "block five: best possible 120.|dropped it for nothing.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.3,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 53,
+   "e": 67,
+   "dur": 2.4,
+   "cap": "block six. streak gone.|fourteen seconds on this one.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 67,
+   "e": 71,
+   "dur": 2.6,
+   "cap": "had and ado. 120. combo x2.|best possible drop.",
+   "reacts": [
+    [
+     0.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 71,
+   "e": 78,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|three words. one drop. 270.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 78,
+   "e": 81.5,
+   "dur": 1.4,
+   "cap": "last chance to look.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 81.5,
+   "e": 85,
+   "dur": 3.0,
+   "cap": "rad and nab. 120.|best was 270. I found two.",
+   "reacts": [
+    [
+     0.7,
+     "unimpressed"
+    ],
+    [
+     2.0,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 85,
+   "e": 103.5,
+   "dur": 2.6,
+   "cap": "one more word for the streak.|nineteen seconds on this.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 103.5,
+   "e": 106.5,
+   "dur": 2.6,
+   "cap": "hue and arc. 120.|best possible was 180.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 106.5,
+   "e": 109,
+   "dur": 2.4,
+   "cap": "streak bonus. +300.|750.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 109,
+   "e": 111,
+   "dur": 1.4,
+   "cap": "block nine: no word possible.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 111,
+   "e": 116.3,
+   "dur": 2.2,
+   "cap": "block ten: best possible 120.|fob. 30.",
+   "reacts": [
+    [
+     1.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 116.5,
+   "e": 118.1,
+   "dur": 3.0,
+   "cap": "780. try 1 of 3.|new best for today. average.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "ado: once 'at do'.",
+    "at = to."
+   ],
+   "small": [
+    "northern middle english, from norse.",
+    "much ado = much to do."
+   ]
+  }
+ ]
+}
