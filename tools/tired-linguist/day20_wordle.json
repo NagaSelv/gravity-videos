@@ -1,0 +1,263 @@
+{
+ "raw": "/home/claude/d20w/raw.mp4",
+ "day": 20,
+ "label": "day 20 · wordle #2005",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2005",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2005. four guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 140.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d20w/k140.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x121212",
+  "tag": "day 20 · wordle",
+  "words": [
+   "axire: not a word.",
+   "one letter to fix."
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "side-eye",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 9 tomorrow?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 5.5,
+   "dur": 2.6,
+   "cap": "wordle #2005. react first.|r, e, a yellow. c, t out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 5.5,
+   "e": 21,
+   "dur": 2.6,
+   "cap": "then arena. a green.|r, e yellow. n out.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 21,
+   "e": 57,
+   "dur": 2.6,
+   "cap": "migh, typed and deleted.|twice.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 57,
+   "e": 65,
+   "dur": 2.4,
+   "cap": "then blimp. i green.|b, l, m, p out.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 65,
+   "e": 98,
+   "dur": 2.6,
+   "cap": "axi. sat there thirty seconds.|deleted.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 98,
+   "e": 105,
+   "dur": 2.6,
+   "cap": "pairs. i, r green.|a yellow. p, s out.",
+   "reacts": [
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 105,
+   "e": 130,
+   "dur": 2.6,
+   "cap": "a-?-i-r-e. one letter.|axire typed. not a word.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 130,
+   "e": 172,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|axire sat there a minute.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 172,
+   "e": 175.5,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 175.5,
+   "e": 180.3,
+   "dur": 3.0,
+   "cap": "afire. in five.|\"great,\" says wordle.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 180.5,
+   "e": 183.4,
+   "dur": 2.8,
+   "cap": "streak 8. new best.|8 of 14 to the next badge.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "afire: a- once meant 'on'.",
+    "on fire > afire."
+   ],
+   "small": [
+    "fine after a verb: 'the hut is afire.'",
+    "not before a noun: *'an afire hut.'"
+   ]
+  }
+ ]
+}
