@@ -1,0 +1,243 @@
+{
+ "raw": "/home/claude/d20o/raw.mp4",
+ "day": 20,
+ "label": "day 20 · orbitle",
+ "layout": "scaled",
+ "sfx": 0.3,
+ "pad": "0x0A0A16",
+ "header": "old",
+ "mascot_xy": [
+  934,
+  560
+ ],
+ "mascot_size": 140,
+ "accent": [
+  200,
+  120,
+  0
+ ],
+ "card": {
+  "name": "orbitle",
+  "sub": "inside gravity",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1510,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 100.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   700
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/d20o/k100.png",
+  "crops": [
+   [
+    560,
+    1700,
+    140
+   ]
+  ],
+  "pad": "0x0A0A16",
+  "tag": "day 20 · orbitle",
+  "words": [
+   "a, r, ?, y, ?, ?",
+   "e, g, l to place."
+  ],
+  "words_y": 1280,
+  "words_size": 96,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 235,
+  "mascot_xy": [
+   800,
+   1360
+  ],
+  "dim": 0.92
+ },
+ "end_s": 2.0,
+ "end_line": "argyle. three guesses.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 20,
+   "dur": 2.4,
+   "cap": "orbitle. guess 1.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 20,
+   "e": 40.5,
+   "dur": 2.6,
+   "cap": "forty seconds. four drops.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 40.5,
+   "e": 48,
+   "dur": 3.4,
+   "cap": "rant, hoe, tar.|r, a, e orbit. n, t, h, o out.",
+   "reacts": [
+    [
+     1.0,
+     "hopeful"
+    ],
+    [
+     2.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 48,
+   "e": 75.5,
+   "dur": 2.6,
+   "cap": "guess 2. ten seconds of turning.|then four drops.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 75.5,
+   "e": 83,
+   "dur": 3.4,
+   "cap": "tray, aye, gal.|a, r, y docked. g, l orbit.",
+   "reacts": [
+    [
+     1.0,
+     "sitting up"
+    ],
+    [
+     2.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 83,
+   "e": 110,
+   "dur": 2.6,
+   "cap": "guess 3. a minute before|the first drop.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 110,
+   "e": 147,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|a-r-?-y-?-? with e, g, l.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 147,
+   "e": 156,
+   "dur": 1.4,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 156,
+   "e": 159,
+   "dur": 3.0,
+   "cap": "argyle. found in 3.",
+   "reacts": [
+    [
+     1.4,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 159,
+   "e": 162.4,
+   "dur": 3.0,
+   "cap": "two stars. +25 gravitons.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "argyle: a place first.",
+    "argyll, in scotland."
+   ],
+   "small": [
+    "gaelic earra-ghàidheal:",
+    "'coast of the gaels'."
+   ]
+  }
+ ]
+}
