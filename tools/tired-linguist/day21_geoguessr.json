@@ -1,0 +1,426 @@
+{
+ "raw": "/home/claude/g21g/raw.mp4",
+ "day": 21,
+ "label": "day 21 · geoguessr",
+ "layout": "split",
+ "crops": [
+  [
+   600,
+   1990
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x1A1438",
+ "sfx": 0,
+ "accent": [
+  215,
+  70,
+  60
+ ],
+ "card": {
+  "name": "geoguessr",
+  "sub": "daily challenge",
+  "pill": "spoiler warning · today's locations"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 1440,
+  "sub": [
+   "the sun fooled me."
+  ],
+  "ask": "which country? answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 278.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   560
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/g21g/k278.png",
+  "crops": [
+   [
+    230,
+    1620,
+    140
+   ]
+  ],
+  "pad": "0x1A1438",
+  "tag": "day 21 · geoguessr",
+  "words": [
+   "\"atenção.\"",
+   "which country?"
+  ],
+  "words_y": 1100,
+  "words_size": 100,
+  "highlight": [],
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 340,
+  "mascot_xy": [
+   720,
+   1300
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "13th bronze. 8,458.",
+ "pieces": [
+  {
+   "s": 4,
+   "e": 26,
+   "dur": 2.2,
+   "cap": "round 1: \"regalos y novedades.\"|spanish, then.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 26,
+   "e": 45,
+   "dur": 2.4,
+   "cap": "\"meche ponce presidenta,\"|painted on a wall.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 45,
+   "e": 58,
+   "dur": 1.8,
+   "cap": "misc. lupita.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 58,
+   "e": 64,
+   "dur": 1.4,
+   "cap": "I pinned near mexico city.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 64,
+   "e": 69,
+   "dur": 2.2,
+   "cap": "mexico. 4,395.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 72,
+   "e": 156,
+   "dur": 2.4,
+   "cap": "round 2: jumbo.|astron energy.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 156,
+   "e": 168,
+   "dur": 1.6,
+   "cap": "I pinned west africa.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 168,
+   "e": 172,
+   "dur": 2.2,
+   "cap": "south africa. 133.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 174,
+   "e": 240,
+   "dur": 2.6,
+   "cap": "round 3: entel.|\"estación de servicio villarroel.\"",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 240,
+   "e": 251,
+   "dur": 1.6,
+   "cap": "I pinned northern peru.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 251,
+   "e": 254,
+   "dur": 2.2,
+   "cap": "bolivia. 1,065.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 254,
+   "e": 268,
+   "dur": 2.4,
+   "cap": "round 4: the sun in the north.|so, southern hemisphere?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 268,
+   "e": 282,
+   "dur": 3.0,
+   "cap": "the sign said \"atenção.\"|I should have read it.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 282,
+   "e": 336,
+   "dur": 2.6,
+   "cap": "this is where I ask you.|\"atenção.\" which country?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 336,
+   "e": 346,
+   "dur": 1.6,
+   "cap": "I pinned peru.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 346,
+   "e": 353,
+   "dur": 2.4,
+   "cap": "portugal. 18 points.",
+   "reacts": [
+    [
+     0.4,
+     "falling over"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 354,
+   "e": 458,
+   "dur": 2.8,
+   "cap": "round 5, a winter location:|bayview motel. greens.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 458,
+   "e": 470,
+   "dur": 1.6,
+   "cap": "I pinned new zealand.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 470,
+   "e": 475,
+   "dur": 2.2,
+   "cap": "new zealand. 2,847.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ],
+   "crops": [
+    [
+     970,
+     2360
+    ]
+   ]
+  },
+  {
+   "s": 476,
+   "e": 481.3,
+   "dur": 3.0,
+   "cap": "8,458 of 25,000.|my 13th bronze.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     290,
+     1680
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "atenção, not atención.",
+    "ã: a nasal vowel."
+   ],
+   "small": [
+    "portuguese -ção = spanish -ción.",
+    "the tilde began as a tiny n."
+   ]
+  }
+ ]
+}
