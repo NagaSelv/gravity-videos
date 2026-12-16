@@ -169,7 +169,11 @@ const matches = (r) => {
 };
 
 const GAMES = [["Orbitle","orbitle"],["Wordle","wordle"],["Krillion","krillion"],["GeoGuessr","geoguessr"],["Thread","thread"],["Limina","limina"],["Gravity","gravity"]];
+// Non-puzzle formats, recognised by the post file's name before any game name is looked for.
+const FORMATS = [["Edu Shorts", /linguistics-short/], ["Long-form", /linguistics-video/], ["Weekly recap", /-week\d+/]];
 function gameOf(title, file) {
+  const f = FORMATS.find(([, re]) => re.test(file || ""));
+  if (f) return f[0];
   const s = `${title || ""} ${file || ""}`.toLowerCase();
   const g = GAMES.find(([, k]) => s.includes(k));
   return g ? g[0] : "Other";
@@ -312,7 +316,7 @@ function exportCsv() {
 function renderGames() {
   if (!data) return;
   const present = new Set(data.rows.map((r) => r.game));
-  const games = ["All", ...GAMES.map(([g]) => g).filter((g) => present.has(g)), ...(present.has("Other") ? ["Other"] : [])];
+  const games = ["All", ...GAMES.map(([g]) => g), ...FORMATS.map(([g]) => g), "Other"].filter((g) => g === "All" || present.has(g));
   $("games").innerHTML = `<span class="muted" style="align-self:center">Game</span>` + games.map((g) => `<button class="chip ${g === game ? "on" : ""}" data-g="${esc(g)}">${esc(g)}</button>`).join("");
 }
 

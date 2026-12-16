@@ -333,6 +333,21 @@ export async function buildStats() {
   }
   const usedTt = new Set();
 
+  // TikToks uploaded straight to Buffer carry no repo path; match those by caption instead:
+  // their first line also appears in the post file (Instagram caption, YouTube title or description).
+  const norm = (x) => String(x || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+  const strings = (o) => (typeof o === "string" ? [o] : o && typeof o === "object" ? Object.entries(o).filter(([k]) => k !== "results").flatMap(([, v]) => strings(v)) : []);
+  const postText = new Map(posts.map((p) => [p, norm(strings(p).join(" "))]));
+  const captionMatch = (p, rowBrand) => {
+    const text = postText.get(p);
+    const when = new Date(p.publishAt || 0).getTime();
+    return tt.posts
+      .filter((t) => !t.video && !usedTt.has(t.id) && (!rowBrand || t.brand === rowBrand))
+      .map((t) => ({ t, key: norm(String(t.title || "").split("\n")[0]).slice(0, 40) }))
+      .filter(({ t, key }) => key.length >= 20 && text.includes(key) && Math.abs(new Date(t.date).getTime() - when) < 3 * 864e5)
+      .sort((a, b) => Math.abs(new Date(a.t.date) - when) - Math.abs(new Date(b.t.date) - when))[0]?.t || null;
+  };
+
   const rows = [];
   for (const p of posts) {
     const res = p.results || {};
@@ -345,7 +360,7 @@ export async function buildStats() {
     // A post file whose YouTube upload was deleted (and replaced) doesn't take the TikTok numbers.
     const ytDeleted = ytRes && yt.stats[ytRes.videoId]?.state === "deleted";
     const candidates = ytDeleted ? [] : (ttByVideo.get(videoKey(repoPathOf(p.video || p.videoUrl))) || []).filter((t) => !usedTt.has(t.id));
-    const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || null;
+    const ttPost = candidates.find((t) => t.brand === rowBrand) || candidates[0] || (ytDeleted ? null : captionMatch(p, rowBrand)) || null;
     if (ttPost) usedTt.add(ttPost.id);
     const ytS = ytRes ? yt.stats[ytRes.videoId] || {} : {};
     const igS = igRes ? ig.stats[igRes.mediaId] || {} : {};
