@@ -27,5 +27,17 @@
     "shareToFeed": true,
     "thumbOffset": 2500,
     "isAiGenerated": true
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "Xski9pgxCdk",
+      "url": "https://youtube.com/shorts/Xski9pgxCdk",
+      "publishAt": "2026-12-22T15:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-16T04:48:30.185Z",
+      "thumbnail": "set"
+    }
   }
 }
