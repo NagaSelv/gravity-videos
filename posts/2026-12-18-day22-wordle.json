@@ -6,7 +6,14 @@
     "channel": "@thetiredlinguist",
     "title": "Wordle #2007: ?-R-O-?-? plus M and O, one guess left · Day 22 #wordle",
     "description": "Wordle #2007, last guess: R and O green, an M and a second O still to place. What's the word? Comment your guess.\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: six guesses, streak 10, a new best.\n\nI also make a daily word puzzle: https://liminawordgame.com/thread?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day22w\n\n#Shorts #wordle #wordle2007 #wordgame #wordpuzzle #dailypuzzle #nytgames",
-    "tags": ["the tired linguist", "wordle", "wordle 2007", "wordle today", "daily word puzzle", "linguistics"],
+    "tags": [
+      "the tired linguist",
+      "wordle",
+      "wordle 2007",
+      "wordle today",
+      "daily word puzzle",
+      "linguistics"
+    ],
     "categoryId": "20",
     "madeForKids": false,
     "privacy": "public"
@@ -16,5 +23,17 @@
     "shareToFeed": true,
     "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day22_wordle_thumb.png",
     "caption": "Wordle #2007: ?-R-O-?-? plus M and O, one guess left\nDay 22 · Wordle #2007\n\nLast guess: R and O green, an M and a second O still to place. What's the word? Comment your guess.\n\nI also make a daily word puzzle: liminawordgame.com/thread\n\n#wordle #wordle2007 #wordgame #wordpuzzle #dailypuzzle #nytgames #linguistics #phonology #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "ajhcqRor70c",
+      "url": "https://youtube.com/shorts/ajhcqRor70c",
+      "publishAt": "2026-12-18T12:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-17T10:09:22.195Z",
+      "thumbnail": "set"
+    }
   }
 }
