@@ -1,0 +1,251 @@
+{
+ "raw": "/home/claude/w22/raw.mp4",
+ "day": 22,
+ "label": "day 22 · wordle #2007",
+ "layout": "split",
+ "crops": [
+  [
+   520,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x121212",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2007",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2007. five guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 230.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w22/k230.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x121212",
+  "tag": "day 22 · wordle",
+  "words": [
+   "one guess left.",
+   "?-r-o-?-? plus m, o."
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 11 tomorrow?",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 5,
+   "dur": 2.6,
+   "cap": "wordle #2007. react, again.|r yellow. e, a, c, t out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 5,
+   "e": 33,
+   "dur": 2.6,
+   "cap": "migh. fri. deleted.|then frown. r, o green.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ],
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 33,
+   "e": 82,
+   "dur": 2.8,
+   "cap": "sui. glu. gli. deleted.|then glibs. all grey.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 82,
+   "e": 123,
+   "dur": 2.6,
+   "cap": "then muddy.|m yellow. u, d, y out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 123,
+   "e": 196,
+   "dur": 2.8,
+   "cap": "xrom. xroxm. xromp. xromx.|typed. deleted.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 196,
+   "e": 205,
+   "dur": 2.4,
+   "cap": "then promo.|r, o green. m, o yellow.",
+   "reacts": [
+    [
+     1.0,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 205,
+   "e": 240,
+   "dur": 2.6,
+   "cap": "can you do better?|?-r-o-?-?, m and o to place.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 240,
+   "e": 245.3,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 245.3,
+   "e": 255.6,
+   "dur": 3.4,
+   "cap": "vroom. phew. six.|streak kept going.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.6,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 255.8,
+   "e": 259.2,
+   "dur": 2.8,
+   "cap": "streak 10. new best.|23 played, 83% won.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "vroom: an odd start.",
+    "english words don't begin vr-."
+   ],
+   "small": [
+    "sound words break the rules:",
+    "vroom, zhoosh, pfft."
+   ]
+  }
+ ]
+}
