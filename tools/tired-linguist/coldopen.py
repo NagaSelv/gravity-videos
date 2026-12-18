@@ -271,12 +271,21 @@ def render_thumb(th, accent, out, bare=False):
 
 
 # ---------- end card with one extra line ----------
-def end_card(endcard, line, out):
+def end_card(endcard, line, out, play=None):
+    """play = own-game line under the end line, e.g. ['play thread free', 'liminawordgame.com/thread']."""
     im = Image.open(endcard).convert('RGB')
+    d = ImageDraw.Draw(im)
     if line:
-        d = ImageDraw.Draw(im)
         f = fraunces(60, 600)
         tw = d.textlength(line, font=f)
         d.text(((W - tw) / 2, 1400), line, font=f, fill=NAVY)
+    if play:
+        a, b = play
+        fa = font(INTER_B, 40); fb = fraunces(58, 600)
+        wa = d.textlength(a, font=fa); wb = d.textlength(b, font=fb)
+        bw = max(wa, wb) + 100; x0 = (W - bw) / 2
+        d.rounded_rectangle((x0, 1540, x0 + bw, 1730), 36, fill=(232, 228, 244))
+        d.text(((W - wa) / 2, 1568), a, font=fa, fill=(138, 62, 196))
+        d.text(((W - wb) / 2, 1630), b, font=fb, fill=NAVY)
     im.save(out)
     return out

@@ -325,7 +325,7 @@ XY = (1080 - OUTSZ - 34, 282)
 REACTIONS = ('sitting up', 'side-eye', 'falling over', 'jumping', 'sweating', 'yawn', 'unimpressed', 'hopeful')
 
 
-def apply(silent, pieces, durs, t0, wd, xy=None, size=None):
+def apply(silent, pieces, durs, t0, wd, xy=None, size=None, round_mask=False):
     """Overlay the mascot on `silent` in place. pieces = spec pieces (with optional react/react_at),
     durs = their output durations, t0 = output time where the first piece starts.
     Returns [(absolute time, pose)] for the reaction sound effects."""
@@ -339,8 +339,15 @@ def apply(silent, pieces, durs, t0, wd, xy=None, size=None):
         t += d
     render(events, t, f'{wd}/mascot.mp4', size=size)
     tmp = silent.replace('.mp4', '_m.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', f'{wd}/mascot.mp4', '-filter_complex',
-                    f"[1:v]setpts=PTS-STARTPTS+{t0:.3f}/TB[m];[0:v][m]overlay={xy[0]}:{xy[1]}:"
+    mask_in, mask_f = [], ''
+    if round_mask:   # round corners for a mascot drawn over the game (not over the cream header)
+        from PIL import Image as _I, ImageDraw as _D
+        big = _I.new('L', (size * 4, size * 4), 0); _D.Draw(big).ellipse((4, 4, size * 4 - 5, size * 4 - 5), fill=255)
+        big.resize((size, size), _I.LANCZOS).save(f'{wd}/mascot_mask.png')
+        mask_in = ['-loop', '1', '-i', f'{wd}/mascot_mask.png']
+        mask_f = "[mm];[2:v]format=gray[ma];[mm]format=rgba[mr];[mr][ma]alphamerge"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', f'{wd}/mascot.mp4', *mask_in, '-filter_complex',
+                    f"[1:v]setpts=PTS-STARTPTS+{t0:.3f}/TB{mask_f}[m];[0:v][m]overlay={xy[0]}:{xy[1]}:"
                     f"enable='between(t,{t0:.3f},{t0 + t - 0.02:.3f})':eof_action=pass,format=yuv420p[v]",
                     '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', tmp],
                    check=True)

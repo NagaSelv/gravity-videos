@@ -140,13 +140,14 @@ def header(caption, state, path):
     d = ImageDraw.Draw(im)
     import mascot
     if state == 'NONE':   # Thread: the game's own diagram stays on screen in the play, no strip
-        d.text((66, 266), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
+        ly, cy = (266, 318) if not FULL else (HEADER_H - 202, HEADER_H - 158)
+        d.text((66, ly), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
         lines = (caption.split('|') if caption else [])[:2]
-        size = 64; maxw = mascot.XY[0] - 66 - 20
+        size = 64; maxw = (mascot.XY[0] if not FULL else W - 40) - 66 - 20
         while size > 44 and any(d.textlength(l, font=fraunces(size)) > maxw for l in lines):
             size -= 2
         for i, line in enumerate(lines):
-            d.text((66, 318 + 76 * i + (64 - size) // 2), line, font=fraunces(size), fill=NAVY)
+            d.text((66, cy + 76 * i + (64 - size) // 2), line, font=fraunces(size), fill=NAVY)
         im.save(path); return
     d.text((66, 266), f'day {DAY} · {GAME}', font=inter(35), fill=GREY)
     lines = (caption.split('|') if caption else [])[:2]
@@ -195,7 +196,31 @@ def opening_card(path, aside):
     im.save(path)
 
 
-HOOK_MASCOT = 500, (290, 600)   # size, top-left on the hook card
+HOOK_MASCOT = 500, (290, 600)
+
+# Full layout (Thread from Day 24, decided 18 Dec): short header, the whole game area
+# ("THREAD #N · GUESS N" line down to the bottom keyboard row) scaled to fit below it,
+# on the page's own background; the mascot moves into the game area, right of the Guess button.
+FULL = None            # None, or dict(crop=[y0, h], bg=(r,g,b), mascot_xy=(x,y), mascot_size=n)
+
+
+def full_geom(crop):
+    y0, h = crop; gh = H - HEADER_H
+    sc = min(1.0, gh / h); gw = round(1080 * sc) // 2 * 2; ghh = round(h * sc) // 2 * 2
+    return y0, h, gw, ghh, gh
+
+
+def full_filter(crop):
+    y0, h, gw, ghh, gh = full_geom(crop)
+    c = '0x%02x%02x%02x' % tuple(FULL['bg'])
+    return f"crop=1080:{h}:0:{y0},scale={gw}:{ghh},pad=1080:{gh}:{(1080 - gw) // 2}:0:color={c}"
+
+
+def full_frame(rawf, crop=None):
+    y0, h, gw, ghh, gh = full_geom(crop or FULL['crop'])
+    g = rawf.crop((0, y0, 1080, y0 + h)).resize((gw, ghh), Image.LANCZOS)
+    im = Image.new('RGB', (1080, gh), tuple(FULL['bg'])); im.paste(g, ((1080 - gw) // 2, 0))
+    return im   # size, top-left on the hook card
 
 
 def hook_card(path, hook):
@@ -266,6 +291,17 @@ def main(spec_path, out_path):
     global RAW_Y, HEADER_H, GAME
     HEADER_H = spec.get('header_h', HEADER_H); GAME = spec.get('game', GAME)
     DAY = spec.get('day', DAY); RAW = spec.get('raw', RAW); RAW_Y = spec.get('raw_y', RAW_Y)
+    global FULL
+    if spec.get('layout') == 'full':
+        HEADER_H = spec.get('header_h', 330)
+        crop = spec.get('crop', [380, 1680])
+        bg = spec.get('bg')
+        if not bg:   # sample the page background beside the panel, mid-recording
+            b = subprocess.run(['ffmpeg', '-v', 'error', '-ss', '1', '-i', RAW, '-frames:v', '1', '-f', 'rawvideo',
+                                '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+            bg = Image.frombytes('RGB', (1080, 2400), b).getpixel((6, crop[0] + 200))
+        FULL = dict(crop=crop, bg=tuple(bg), mascot_xy=tuple(spec.get('mascot_xy', (884, 580))),
+                    mascot_size=spec.get('mascot_size', 170))
     OUT = os.path.splitext(out_path)[0] + '_build'; os.makedirs(OUT, exist_ok=True)
     for k, d in spec.get('diagrams', {}).items():
         im = Image.open(d['img']).convert('RGB')
@@ -297,7 +333,8 @@ def main(spec_path, out_path):
         run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{s:.3f}', '-t', f'{e - s:.3f}', '-i', RAW,
              '-loop', '1', '-i', hdr[(p['cap'], p['diag'])],
              '-filter_complex',
-             f"[0:v]setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,crop=1080:{H - HEADER_H}:0:{p.get('raw_y', RAW_Y)}[g];"
+             f"[0:v]setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,"
+             + (full_filter(p.get('crop', FULL['crop'])) if FULL else f"crop=1080:{H - HEADER_H}:0:{p.get('raw_y', RAW_Y)}") + "[g];"
              f"[1:v]fps=30,format=yuv420p[h];[h][g]vstack,trim=duration={dur_out:.3f},setsar=1,format=yuv420p[v]",
              '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', f])
         seg_files.append(f)
@@ -312,7 +349,8 @@ def main(spec_path, out_path):
         header('|'.join(co['rewind'].get('lines', ['rewind.', 'how I got here.'])), co['rewind'].get('diag', 'S0'),
                f'{OUT}/hdr_rw.png')
         files = [coldopen.render_coldopen(co, accent, f'{OUT}/c_cold.mp4', spec.get('thumb') if co.get('style') == 'thumb' else None),
-                 coldopen.render_rewind(co, RAW, RAW_Y, f'{OUT}/hdr_rw.png', f'{OUT}/c_rewind.mp4', header_h=HEADER_H)] + seg_files
+                 coldopen.render_rewind(co, RAW, RAW_Y, f'{OUT}/hdr_rw.png', f'{OUT}/c_rewind.mp4', header_h=HEADER_H,
+                                       **(dict(game_fn=full_frame, end_xy=FULL['mascot_xy'], end_size=FULL['mascot_size']) if FULL else {}))] + seg_files
     elif 'hook' in spec:
         spec['open_s'] = spec['hook']['dur']
         files = [hook_clip(spec['hook'], f'{OUT}/c_hook.mp4')] + seg_files
@@ -337,7 +375,7 @@ def main(spec_path, out_path):
         files.append(still(f'{OUT}/note{j}.png', n['dur'], f'c_note{j}'))
     if spec.get('end_line'):
         import coldopen
-        files.append(still(coldopen.end_card(ENDCARD, spec['end_line'], f'{OUT}/end.png'), spec['end_s'], 'c_end'))
+        files.append(still(coldopen.end_card(ENDCARD, spec['end_line'], f'{OUT}/end.png', spec.get('end_play')), spec['end_s'], 'c_end'))
     else:
         files.append(still(ENDCARD, spec['end_s'], 'c_end'))
     with open(f'{OUT}/list.txt', 'w') as fh:
@@ -347,7 +385,8 @@ def main(spec_path, out_path):
     if spec.get('mascot', True):
         import mascot
         durs = [p.get('dur') or (p['e'] - p['s']) / p.get('speed', 1) for p in spec['pieces']]
-        sfx_events = mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT)
+        sfx_events = mascot.apply(f'{OUT}/silent.mp4', spec['pieces'], durs, spec['open_s'], OUT,
+                                  **(dict(xy=FULL['mascot_xy'], size=FULL['mascot_size'], round_mask=True) if FULL else {}))
         if spec.get('hook', {}).get('sfx', True) and 'hook' in spec:
             sfx_events = [(0.05, spec['hook']['pose'])] + sfx_events
         if co:
