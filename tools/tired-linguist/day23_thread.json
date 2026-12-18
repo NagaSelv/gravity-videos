@@ -1,0 +1,286 @@
+{
+ "day": 23,
+ "game": "thread",
+ "raw": "/home/claude/t23/rec.mp4",
+ "raw_y": 430,
+ "header_h": 600,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "label": "day 23 · thread #12",
+  "lines": [],
+  "ask_y": 1600,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the word. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 85.3,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1060
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/t23/f85.png",
+  "crops": [
+   [
+    900,
+    1610,
+    700
+   ]
+  ],
+  "pad": "0xE8ECF2",
+  "tag": "day 23 · thread",
+  "words": [
+   "e-n-n-e-l.",
+   "which letter first?"
+  ],
+  "words_y": 320,
+  "words_size": 100,
+  "pose": "thinking",
+  "pose_t": 1.2,
+  "pose_frame_t": 1.4,
+  "mascot_size": 250,
+  "mascot_xy": [
+   800,
+   1180
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "another puzzle tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 8.2,
+   "dur": 2.6,
+   "cap": "thread #12. reach, then preach.|(yes, I made this one too.)",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 8.2,
+   "e": 12,
+   "dur": 2.4,
+   "cap": "e before e. one arrow.|p, r, a, c, h out.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 12,
+   "e": 21.8,
+   "dur": 2.0,
+   "cap": "then sounds.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 21.8,
+   "e": 25,
+   "dur": 2.4,
+   "cap": "n before n. one arrow.|s, o, u, d out.",
+   "reacts": [
+    [
+     0.8,
+     "hopeful"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 25,
+   "e": 38.5,
+   "dur": 2.4,
+   "cap": "briney: not in the word list.",
+   "reacts": [
+    [
+     0.4,
+     "side-eye"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 38.5,
+   "e": 44,
+   "dur": 2.2,
+   "cap": "brainy: not in it either.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 44,
+   "e": 80,
+   "dur": 2.8,
+   "cap": "half a minute.|n. f. fli. flum. deleted.",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ],
+    [
+     1.5,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 80,
+   "e": 83.5,
+   "dur": 1.8,
+   "cap": "then talent.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 83.5,
+   "e": 85.6,
+   "dur": 2.8,
+   "cap": "great. three arrows. t out.|e-n-n-e-l, one letter short.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 85.6,
+   "e": 88.2,
+   "dur": 2.6,
+   "cap": "your guess?|I went with f.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 88.2,
+   "e": 89.0,
+   "dur": 2.4,
+   "cap": "fennel. f out.|wrong first letter.",
+   "reacts": [
+    [
+     0.5,
+     "falling over"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 89.0,
+   "e": 90.0,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 90.0,
+   "e": 96.0,
+   "dur": 3.2,
+   "cap": "kennel. solved in five.|should have picked k first.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 96.0,
+   "e": 97.2,
+   "dur": 2.8,
+   "cap": "the benchmark took 3-5.|in with the pack, just.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     1.8,
+     "yawn"
+    ]
+   ],
+   "diag": "NONE",
+   "raw_y": 980
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "kennel: latin canis, 'dog'.",
+    "fennel: latin fenum, 'hay'."
+   ],
+   "small": [
+    "fennel = 'little hay'.",
+    "one letter apart, no relation."
+   ]
+  }
+ ]
+}
