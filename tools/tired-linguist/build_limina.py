@@ -261,7 +261,7 @@ def hook_clip(hook, out):
     return out
 
 
-def note_card(path, big, small):
+def note_card(path, big, small, play=None):
     im = Image.new('RGB', (W, H), CREAM)
     d = ImageDraw.Draw(im)
     # from Day 12: short notes (one insight + one tie-back) get larger type
@@ -276,6 +276,8 @@ def note_card(path, big, small):
     y += 40
     for line in small:
         d.text((96, y), line, font=fs, fill=GREY); y += sl
+    if play:
+        import coldopen; coldopen.play_panel(im, play)
     im.save(path)
 
 
@@ -371,7 +373,7 @@ def main(spec_path, out_path):
         im.save(f'{OUT}/card{j}.png')
         files.append(still(f'{OUT}/card{j}.png', c['dur'], f'c_card{j}'))
     for j, n in enumerate(spec['notes']):
-        note_card(f'{OUT}/note{j}.png', n['big'], n['small'])
+        note_card(f'{OUT}/note{j}.png', n['big'], n['small'], spec.get('end_play'))
         files.append(still(f'{OUT}/note{j}.png', n['dur'], f'c_note{j}'))
     if spec.get('end_line'):
         import coldopen

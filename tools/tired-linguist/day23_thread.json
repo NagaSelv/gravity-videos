@@ -3,7 +3,6 @@
  "game": "thread",
  "raw": "/home/claude/t23/rec.mp4",
  "raw_y": 430,
- "header_h": 600,
  "accent": [
   138,
   62,
@@ -267,7 +266,10 @@
     ]
    ],
    "diag": "NONE",
-   "raw_y": 980
+   "crop": [
+    700,
+    1590
+   ]
   }
  ],
  "notes": [
@@ -282,5 +284,10 @@
     "one letter apart, no relation."
    ]
   }
+ ],
+ "layout": "full",
+ "end_play": [
+  "play thread free",
+  "liminawordgame.com/thread"
  ]
 }
