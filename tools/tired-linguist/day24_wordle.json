@@ -1,0 +1,34 @@
+{
+ "raw": "/home/claude/w24/raw.mp4", "day": 24, "label": "day 24 · wordle #2009",
+ "layout": "split", "crops": [[520, 1720]], "scale": 1.0, "pad": "0x121212", "sfx": 0,
+ "accent": [83, 141, 78],
+ "card": {"name": "wordle", "sub": "#2009", "pill": "spoiler warning · answer at the end"},
+ "coldopen": {
+  "style": "thumb", "dur": 3.0, "pill_at": 1.3, "pose": "thinking", "pose_t": 0.6, "ask_y": 590,
+  "sub": ["wordle #2009. three guesses in."], "ask": "comment your guess. answer at the end.",
+  "rewind": {"dur": 0.6, "from": 80.0, "to": 0.0, "lines": ["rewind.", "how I got here."], "arrow_fill": [250, 245, 233]},
+  "push": 0.06, "push_centre": [540, 1200]
+ },
+ "thumb": {
+  "img": "/home/claude/w24/k80.png", "crops": [[530, 1650, 780]], "pad": "0x121212",
+  "tag": "day 24 · wordle", "words": ["s-?-?-c-k.", "which two letters?"],
+  "words_y": 160, "words_size": 90, "pose": "thinking", "pose_t": 0.6,
+  "mascot_size": 220, "mascot_xy": [850, 130], "dim": 0.95
+ },
+ "end_s": 2.0, "end_line": "streak 13 tomorrow?",
+ "pieces": [
+  {"s": 0, "e": 16.0, "dur": 3.0, "cap": "wordle #2009. creak.|k green. c yellow.", "reacts": [[0.3, "focused"], [2.0, "hopeful"]]},
+  {"s": 16.0, "e": 34.5, "dur": 2.8, "cap": "then sonic.|s green. c still yellow.", "reacts": [[0.3, "focused"], [1.8, "sitting up"]]},
+  {"s": 34.5, "e": 58.5, "dur": 2.8, "cap": "sl. eleven seconds.|then slick.", "reacts": [[0.3, "thinking"], [1.8, "focused"]]},
+  {"s": 58.5, "e": 66.5, "dur": 2.6, "cap": "s-?-?-c-k.|l and i out.", "reacts": [[1.2, "sitting up"]]},
+  {"s": 66.5, "e": 72.0, "dur": 2.2, "cap": "x as a placeholder.|sxxck.", "reacts": [[0.3, "side-eye"]]},
+  {"s": 72.0, "e": 88.5, "dur": 2.8, "cap": "your guess?|two letters to find.", "reacts": [[0.3, "thinking"], [1.6, "sweating"]]},
+  {"s": 88.5, "e": 90.3, "dur": 1.6, "cap": "last chance to guess.", "reacts": [[0.2, "sweating"]]},
+  {"s": 90.3, "e": 97.5, "dur": 3.4, "cap": "stuv. no. stuck.|in four. splendid.", "reacts": [[0.3, "focused"], [1.8, "jumping"]]},
+  {"s": 99.0, "e": 103.0, "dur": 3.0, "cap": "streak 12. new best.|two more to the 14-day badge.", "reacts": [[0.3, "hopeful"], [1.8, "yawn"]]}
+ ],
+ "notes": [
+  {"dur": 5.5, "big": ["'I'm stuck': not a verb here.", "an adjectival passive."],
+   "small": ["test: 'very stuck', 'unstuck'.", "sxxck sat there 18 seconds."]}
+ ]
+}
