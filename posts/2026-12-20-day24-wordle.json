@@ -6,7 +6,14 @@
     "channel": "@thetiredlinguist",
     "title": "Wordle #2009: S-?-?-C-K, which two letters? · Day 24 #wordle",
     "description": "Wordle #2009 after three guesses: S-?-?-C-K, with R, E, A, O, N, I and L out. Which two letters fill the gap? Comment your guess.\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: solved in four, streak 12, a new best. Two more to the 14-day badge.\n\nI also make a daily word puzzle: https://liminawordgame.com/thread?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day24w\n\n#Shorts #wordle #wordle2009 #wordgame #wordpuzzle #dailypuzzle #nytgames",
-    "tags": ["the tired linguist", "wordle", "wordle 2009", "wordle today", "daily word puzzle", "linguistics"],
+    "tags": [
+      "the tired linguist",
+      "wordle",
+      "wordle 2009",
+      "wordle today",
+      "daily word puzzle",
+      "linguistics"
+    ],
     "categoryId": "20",
     "madeForKids": false,
     "privacy": "public"
@@ -16,5 +23,17 @@
     "shareToFeed": true,
     "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day24_wordle_thumb.png",
     "caption": "Wordle #2009: S-?-?-C-K, which two letters?\nDay 24 · Wordle #2009\n\nAfter three guesses: S-?-?-C-K, with R, E, A, O, N, I and L out. Which two letters fill the gap? Comment your guess.\n\nI also make a daily word puzzle: liminawordgame.com/thread\n\n#wordle #wordle2009 #wordgame #wordpuzzle #dailypuzzle #nytgames #linguistics #syntax #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "MXLuzzRhvfA",
+      "url": "https://youtube.com/shorts/MXLuzzRhvfA",
+      "publishAt": "2026-12-20T12:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-19T01:54:03.096Z",
+      "thumbnail": "set"
+    }
   }
 }
