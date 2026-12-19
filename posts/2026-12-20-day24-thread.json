@@ -6,7 +6,13 @@
     "channel": "@thetiredlinguist",
     "title": "All six letters, U-R-L-E and two Ps: what order? · Day 24 · Thread #13",
     "description": "Thread daily word puzzle, weekend edition: three guesses in, all six letters found. U-R-L comes before E, and two Ps come before E too. What's the word? Comment it.\n\nPlay Thread free: https://liminawordgame.com/thread?utm_source=youtube&utm_medium=social&utm_campaign=tiredlinguist&utm_content=day24\n\nA year of daily puzzles, played tiredly by a linguist who builds word games. Today: solved in four, back to beating the crowd.\n\n#Shorts #thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame",
-    "tags": ["the tired linguist", "thread word game", "daily word puzzle", "word game", "linguistics"],
+    "tags": [
+      "the tired linguist",
+      "thread word game",
+      "daily word puzzle",
+      "word game",
+      "linguistics"
+    ],
     "categoryId": "20",
     "madeForKids": false,
     "privacy": "public"
@@ -16,5 +22,17 @@
     "shareToFeed": true,
     "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/day24_thread_thumb.png",
     "caption": "All six letters, U-R-L-E and two Ps. What order?\nDay 24 · Thread #13\n\nThread daily word puzzle, weekend edition: three guesses in, all six letters found. What's the word? Comment it.\n\nI made this game. Play it free: liminawordgame.com/thread\n\n#thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame #linguistics #phonology #thetiredlinguist"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "i80WQRDk1Iw",
+      "url": "https://youtube.com/shorts/i80WQRDk1Iw",
+      "publishAt": "2026-12-20T00:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-19T01:51:43.431Z",
+      "thumbnail": "set"
+    }
   }
 }
