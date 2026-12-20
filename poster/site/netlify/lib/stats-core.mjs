@@ -216,6 +216,7 @@ function brandOf(s) {
   if (s.includes("limina")) return "Limina";
   if (s.includes("gravity")) return "Gravity";
   if (s.includes("tired")) return "The Tired Linguist";
+  if (/linguist ?explains/.test(s)) return "Linguist Explains";
   return "Other";
 }
 

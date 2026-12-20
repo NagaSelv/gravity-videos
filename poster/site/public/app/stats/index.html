@@ -48,8 +48,8 @@
   .note{border-left:3px solid var(--warn);padding:8px 12px;border-radius:6px;margin-bottom:14px;font-size:.9rem;background:color-mix(in srgb,var(--warn) 8%,transparent)}
   .hidden{display:none}
   /* chart: series colors validated (light + dark, all-pairs) */
-  :root{--s1:#257de0;--s2:#f47230;--s3:#00b894;--grid:#ecebe6}
-  @media (prefers-color-scheme:dark){:root{--s1:#338ced;--s2:#e76624;--s3:#00a888;--grid:#2b2f34}}
+  :root{--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--grid:#ecebe6}
+  @media (prefers-color-scheme:dark){:root{--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--grid:#2b2f34}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
   .chart-head{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:10px}
   .chart-head h2{font-size:1rem;margin:0 auto 0 0}
@@ -184,6 +184,7 @@ function brandFromText(s) {
   if (s.includes("limina")) return "Limina";
   if (s.includes("gravity")) return "Gravity";
   if (s.includes("tired")) return "The Tired Linguist";
+  if (/linguist ?explains/.test(s)) return "Linguist Explains";
   return "Other";
 }
 
@@ -192,6 +193,7 @@ function brandOf(r) {
   if (s.includes("limina")) return "Limina";
   if (s.includes("gravity")) return "Gravity";
   if (s.includes("tired")) return "The Tired Linguist";
+  if (/linguist ?explains/.test(s)) return "Linguist Explains";
   return "Other";
 }
 
@@ -322,7 +324,8 @@ function renderGames() {
 
 function renderChips() {
   renderGames();
-  const brands = ["All", ...new Set(data.rows.map((r) => r.brand))];
+  const ORDER = ["The Tired Linguist", "Linguist Explains", "Limina", "Gravity", "Other"];
+  const brands = ["All", ...[...new Set(data.rows.map((r) => r.brand))].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b))];
   $("chips").innerHTML = brands.map((b) => `<button class="chip ${b === brand ? "on" : ""}" data-b="${esc(b)}">${esc(b)}</button>`).join("");
 }
 
@@ -381,7 +384,7 @@ const METRICS = [["views", "Views"], ["likes", "Likes"], ["comments", "Comments"
 const SERIES_COLOR = {
   none: { All: "var(--s1)" },
   platform: { youtube: "var(--s1)", instagram: "var(--s2)", tiktok: "var(--s3)" },
-  account: { "The Tired Linguist": "var(--s1)", Gravity: "var(--s2)", Limina: "var(--s3)", Other: "var(--muted)" },
+  account: { "The Tired Linguist": "var(--s1)", Gravity: "var(--s2)", Limina: "var(--s3)", "Linguist Explains": "var(--s4)", Other: "var(--muted)" },
 };
 const PLAT_LABEL = Object.fromEntries(PLATS.map(([k, l]) => [k, l]));
 let chartMode = "publish", split = "none", range = "30", plats = new Set(PLATS.map(([k]) => k)), asTable = false;
@@ -408,7 +411,7 @@ function dayList(minDay, maxDay) {
 
 function seriesKeyOrder() {
   if (split === "platform") return PLATS.map(([k]) => k).filter((k) => plats.has(k));
-  if (split === "account") return ["The Tired Linguist", "Gravity", "Limina", "Other"];
+  if (split === "account") return ["The Tired Linguist", "Gravity", "Limina", "Linguist Explains", "Other"];
   return ["All"];
 }
 
