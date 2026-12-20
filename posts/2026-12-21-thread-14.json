@@ -23,5 +23,13 @@
     "caption": "Weekend puzzle: just E → R after two guesses… what's this word? 🤔 Thread, weekend puzzle 14: our new daily word game where arrows show the order of your letters 🧵 Weekends are a harder word. The founder's solve, in 4. Could you beat it?\n\nPlay free at liminawordgame.com/thread (link in bio)\n\n#thread #wordgame #wordpuzzle #dailypuzzle #brainteaser #puzzlegame #wordle #puzzles",
     "shareToFeed": true,
     "isAiGenerated": false
+  },
+  "results": {
+    "youtube:@liminawordgame": {
+      "status": "failed",
+      "error": "/api/channels: 500",
+      "attempts": 1,
+      "lastTry": "2026-12-20T06:56:41.281Z"
+    }
   }
 }
