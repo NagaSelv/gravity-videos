@@ -34,5 +34,12 @@
       "thumbnail": "failed",
       "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
     }
+  },
+  "instagram": {
+    "account": "@linguistexplains",
+    "caption": "Orange lost its N on the way to English. Sanskrit nāraṅga, Persian nārang, Arabic nāranj, Spanish naranja. But Italian and French heard the N as part of the word for \"a\". English did it too: a napron became an apron, a nadder an adder, and an ewte became a newt.\n\nWhat other word do you think split this way?\n\nSources: Etymonline (orange, apron, adder, newt); Wikipedia (Orange (word)); wordorigins.org (Orange).\n\nNarration: AI voice (creator's own voice clone).\n\n#etymology #linguistics #wordorigins #english #language",
+    "shareToFeed": true,
+    "thumbOffset": 2500,
+    "isAiGenerated": true
   }
 }

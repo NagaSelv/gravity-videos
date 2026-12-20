@@ -35,5 +35,12 @@
       "thumbnail": "failed",
       "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
     }
+  },
+  "instagram": {
+    "account": "@linguistexplains",
+    "caption": "In Indonesian, Christmas is a Portuguese word: Natal. Portuguese igreja became gereja (church), padre became paderi (priest), mesa became meja (table), garfo became garpu (fork), manteiga became mentega (butter), queijo became keju (cheese), camisa became kemeja (shirt). In Malaysia, the dictionary says Krismas, but it lists Hari Natal too.\n\nSelamat Hari Natal! Which word surprised you?\n\nSources: Wikipedia (Christmas in Indonesia; List of Malay loanwords; Indonesian language); BiblioAsia, Oliveira 2023; PRPM Kamus Dewan (Krismas), Kamus Pelajar (Hari Natal).\n\nNarration: AI voice (creator's own voice clone).\n\n#etymology #linguistics #indonesian #christmas #language",
+    "shareToFeed": true,
+    "thumbOffset": 5000,
+    "isAiGenerated": true
   }
 }

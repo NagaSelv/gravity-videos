@@ -33,5 +33,12 @@
       "thumbnail": "failed",
       "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
     }
+  },
+  "instagram": {
+    "account": "@linguistexplains",
+    "caption": "Happy New Year! Point to the year ahead. In Aymara, spoken in the Andes, you'd point behind you: nayra (eye, front) also means the past, qhipa (back) means the future. Speakers filmed in northern Chile gestured forward for the past and back over the shoulder for the future. One suggested reason: Aymara grammar marks what you witnessed, and nobody has seen the future.\n\nWhatever 2027 brings, it's sneaking up behind you.\n\nSources: Núñez & Sweetser 2006, Cognitive Science; WALS 77A (Aymara, Hardman 1986).\n\nNarration: AI voice (creator's own voice clone).\n\n#linguistics #newyear #aymara #language #andes",
+    "shareToFeed": true,
+    "thumbOffset": 3300,
+    "isAiGenerated": true
   }
 }
