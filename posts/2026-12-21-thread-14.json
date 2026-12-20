@@ -26,10 +26,13 @@
   },
   "results": {
     "youtube:@liminawordgame": {
-      "status": "failed",
-      "error": "/api/channels: 500",
-      "attempts": 1,
-      "lastTry": "2026-12-20T06:56:41.281Z"
+      "status": "scheduled",
+      "channel": "Limina Word Game",
+      "videoId": "jAFmSHK0kEM",
+      "url": "https://youtube.com/shorts/jAFmSHK0kEM",
+      "publishAt": "2026-12-21T08:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-20T07:16:32.162Z"
     }
   }
 }
