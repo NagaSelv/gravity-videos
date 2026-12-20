@@ -1,0 +1,112 @@
+[
+{
+"s": 3.0,
+"e": 5.5,
+"text": "S, E, G, N. Hmm.|*No word possible* on block 1."
+},
+{
+"s": 5.5,
+"e": 8.3,
+"text": "S, E, P, N. Best possible:|*2 words!* 180 points!"
+},
+{
+"s": 8.3,
+"e": 11.0,
+"text": "*SEEN* and *SEE!* +180.|*Best possible drop!*"
+},
+{
+"s": 11.0,
+"e": 20.8,
+"text": "E, N, A, H. *1 word*, 30.|Where does it go?"
+},
+{
+"s": 20.8,
+"e": 23.5,
+"text": "*HAS!* +30.|*Best possible drop!*"
+},
+{
+"s": 23.5,
+"e": 26.8,
+"text": "D, G, T, I.|Best possible: *2 words*, 180."
+},
+{
+"s": 26.8,
+"e": 29.0,
+"text": "*GIN.* +30.|One of the two."
+},
+{
+"s": 29.0,
+"e": 46.3,
+"text": "H, E, N, W. *3 words*, 360!|*1 more* for the +300 bonus..."
+},
+{
+"s": 46.3,
+"e": 49.5,
+"text": "*TEEN* and *TEE!* +180.|Two of the three."
+},
+{
+"s": 49.5,
+"e": 52.0,
+"text": "*STREAK BONUS +300!*|*720!*"
+},
+{
+"s": 52.0,
+"e": 55.0,
+"text": "I, E, M, N:|*no word possible.*"
+},
+{
+"s": 55.0,
+"e": 57.0,
+"text": "N, O, T, E.|Best possible: *2 words*, 180."
+},
+{
+"s": 57.0,
+"e": 59.5,
+"text": "*MIN* and *NET!* +120.|*840!*"
+},
+{
+"s": 59.5,
+"e": 77.5,
+"text": "L, S, H, A. *1 word*, 60.|I can't see it..."
+},
+{
+"s": 77.5,
+"e": 80.0,
+"text": "Dropped it... *no word.*|Streak gone."
+},
+{
+"s": 80.0,
+"e": 91.0,
+"text": "D, U, I, T. *2 words*, 120.|Come on..."
+},
+{
+"s": 91.0,
+"e": 94.0,
+"text": "*DOE.* +30.|One of the two."
+},
+{
+"s": 94.0,
+"e": 110.0,
+"text": "Last block: A, H, L, S.|*4 WORDS* for *960 points!*"
+},
+{
+"s": 110.0,
+"e": 130.0,
+"text": "Where do *four words* go?|Think... think..."
+},
+{
+"s": 130.0,
+"e": 141.0,
+"text": "Still can't see it..."
+},
+{
+"s": 141.0,
+"e": 144.0,
+"text": "*HAT.* +30.|One word of the four. Ouch."
+},
+{
+"s": 144.0,
+"e": 146.3,
+"text": "*900* on my first try.|That 960 got away."
+}
+]
