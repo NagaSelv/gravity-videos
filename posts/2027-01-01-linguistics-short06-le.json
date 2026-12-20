@@ -29,7 +29,7 @@
       "publishAt": "2027-01-01T15:00:00.000Z",
       "privacy": "private",
       "uploadedAt": "2026-12-20T09:08:26.969Z",
-      "thumbnailAttempts": 1,
+      "thumbnailAttempts": 2,
       "thumbnail": "failed",
       "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
     }
