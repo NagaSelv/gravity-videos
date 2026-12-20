@@ -27,5 +27,19 @@
     "categoryId": "27",
     "madeForKids": false,
     "privacy": "public"
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "n3Y1LsSbYU8",
+      "url": "https://youtube.com/shorts/n3Y1LsSbYU8",
+      "publishAt": "2026-12-26T15:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-20T09:08:15.181Z",
+      "thumbnailAttempts": 1,
+      "thumbnail": "failed",
+      "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
+    }
   }
 }

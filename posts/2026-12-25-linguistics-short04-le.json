@@ -21,5 +21,19 @@
     "madeForKids": false,
     "privacy": "public"
   },
-  "thumbnail": "linguistics/2026-12-25-short04-thumb.jpg"
+  "thumbnail": "linguistics/2026-12-25-short04-thumb.jpg",
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "iBLDd-zgWug",
+      "url": "https://youtube.com/shorts/iBLDd-zgWug",
+      "publishAt": "2026-12-25T15:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-20T09:08:04.493Z",
+      "thumbnailAttempts": 1,
+      "thumbnail": "failed",
+      "thumbnailError": "YouTube refused the thumbnail: The authenticated user doesn't have permissions to upload and set custom video thumbnails."
+    }
+  }
 }
