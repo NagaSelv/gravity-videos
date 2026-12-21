@@ -1,0 +1,239 @@
+{
+ "raw": "/home/claude/n275/raw.mp4",
+ "day": 26,
+ "label": "day 26 \u00b7 275 daily #24",
+ "layout": "split",
+ "crops": [
+  [
+   205,
+   2060
+  ]
+ ],
+ "scale": 0.745,
+ "pad": "0xF6EFD9",
+ "sfx": 0,
+ "accent": [
+  232,
+  160,
+  20
+ ],
+ "card": {
+  "name": "275",
+  "sub": "number merge puzzle",
+  "pill": "spoiler warning \u00b7 solution ahead"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "how would you drop it? comment.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 20.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/n275/f20.png",
+  "crops": [
+   [
+    1050,
+    2025,
+    660
+   ]
+  ],
+  "pad": "0xF6EFD9",
+  "tag": "day 26 \u00b7 275",
+  "words": [
+   "one drop left.",
+   "one 275 to go."
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "another puzzle tomorrow.",
+ "pieces": [
+  {
+   "s": 0.8,
+   "e": 6.3,
+   "dur": 3.0,
+   "cap": "275, daily #24. five drops.|32 must touch 243.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 6.3,
+   "e": 7.8,
+   "dur": 2.6,
+   "cap": "16 on 16: 32.|32 meets 243. 275.",
+   "reacts": [
+    [
+     0.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 7.8,
+   "e": 9.5,
+   "dur": 1.8,
+   "cap": "one star.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 9.5,
+   "e": 12.5,
+   "dur": 2.8,
+   "cap": "8 on 8: 16. 16 on 16: 32.|275 number two.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 12.5,
+   "e": 14,
+   "dur": 1.6,
+   "cap": "two stars.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 14,
+   "e": 17.8,
+   "dur": 2.4,
+   "cap": "an 81 onto two 81s.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 17.8,
+   "e": 19.8,
+   "dur": 2.6,
+   "cap": "three 81s: 243.|then a 16 on top.",
+   "reacts": [
+    [
+     0.4,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 19.8,
+   "e": 20.6,
+   "dur": 2.8,
+   "cap": "your guess?|one drop left. one 275 to go.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 20.6,
+   "e": 22.8,
+   "dur": 2.8,
+   "cap": "16 on 16: 32.|third 275.",
+   "reacts": [
+    [
+     0.8,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 22.8,
+   "e": 24.2,
+   "dur": 1.8,
+   "cap": "three stars.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 24.2,
+   "e": 26.3,
+   "dur": 3.2,
+   "cap": "perfect. three 275s.|first try.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "275 in french:",
+    "deux cent soixante-quinze."
+   ],
+   "small": [
+    "literally 'two hundred sixty-fifteen'.",
+    "a leftover of counting in twenties."
+   ]
+  }
+ ]
+}
