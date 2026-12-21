@@ -5,11 +5,11 @@
  "layout": "split",
  "crops": [
   [
-   205,
+   150,
    2060
   ]
  ],
- "scale": 0.745,
+ "scale": 0.8,
  "pad": "0xF6EFD9",
  "sfx": 0,
  "accent": [
@@ -249,5 +249,6 @@
    110,
    0
   ]
- ]
+ ],
+ "header": "compact"
 }

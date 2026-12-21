@@ -15,6 +15,7 @@ import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, HDR = 1080, 1920, 260   # HDR is 530 for the Day 5+ layout (spec "hook")
+HOFF = 0   # header "compact" (275, 21 Dec): HDR 380, header text and mascot moved up by 150
 CREAM, NAVY, GREY = (250, 245, 233), (19, 32, 60), (72, 80, 107)
 FR = '/home/claude/tl/fonts/Fraunces.ttf'
 INTER = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
@@ -38,13 +39,13 @@ def run(cmd):
 def header_v2(label, cap, path):
     import mascot
     im = Image.new('RGB', (W, HDR), CREAM); d = ImageDraw.Draw(im)
-    d.text((66, 266), label, font=ImageFont.truetype(INTER, 35), fill=GREY)
+    d.text((66, 266 - HOFF), label, font=ImageFont.truetype(INTER, 35), fill=GREY)
     lines = (cap.split('|') if cap else [])[:2]
     size = 64; maxw = mascot.XY[0] - 66 - 20
     while size > 44 and any(d.textlength(l, font=fr(size)) > maxw for l in lines):
         size -= 2
     for i, line in enumerate(lines):
-        d.text((66, 318 + 76 * i + (64 - size) // 2), line, font=fr(size), fill=NAVY)
+        d.text((66, 318 - HOFF + 76 * i + (64 - size) // 2), line, font=fr(size), fill=NAVY)
     im.save(path)
 
 
@@ -143,7 +144,7 @@ def note_card(path, big, small, play=None):
 
 
 def main(spec_path, out):
-    global HDR
+    global HDR, HOFF
     sp = json.load(open(spec_path)); raw = sp['raw']
     wd = os.path.splitext(out)[0] + '_build'; os.makedirs(wd, exist_ok=True)
     co = sp.get('coldopen')
@@ -151,6 +152,10 @@ def main(spec_path, out):
     global MAXW
     if v2:
         HDR = 530 if sp.get('header', 'v2') == 'v2' else 260
+        if sp.get('header') == 'compact':   # v2 header, 150 px shorter: more room for the game
+            HDR, HOFF = 380, 150
+            import mascot as _m
+            sp.setdefault('mascot_xy', [_m.XY[0], _m.XY[1] - HOFF])
         sp['open_s'] = co['dur'] + co['rewind'].get('dur', 0.6) if co else sp['hook']['dur']
         if HDR == 260:
             MAXW = W - 66 - 50   # mascot isn't in the header, so captions can use the full width
@@ -184,7 +189,7 @@ def main(spec_path, out):
         import coldopen, mascot
         accent = tuple(sp.get('accent', NAVY))
         rw = co['rewind']
-        (header_v2 if HDR == 530 else header)(sp['label'], '|'.join(rw.get('lines', ['rewind.', 'how I got here.'])),
+        (header_v2 if HDR in (530, 380) else header)(sp['label'], '|'.join(rw.get('lines', ['rewind.', 'how I got here.'])),
                                                f'{wd}/hdr_rw.png')
         def game_fn(rawf):   # same layout as the pieces ('scaled' or 'split')
             bg = Image.new('RGB', (W, H - HDR), tuple(int(sp.get('pad', '0x0A0A16')[i:i + 2], 16) for i in (2, 4, 6)))
@@ -209,7 +214,7 @@ def main(spec_path, out):
         parts = [still(f'{wd}/open.png', sp.get('open_s', 3.0), 'c_open')]
     for i, p in enumerate(sp['pieces']):
         if p['cap'] not in headers:
-            headers[p['cap']] = f'{wd}/hdr{len(headers):02d}.png'; (header_v2 if v2 and HDR == 530 else header)(sp['label'], p['cap'], headers[p['cap']])
+            headers[p['cap']] = f'{wd}/hdr{len(headers):02d}.png'; (header_v2 if v2 and HDR in (530, 380) else header)(sp['label'], p['cap'], headers[p['cap']])
         s, e = p['s'], p['e']; dur = p.get('dur') or (e - s) / p.get('speed', 1); speed = (e - s) / dur
         f = f'{wd}/seg{i:02d}.mp4'
         run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{s:.3f}', '-t', f'{e - s:.3f}', '-i', raw,
