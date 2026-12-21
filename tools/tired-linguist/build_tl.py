@@ -125,7 +125,7 @@ def hook_clip(c, h, day, wd):
     return out, h['dur']
 
 
-def note_card(path, big, small):
+def note_card(path, big, small, play=None):
     # from Day 12: short notes (one insight + one tie-back) get larger type
     short = len(big) + len(small) <= 3
     bs, bl, ss, sl = (74, 92, 44, 60) if short else (66, 82, 38, 54)
@@ -137,6 +137,8 @@ def note_card(path, big, small):
     y += 40
     for line in small:
         d.text((96, y), line, font=ImageFont.truetype(INTER, ss), fill=GREY); y += sl
+    if play:   # own-game panel, as on Thread videos (spec "end_play")
+        import coldopen; coldopen.play_panel(im, play)
     im.save(path)
 
 
@@ -218,11 +220,11 @@ def main(spec_path, out):
              '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', '30', f])
         parts.append((f, dur, s, speed))
     for j, n in enumerate(sp.get('notes', [])):
-        note_card(f'{wd}/note{j}.png', n['big'], n['small'])
+        note_card(f'{wd}/note{j}.png', n['big'], n['small'], sp.get('end_play'))
         parts.append(still(f'{wd}/note{j}.png', n['dur'], f'c_note{j}'))
     if sp.get('end_line'):
         import coldopen
-        parts.append(still(coldopen.end_card(ENDCARD, sp['end_line'], f'{wd}/end.png'), sp.get('end_s', 2.5), 'c_end'))
+        parts.append(still(coldopen.end_card(ENDCARD, sp['end_line'], f'{wd}/end.png', sp.get('end_play')), sp.get('end_s', 2.5), 'c_end'))
     else:
         parts.append(still(ENDCARD, sp.get('end_s', 2.5), 'c_end'))
     with open(f'{wd}/list.txt', 'w') as fh:

@@ -274,12 +274,15 @@ def render_thumb(th, accent, out, bare=False):
 def play_panel(im, play):
     """Own-game panel (game name + URL), same spot on the linguist's note and the end card."""
     d = ImageDraw.Draw(im)
-    a, b = play
+    a, b = play[:2]
+    # optional colours (game's own): play[2] panel fill, play[3] top-line colour, as [r, g, b]
+    fill = tuple(play[2]) if len(play) > 2 else (232, 228, 244)
+    acc = tuple(play[3]) if len(play) > 3 else (138, 62, 196)
     fa = font(INTER_B, 40); fb = fraunces(58, 600)
     wa = d.textlength(a, font=fa); wb = d.textlength(b, font=fb)
     bw = max(wa, wb) + 100; x0 = (W - bw) / 2
-    d.rounded_rectangle((x0, 1540, x0 + bw, 1730), 36, fill=(232, 228, 244))
-    d.text(((W - wa) / 2, 1568), a, font=fa, fill=(138, 62, 196))
+    d.rounded_rectangle((x0, 1540, x0 + bw, 1730), 36, fill=fill)
+    d.text(((W - wa) / 2, 1568), a, font=fa, fill=acc)
     d.text(((W - wb) / 2, 1630), b, font=fb, fill=NAVY)
 
 
