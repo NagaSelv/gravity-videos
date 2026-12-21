@@ -86,7 +86,7 @@
    "s": 0.8,
    "e": 6.3,
    "dur": 3.0,
-   "cap": "daily #24: three 275s, five drops.|32 next to 243 makes 275.",
+   "cap": "daily #24: make three 275s.|each 275 is one star.",
    "reacts": [
     [
      0.3,
@@ -98,7 +98,7 @@
    "s": 6.3,
    "e": 7.8,
    "dur": 2.6,
-   "cap": "16 + 16 merge: 32.|next to 243. 275.",
+   "cap": "16 + 16 merge: 32.|32 next to 243 makes 275.",
    "reacts": [
     [
      0.8,
@@ -110,7 +110,7 @@
    "s": 7.8,
    "e": 9.5,
    "dur": 1.8,
-   "cap": "one star.",
+   "cap": "first star.",
    "reacts": [
     [
      0.3,
@@ -122,7 +122,7 @@
    "s": 9.5,
    "e": 12.5,
    "dur": 2.8,
-   "cap": "8 + 8: 16. 16 + 16: 32.|275 number two.",
+   "cap": "8 + 8: 16. 16 + 16: 32.|next to the other 243.",
    "reacts": [
     [
      0.3,
@@ -138,7 +138,7 @@
    "s": 12.5,
    "e": 14,
    "dur": 1.6,
-   "cap": "two stars.",
+   "cap": "second star.",
    "reacts": [
     [
      0.3,
@@ -198,7 +198,7 @@
    "s": 22.8,
    "e": 24.2,
    "dur": 1.8,
-   "cap": "three stars.",
+   "cap": "third star.",
    "reacts": [
     [
      0.3,
@@ -210,7 +210,7 @@
    "s": 24.2,
    "e": 26.3,
    "dur": 3.2,
-   "cap": "perfect. three 275s.|first try.",
+   "cap": "perfect. three stars.|five drops, first try.",
    "reacts": [
     [
      0.3,
