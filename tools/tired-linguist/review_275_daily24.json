@@ -86,7 +86,7 @@
    "s": 0.8,
    "e": 6.3,
    "dur": 3.0,
-   "cap": "275, daily #24. five drops.|32 must touch 243.",
+   "cap": "daily #24: three 275s, five drops.|32 next to 243 makes 275.",
    "reacts": [
     [
      0.3,
@@ -98,7 +98,7 @@
    "s": 6.3,
    "e": 7.8,
    "dur": 2.6,
-   "cap": "16 on 16: 32.|32 meets 243. 275.",
+   "cap": "16 + 16 merge: 32.|next to 243. 275.",
    "reacts": [
     [
      0.8,
@@ -122,7 +122,7 @@
    "s": 9.5,
    "e": 12.5,
    "dur": 2.8,
-   "cap": "8 on 8: 16. 16 on 16: 32.|275 number two.",
+   "cap": "8 + 8: 16. 16 + 16: 32.|275 number two.",
    "reacts": [
     [
      0.3,
@@ -150,7 +150,7 @@
    "s": 14,
    "e": 17.8,
    "dur": 2.4,
-   "cap": "an 81 onto two 81s.",
+   "cap": "an 81 onto an 81.",
    "reacts": [
     [
      0.3,
@@ -162,7 +162,7 @@
    "s": 17.8,
    "e": 19.8,
    "dur": 2.6,
-   "cap": "three 81s: 243.|then a 16 on top.",
+   "cap": "81 + 81: 243.|then a 16 on top.",
    "reacts": [
     [
      0.4,
@@ -186,7 +186,7 @@
    "s": 20.6,
    "e": 22.8,
    "dur": 2.8,
-   "cap": "16 on 16: 32.|third 275.",
+   "cap": "16 + 16: 32.|third 275.",
    "reacts": [
     [
      0.8,
