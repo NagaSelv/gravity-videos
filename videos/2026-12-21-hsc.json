@@ -1,0 +1,112 @@
+[
+{
+"s": 3.0,
+"e": 5.2,
+"text": "T, A, N, R.|*No word possible* on block 1."
+},
+{
+"s": 5.2,
+"e": 8.5,
+"text": "*RAN!* +30.|*Best possible drop!*"
+},
+{
+"s": 8.5,
+"e": 21.0,
+"text": "D, T, V, O. *2 words*, 90.|Where do they go?"
+},
+{
+"s": 21.0,
+"e": 33.5,
+"text": "Still looking..."
+},
+{
+"s": 33.5,
+"e": 36.5,
+"text": "*TON.* +30.|One of the two."
+},
+{
+"s": 36.5,
+"e": 40.5,
+"text": "I, S, R, C.|Best possible: *1 word*, 30."
+},
+{
+"s": 40.5,
+"e": 44.0,
+"text": "*RID!* +30.|*Best possible drop!*"
+},
+{
+"s": 44.0,
+"e": 58.5,
+"text": "A, W, G, T. *1 word*, 30.|Streak at 3. Come on..."
+},
+{
+"s": 58.5,
+"e": 61.0,
+"text": "Dropped it... *no word.*|Streak gone."
+},
+{
+"s": 61.0,
+"e": 63.8,
+"text": "L, D, E, H.|Best possible: *2 words*, 180."
+},
+{
+"s": 63.8,
+"e": 67.0,
+"text": "*LAG.* +30.|One of the two."
+},
+{
+"s": 67.0,
+"e": 81.6,
+"text": "I, R, S, B. *2 words*, 180.|Hmm..."
+},
+{
+"s": 81.6,
+"e": 83.3,
+"text": "*No word.*|Streak gone again."
+},
+{
+"s": 83.3,
+"e": 85.2,
+"text": "M, N, S, O.|*4 words!* 600 points!"
+},
+{
+"s": 85.2,
+"e": 88.0,
+"text": "*CHOW, HOW, NOD!*|Combo ×3, +360. 3 of the 4."
+},
+{
+"s": 88.0,
+"e": 110.0,
+"text": "M, T, P, E. *3 words*, 390.|Where do they go?"
+},
+{
+"s": 110.0,
+"e": 130.8,
+"text": "Still can't see them..."
+},
+{
+"s": 130.8,
+"e": 133.5,
+"text": "*VET.* +30.|One of the three. Ouch."
+},
+{
+"s": 133.5,
+"e": 137.2,
+"text": "M, P, L, U. *3 words*, 390.|*1 more* for the +300 bonus!"
+},
+{
+"s": 137.2,
+"e": 139.8,
+"text": "*SUM* and *PUP!* +120.|Two of the three."
+},
+{
+"s": 139.8,
+"e": 142.0,
+"text": "*STREAK BONUS +300!*"
+},
+{
+"s": 142.0,
+"e": 144.8,
+"text": "*930* on my first try.|So many bonuses missed."
+}
+]
