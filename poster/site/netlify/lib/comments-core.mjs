@@ -31,7 +31,17 @@ async function youtubeComments(since, ytTitles, errors) {
   await Promise.all(
     channels.map(async (ch) => {
       try {
-        const token = await accessTokenFor(ch.id);
+        // Comments are public: with YOUTUBE_API_KEY set they're read with that key (no extra sign-in permission
+        // needed); otherwise with the channel's sign-in, which needs the youtube.force-ssl permission.
+        const key = process.env.YOUTUBE_API_KEY;
+        const token = key ? null : await accessTokenFor(ch.id);
+        const get = async (path) => {
+          if (!key) return youtubeGet(path, token);
+          const res = await fetch(`https://www.googleapis.com/youtube/v3/${path}&key=${encodeURIComponent(key)}`);
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(data?.error?.message || `youtube_error_${res.status}`);
+          return data;
+        };
         let pageToken = "";
         for (let page = 0; page < 5; page++) {
           const q = new URLSearchParams({
@@ -42,7 +52,7 @@ async function youtubeComments(since, ytTitles, errors) {
             textFormat: "plainText",
           });
           if (pageToken) q.set("pageToken", pageToken);
-          const data = await youtubeGet(`commentThreads?${q}`, token);
+          const data = await get(`commentThreads?${q}`);
           let older = false;
           for (const t of data.items || []) {
             const top = t.snippet.topLevelComment.snippet;
