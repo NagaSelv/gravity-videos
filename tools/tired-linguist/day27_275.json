@@ -1,0 +1,290 @@
+{
+ "raw": "/home/claude/n27/rawc.mp4",
+ "day": 27,
+ "label": "day 27 · 275 daily #25",
+ "layout": "split",
+ "crops": [
+  [
+   150,
+   2060
+  ]
+ ],
+ "scale": 0.8,
+ "pad": "0xF6EFD9",
+ "sfx": 0,
+ "accent": [
+  232,
+  160,
+  20
+ ],
+ "card": {
+  "name": "275",
+  "sub": "number merge puzzle",
+  "pill": "spoiler warning · solution ahead"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "where would you drop it? comment.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 17.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/n27/t17.png",
+  "crops": [
+   [
+    448,
+    1590,
+    775
+   ]
+  ],
+  "pad": "0xF6EFD9",
+  "tag": "day 27 · 275",
+  "words": [
+   "9, 81, 81 left.",
+   "where does the 9 go?"
+  ],
+  "words_y": 160,
+  "words_size": 80,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "another puzzle tomorrow.",
+ "pieces": [
+  {
+   "s": 0.5,
+   "e": 4.6,
+   "dur": 3.0,
+   "cap": "daily #25: make three 275s.|each 275 is one star.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.6,
+   "e": 6.2,
+   "dur": 2.8,
+   "cap": "81 + 81: 243.|next to a 32: 275.",
+   "reacts": [
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 6.2,
+   "e": 7.6,
+   "dur": 1.6,
+   "cap": "first star.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 7.6,
+   "e": 9.2,
+   "dur": 2.4,
+   "cap": "the 16s fell and merged.|a free 32.",
+   "reacts": [
+    [
+     0.3,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 9.2,
+   "e": 12.3,
+   "dur": 2.0,
+   "cap": "another 81, same side.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 12.3,
+   "e": 13.7,
+   "dur": 2.8,
+   "cap": "81 + 81: 243.|the free 32 was right there.",
+   "reacts": [
+    [
+     1.0,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 13.7,
+   "e": 15.2,
+   "dur": 1.6,
+   "cap": "second star.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 15.5,
+   "e": 17.8,
+   "dur": 3.0,
+   "cap": "got it yet?|9, 81, 81. where does the 9 go?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 17.8,
+   "e": 18.5,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 18.5,
+   "e": 20.2,
+   "dur": 2.8,
+   "cap": "on top of the 32.|out of the way.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.7,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 20.2,
+   "e": 21.2,
+   "dur": 2.0,
+   "cap": "81 into the gap.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 21.2,
+   "e": 22.8,
+   "dur": 2.8,
+   "cap": "81 + 81: 243.|third 275.",
+   "reacts": [
+    [
+     1.2,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 22.8,
+   "e": 24.2,
+   "dur": 1.8,
+   "cap": "third star.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 25.4,
+   "e": 28.9,
+   "dur": 3.4,
+   "cap": "perfect. three stars, one try.|second day running.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "'three stars': exactly three?",
+    "or at least three?"
+   ],
+   "small": [
+    "'I got three. in fact, four.' sounds fine.",
+    "linguists still argue over it."
+   ]
+  }
+ ],
+ "end_play": [
+  "play it free on android",
+  "275: number merge puzzle",
+  [
+   253,
+   238,
+   196
+  ],
+  [
+   176,
+   110,
+   0
+  ]
+ ],
+ "header": "compact"
+}
