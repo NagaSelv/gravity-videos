@@ -1,0 +1,21 @@
+[
+{"s": 3.0, "e": 5.8, "text": "A, I, R, H.|*No word possible* on block 1."},
+{"s": 5.8, "e": 9.0, "text": "*RAT!* +30.|*Best possible drop!*"},
+{"s": 9.0, "e": 22.3, "text": "E, H, T, M. *2 words*, 120.|Where do they go?"},
+{"s": 22.3, "e": 25.0, "text": "*HIM.* +30.|One of the two."},
+{"s": 25.0, "e": 38.0, "text": "E, O, H, R.|Best possible: *1 word*, 30."},
+{"s": 38.0, "e": 41.0, "text": "*ROT!* +30.|*Best possible drop!*"},
+{"s": 41.0, "e": 54.8, "text": "E, U, V, W. *1 word*, 60.|Streak at 3. Come on..."},
+{"s": 54.8, "e": 57.5, "text": "Dropped it... *no word.*|Streak gone."},
+{"s": 57.5, "e": 62.6, "text": "P, E, L, R.|*3 words*, 270 points!"},
+{"s": 62.6, "e": 65.0, "text": "*PEW.* +30.|One of the three."},
+{"s": 65.0, "e": 75.8, "text": "D, O, F, V. *2 words*, 180.|Hmm..."},
+{"s": 75.8, "e": 78.5, "text": "*DOUR* and *OUR!* +180.|*Best possible drop!*"},
+{"s": 78.5, "e": 85.0, "text": "E, R, I, H. *3 words* for *450!*|*1 more* for the +300 bonus!"},
+{"s": 85.0, "e": 87.8, "text": "*LIVE* and *ERE!* +120.|Two of the three."},
+{"s": 87.8, "e": 90.5, "text": "*STREAK BONUS +300!*|*720!*"},
+{"s": 90.5, "e": 95.5, "text": "E, L, H, S:|*no word possible.*"},
+{"s": 95.5, "e": 100.5, "text": "Last block: R, T, E, I.|*2 words*, 180."},
+{"s": 100.5, "e": 103.0, "text": "*HER* and *LEI!* +120.|*840!*"},
+{"s": 103.0, "e": 105.5, "text": "*840* on my first try.|Almost 1,000. Not quite."}
+]
