@@ -31,7 +31,7 @@ function firstLine(s) {
   return (s || "").split("\n")[0].trim();
 }
 
-async function loadPosts() {
+export async function loadPosts() {
   const files = await listPostFiles();
   const posts = await Promise.all(
     files.map((f) =>
