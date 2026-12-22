@@ -1,0 +1,271 @@
+{
+ "raw": "/home/claude/w27/rawc.mp4",
+ "day": 27,
+ "label": "day 27 · wordle #2012",
+ "layout": "split",
+ "crops": [
+  [
+   420,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x111111",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2012",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2012. three guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 90.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w27/k90.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x111111",
+  "tag": "day 27 · wordle",
+  "words": [
+   "d-o-?-?-n.",
+   "plus an e."
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 16 tomorrow?",
+ "pieces": [
+  {
+   "s": 0.3,
+   "e": 4.8,
+   "dur": 2.8,
+   "cap": "wordle #2012. react.|e yellow. the rest, out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.9,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 11.2,
+   "e": 14.1,
+   "dur": 2.0,
+   "cap": "then bound.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 14.1,
+   "e": 18,
+   "dur": 2.8,
+   "cap": "o green. n and d yellow.|b and u out.",
+   "reacts": [
+    [
+     1.2,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 21.5,
+   "e": 34.5,
+   "dur": 2.8,
+   "cap": "xoend. placeholder.|ten seconds, then gone.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 35.5,
+   "e": 49,
+   "dur": 2.6,
+   "cap": "done. four letters.|deleted.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 52.5,
+   "e": 61.3,
+   "dur": 2.0,
+   "cap": "done, again. dones?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 61.3,
+   "e": 64.5,
+   "dur": 2.2,
+   "cap": "not in word list.",
+   "reacts": [
+    [
+     0.2,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 69,
+   "e": 73.4,
+   "dur": 2.0,
+   "cap": "dongs, then.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 73.4,
+   "e": 77.5,
+   "dur": 2.8,
+   "cap": "d and o green. n yellow.|g and s out.",
+   "reacts": [
+    [
+     1.3,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 85.3,
+   "e": 90.5,
+   "dur": 2.8,
+   "cap": "anything?|d-o-?-?-n. plus an e.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 90.5,
+   "e": 93.3,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 97.3,
+   "e": 101.5,
+   "dur": 3.0,
+   "cap": "dozen. in four.",
+   "reacts": [
+    [
+     1.7,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 101.5,
+   "e": 104.4,
+   "dur": 3.2,
+   "cap": "splendid, it says.|streak 15. new best.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.0,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "a dozen eggs: no 'of'.",
+    "dozens of eggs: 'of'."
+   ],
+   "small": [
+    "dozen acts like a number: two dozen eggs.",
+    "dozens acts like a noun."
+   ]
+  }
+ ]
+}
