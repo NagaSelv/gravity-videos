@@ -1,5 +1,5 @@
 {
-  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/22d23699287d2efb061841ce75722de8ec8999ab/short06-aymara-human-1440.mp4",
+  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/475f3a7ad4f97d1fb1b8f9f4030df94b5088e705/future-is-behind-you-aymara.mp4",
   "publishAt": "2026-12-31T18:00:00+08:00",
   "youtube": {
     "channel": "Linguist Explains",
@@ -19,23 +19,12 @@
     "madeForKids": false,
     "privacy": "public"
   },
-  "thumbnail": "linguistics/2027-01-01-short06-thumb.jpg",
-  "results": {
-    "youtube:Linguist Explains": {
-      "status": "scheduled",
-      "channel": "Linguist Explains",
-      "videoId": "BBEcEHhhTyU",
-      "url": "https://youtube.com/shorts/BBEcEHhhTyU",
-      "publishAt": "2027-01-01T15:00:00.000Z",
-      "privacy": "private",
-      "uploadedAt": "2026-12-20T09:08:26.969Z",
-      "thumbnail": "set"
-    }
-  },
+  "thumbnail": "linguistics/2026-12-31-short06-3d-thumb.jpg",
+  "results": {},
   "instagram": {
     "account": "@linguistexplains",
     "caption": "The future is behind you. At least in Aymara, an Andean language. Nayra (eye, front) also means the past: nayra mara, \"front year\", is last year. Qhipa (back) means the future. Filmed talking about time, Aymara speakers gestured forward for the past and back over their shoulders for the future. One likely reason: Aymara grammar marks whether you saw something yourself.\n\nWhatever 2027 brings, it's sneaking up behind you. Happy New Year!\n\nSources: Núñez & Sweetser 2006, Cognitive Science; WALS 77A (Aymara, Hardman 1986).\n\n#linguistics #newyear #aymara #language #andes",
     "shareToFeed": true,
-    "thumbOffset": 1500
+    "thumbOffset": 1600
   }
 }
