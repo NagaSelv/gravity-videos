@@ -1,0 +1,297 @@
+{
+ "raw": "/home/claude/w28/rawc.mp4",
+ "day": 28,
+ "label": "day 28 · wordle #2013",
+ "layout": "split",
+ "crops": [
+  [
+   420,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x111111",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2013",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2013. three guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 135.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w28/k135.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x111111",
+  "tag": "day 28 · wordle",
+  "words": [
+   "?-e-?-?-? plus a d.",
+   "twelve letters out."
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 17 tomorrow?",
+ "pieces": [
+  {
+   "s": 0.8,
+   "e": 5.2,
+   "dur": 2.8,
+   "cap": "wordle #2013. react.|e green. the rest, out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.0,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 8.0,
+   "e": 11.0,
+   "dur": 1.8,
+   "cap": "then sound.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 11.0,
+   "e": 14.5,
+   "dur": 2.6,
+   "cap": "d yellow.|s, o, u, n out.",
+   "reacts": [
+    [
+     1.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 16.0,
+   "e": 33.0,
+   "dur": 2.8,
+   "cap": "figh, then migh.|both deleted.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 48.7,
+   "e": 57.0,
+   "dur": 2.2,
+   "cap": "dem... deleted.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.4,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 59.5,
+   "e": 104.0,
+   "dur": 3.0,
+   "cap": "pli... for 40 seconds.|deleted too.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.7,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 104.8,
+   "e": 121.6,
+   "dur": 2.4,
+   "cap": "flick, then.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 121.6,
+   "e": 125.0,
+   "dur": 2.6,
+   "cap": "all grey.|twelve letters out now.",
+   "reacts": [
+    [
+     1.4,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 125.0,
+   "e": 148.0,
+   "dur": 2.8,
+   "cap": "got it yet?|?-e-?-?-?, plus a d.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 149.0,
+   "e": 179.0,
+   "dur": 2.6,
+   "cap": "deg, dem, ped.|no, no, no.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 180.8,
+   "e": 184.2,
+   "dur": 1.7,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 184.6,
+   "e": 192.6,
+   "dur": 2.2,
+   "cap": "hedge?|(wedge fits too.)",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 192.6,
+   "e": 197.0,
+   "dur": 3.4,
+   "cap": "hedge it is. in four.",
+   "reacts": [
+    [
+     1.7,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 198.3,
+   "e": 202.1,
+   "dur": 3.2,
+   "cap": "streak 16.|a new best.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     360,
+     1660
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "hedge: a linguistics term too.",
+    "'sort of', 'I think', 'maybe'."
+   ],
+   "small": [
+    "words that soften a claim.",
+    "a great fourth guess, sort of."
+   ]
+  }
+ ]
+}
