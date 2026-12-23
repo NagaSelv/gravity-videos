@@ -100,7 +100,7 @@ def hook_card(rec, hk, date, wd):
     d.rounded_rectangle([x0, y0, x1, y1], radius=18, outline=GOLD, width=6)
     if hk.get('find'):
         f = ImageFont.truetype(BUNGEE, 46); tw = d.textlength(hk['find'], font=f)
-        tx, ty = W - bx - 40 - (tw + 44), y1 + 70
+        tx, ty = (W - tw - 44) / 2, 574  # just under the waiting block, so its letters stay visible
         d.rounded_rectangle([tx, ty, tx + tw + 44, ty + 76], radius=38, fill=GOLD)
         d.text((tx + 22, ty + 12), hk['find'], font=f, fill=(20, 18, 40))
     # speech bubble

@@ -1,0 +1,20 @@
+[
+{"s": 3.4, "e": 6.0, "text": "*BET!* +30.|*Best possible drop!*"},
+{"s": 6.0, "e": 21.6, "text": "N, W, O, E. *1 word*, 30.|Where is it?"},
+{"s": 21.6, "e": 24.2, "text": "Dropped it... *no word.*|Streak gone."},
+{"s": 24.2, "e": 29.8, "text": "D, A, S, I.|*3 words*, 180 points!"},
+{"s": 29.8, "e": 32.3, "text": "*SIP.* +30.|One of the three."},
+{"s": 32.3, "e": 37.3, "text": "C, O, E, V.|*2 words*, 180. Hmm..."},
+{"s": 37.3, "e": 40.5, "text": "*COOS* and *COO!* +180.|*Best possible drop!*"},
+{"s": 40.5, "e": 57.9, "text": "S, G, I, N. *1 word*, 30.|Streak at 3. Don't lose it..."},
+{"s": 57.9, "e": 60.2, "text": "*SIN!* +30.|*Best possible drop!*"},
+{"s": 60.2, "e": 62.7, "text": "B, O, E, L. *2 words*.|*1 more* for the +300 bonus!"},
+{"s": 62.7, "e": 64.9, "text": "*BED* and *OLE!* +120.|I found both!"},
+{"s": 64.9, "e": 67.2, "text": "*STREAK BONUS +300!*|*690!*"},
+{"s": 67.2, "e": 69.3, "text": "G, W, E, S:|*no word possible.*"},
+{"s": 69.3, "e": 71.0, "text": "E, R, T, H.|*1 word*, 30."},
+{"s": 71.0, "e": 73.6, "text": "*GET!* +30.|*Best possible drop!*"},
+{"s": 73.6, "e": 77.8, "text": "Last block: N, W, T, I.|*1 word*, 30."},
+{"s": 77.8, "e": 80.3, "text": "*TIS!* +30.|Best possible again!"},
+{"s": 80.3, "e": 83.0, "text": "*750* on my first try.|Can you beat it?"}
+]
