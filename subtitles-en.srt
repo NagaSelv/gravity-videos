@@ -1,0 +1,642 @@
+1
+00:00:00,000 --> 00:00:04,024
+Normally, when two languages meet,
+they trade words first.
+
+2
+00:00:04,044 --> 00:00:08,414
+English took "shampoo" from Hindi,
+and "bungalow" by way of Gujarati.
+
+3
+00:00:08,434 --> 00:00:10,100
+Words travel easily.
+
+4
+00:00:10,120 --> 00:00:14,300
+Grammar, the machinery underneath,
+usually stays put.
+
+5
+00:00:14,320 --> 00:00:17,850
+But in one village in western India,
+people did the opposite.
+
+6
+00:00:17,949 --> 00:00:20,983
+They kept their words,
+and traded their grammar.
+
+7
+00:00:21,463 --> 00:00:23,624
+The village is called Kupwar.
+
+8
+00:00:23,644 --> 00:00:27,014
+And what happened there turns one of
+the oldest rules of language contact
+
+9
+00:00:27,034 --> 00:00:28,431
+upside down.
+
+10
+00:00:29,201 --> 00:00:32,162
+Here's the rule,
+as linguists usually tell it.
+
+11
+00:00:32,182 --> 00:00:36,352
+When two communities live side by
+side and both keep their languages,
+
+12
+00:00:36,372 --> 00:00:38,686
+vocabulary crosses first.
+
+13
+00:00:38,706 --> 00:00:42,152
+Grammar only starts to move
+after long, intense contact,
+
+14
+00:00:42,172 --> 00:00:45,095
+with lots of people bilingual.
+
+15
+00:00:45,115 --> 00:00:46,855
+There's a second route.
+
+16
+00:00:46,953 --> 00:00:49,752
+When a whole community gives
+up its language for another,
+
+17
+00:00:49,772 --> 00:00:51,550
+the pattern flips.
+
+18
+00:00:51,649 --> 00:00:53,533
+The old words mostly vanish,
+
+19
+00:00:53,553 --> 00:00:57,388
+but the old sounds and grammar
+leak into the new language.
+
+20
+00:00:57,487 --> 00:01:01,400
+Linguists call that
+leftover layer a substrate.
+
+21
+00:01:01,420 --> 00:01:03,883
+So: borrowing brings words.
+
+22
+00:01:03,982 --> 00:01:06,064
+Shift brings grammar.
+
+23
+00:01:06,163 --> 00:01:08,436
+Kupwar fits neither box.
+
+24
+00:01:09,206 --> 00:01:12,348
+Kupwar sits in Sangli
+district, in Maharashtra,
+
+25
+00:01:12,368 --> 00:01:14,260
+close to the border with Karnataka.
+
+26
+00:01:14,463 --> 00:01:18,679
+More than fifty years ago, two linguists
+lived there for several months.
+
+27
+00:01:18,806 --> 00:01:22,260
+They counted about three thousand
+people and four languages.
+
+28
+00:01:22,739 --> 00:01:25,815
+Kannada-speaking Jains
+owned most of the land.
+
+29
+00:01:25,835 --> 00:01:28,831
+Urdu-speaking Muslims were
+the other landowning group.
+
+30
+00:01:28,930 --> 00:01:32,157
+Kannada-speaking Lingayats
+were mostly craftsmen.
+
+31
+00:01:32,177 --> 00:01:35,662
+Marathi was the language of the
+perceived lower castes and the landless
+
+32
+00:01:35,682 --> 00:01:36,682
+labourers.
+
+33
+00:01:36,720 --> 00:01:40,176
+And a few Telugu-speaking
+families made rope.
+
+34
+00:01:40,196 --> 00:01:42,691
+Picture the village as
+one street of houses,
+
+35
+00:01:42,711 --> 00:01:44,946
+some large and some very small.
+
+36
+00:01:45,149 --> 00:01:49,024
+Inside every house, people
+spoke only their own language.
+
+37
+00:01:49,044 --> 00:01:51,843
+Out in the fields and the
+market, everyone mixed,
+
+38
+00:01:51,863 --> 00:01:56,155
+and most men spoke two or more of the
+languages, switching all day long.
+
+39
+00:01:56,925 --> 00:02:00,524
+The researchers recorded almost
+ten thousand words of everyday
+
+40
+00:02:00,544 --> 00:02:04,219
+conversation, and compared the
+three main languages: Urdu,
+
+41
+00:02:04,239 --> 00:02:07,010
+Marathi and Kannada.
+
+42
+00:02:07,030 --> 00:02:10,715
+Take one short sentence:
+"Your house is big."
+
+43
+00:02:10,735 --> 00:02:15,715
+In standard Kannada, that's
+three words: your, house, big.
+
+44
+00:02:15,735 --> 00:02:17,476
+There's no "is".
+
+45
+00:02:17,496 --> 00:02:23,086
+Standard Urdu has four:
+your, house, big, is.
+
+46
+00:02:23,106 --> 00:02:24,350
+Now the village.
+
+47
+00:02:24,449 --> 00:02:28,819
+Kupwar Urdu: your, house, big, is.
+
+48
+00:02:28,839 --> 00:02:33,248
+Kupwar Marathi: your, house, big, is.
+
+49
+00:02:33,268 --> 00:02:37,791
+And Kupwar Kannada: your, house, big, is.
+
+50
+00:02:37,811 --> 00:02:42,524
+The Kannada speakers kept their own
+words, but added a slot to match.
+
+51
+00:02:42,544 --> 00:02:44,705
+Sometimes the order flipped too.
+
+52
+00:02:44,725 --> 00:02:48,527
+To report what someone said,
+standard Kannada starts with the quote:
+
+53
+00:02:48,547 --> 00:02:50,657
+"I'm going now," he said.
+
+54
+00:02:50,677 --> 00:02:55,429
+Urdu and Marathi start with the
+speaker: he said, "I'm going now."
+
+55
+00:02:55,449 --> 00:02:59,464
+Kupwar Kannada switched to
+the Urdu and Marathi order.
+
+56
+00:02:59,484 --> 00:03:02,652
+You could translate from one to
+another by swapping one piece of a word
+
+57
+00:03:02,672 --> 00:03:04,071
+for another.
+
+58
+00:03:04,091 --> 00:03:06,607
+Three dictionaries, one grammar.
+
+59
+00:03:06,627 --> 00:03:10,870
+Not identical in every detail,
+but the structure lined up.
+
+60
+00:03:10,890 --> 00:03:14,815
+That's strange, because these
+languages come from two families.
+
+61
+00:03:14,835 --> 00:03:19,232
+Urdu and Marathi are Indo-Aryan,
+distant cousins of English.
+
+62
+00:03:19,252 --> 00:03:23,076
+Kannada is Dravidian,
+from a completely separate family.
+
+63
+00:03:23,096 --> 00:03:24,798
+So how did they line up?
+
+64
+00:03:25,568 --> 00:03:27,346
+Let's walk down the street.
+
+65
+00:03:27,444 --> 00:03:30,100
+First stop: questions.
+
+66
+00:03:30,120 --> 00:03:32,158
+To ask a yes-or-no question,
+
+67
+00:03:32,178 --> 00:03:35,738
+standard Urdu and Marathi
+both use the word for "what",
+
+68
+00:03:35,758 --> 00:03:37,917
+and Marathi puts it at the end.
+
+69
+00:03:38,016 --> 00:03:43,527
+Standard Kannada instead adds a small
+ending to the verb, an "a" sound.
+
+70
+00:03:44,006 --> 00:03:47,415
+In Kupwar, all three
+languages ask the Marathi way,
+
+71
+00:03:47,435 --> 00:03:49,441
+with "what" at the end.
+
+72
+00:03:49,539 --> 00:03:53,177
+Kupwar Kannada speakers even rejected
+the standard Kannada ending as
+
+73
+00:03:53,197 --> 00:03:55,205
+ungrammatical.
+
+74
+00:03:55,225 --> 00:03:59,060
+So here, Urdu and Kannada
+both moved toward Marathi.
+
+75
+00:03:59,830 --> 00:04:03,131
+Next stop: a river that changed gender.
+
+76
+00:04:03,611 --> 00:04:07,286
+In standard Urdu, every noun
+is masculine or feminine,
+
+77
+00:04:07,306 --> 00:04:09,429
+even a table or a river.
+
+78
+00:04:09,449 --> 00:04:11,531
+Marathi has three genders.
+
+79
+00:04:11,659 --> 00:04:14,953
+Kannada's genders follow
+meaning: men are masculine,
+
+80
+00:04:14,973 --> 00:04:18,620
+women are feminine,
+and everything else is neuter.
+
+81
+00:04:18,640 --> 00:04:22,781
+In Kupwar, Marathi and Urdu
+both adopted that logic.
+
+82
+00:04:22,801 --> 00:04:26,905
+Kupwar Marathi made every noun
+that wasn't a person neuter.
+
+83
+00:04:26,925 --> 00:04:31,639
+Kupwar Urdu made them all masculine,
+except nouns for women and girls.
+
+84
+00:04:31,659 --> 00:04:37,172
+So the river, feminine in standard
+Urdu, is masculine in Kupwar Urdu.
+
+85
+00:04:37,192 --> 00:04:39,579
+This was the largest change of all.
+
+86
+00:04:40,349 --> 00:04:43,841
+Last stop: which language
+gave way the most?
+
+87
+00:04:44,320 --> 00:04:46,022
+Kannada moved too.
+
+88
+00:04:46,120 --> 00:04:49,986
+You've already seen how:
+Urdu and Marathi need an "is",
+
+89
+00:04:50,006 --> 00:04:54,069
+standard Kannada doesn't,
+and Kupwar Kannada added one.
+
+90
+00:04:54,549 --> 00:04:56,479
+Urdu gained something.
+
+91
+00:04:56,578 --> 00:04:59,377
+Kannada and Marathi
+have two words for "we":
+
+92
+00:04:59,397 --> 00:05:02,889
+one that includes the person you're
+talking to, and one that doesn't.
+
+93
+00:05:02,987 --> 00:05:05,374
+Standard Urdu has only one.
+
+94
+00:05:05,473 --> 00:05:08,700
+Kupwar Urdu created the distinction.
+
+95
+00:05:08,720 --> 00:05:11,527
+But not one change moved toward Urdu.
+
+96
+00:05:11,625 --> 00:05:13,853
+Urdu, the most recent arrival,
+
+97
+00:05:13,873 --> 00:05:17,898
+and the language of one of the two
+landowning groups, changed the most.
+
+98
+00:05:18,668 --> 00:05:19,991
+Why?
+
+99
+00:05:20,011 --> 00:05:22,474
+The answer starts with the houses.
+
+100
+00:05:22,573 --> 00:05:26,941
+In Kupwar, the language you spoke
+said which home you belonged to.
+
+101
+00:05:27,039 --> 00:05:30,410
+If a Jain landowner spoke Kannada
+to a worker from another group,
+
+102
+00:05:30,430 --> 00:05:34,029
+the researchers wrote, it would amount
+to inviting that worker into his
+
+103
+00:05:34,049 --> 00:05:36,591
+own circle of family and friends.
+
+104
+00:05:36,611 --> 00:05:39,305
+So the separate words were worth keeping.
+
+105
+00:05:39,325 --> 00:05:41,293
+They marked who you were.
+
+106
+00:05:41,773 --> 00:05:43,360
+Grammar was different.
+
+107
+00:05:43,458 --> 00:05:45,724
+For people switching languages all day,
+
+108
+00:05:45,744 --> 00:05:48,588
+every mismatch in grammar was extra work.
+
+109
+00:05:48,687 --> 00:05:51,753
+When one language had two
+categories and another had one,
+
+110
+00:05:51,773 --> 00:05:54,619
+the extra category tended to go.
+
+111
+00:05:54,639 --> 00:05:58,210
+And the model they converged
+on most often was Marathi.
+
+112
+00:05:58,230 --> 00:06:00,543
+Not because its speakers were powerful.
+
+113
+00:06:00,563 --> 00:06:01,731
+They weren't.
+
+114
+00:06:01,830 --> 00:06:05,315
+But Marathi was the main language
+of the region, spoken in Sangli,
+
+115
+00:06:05,335 --> 00:06:07,029
+just a few kilometres away,
+
+116
+00:06:07,049 --> 00:06:10,541
+and nobody's home language
+among the two dominant groups.
+
+117
+00:06:10,639 --> 00:06:13,903
+That made it neutral:
+the language of the street.
+
+118
+00:06:14,673 --> 00:06:16,679
+Does Kupwar still work this way?
+
+119
+00:06:17,187 --> 00:06:21,282
+Some forty years later, a restudy
+found real variation in the village's
+
+120
+00:06:21,302 --> 00:06:23,234
+Marathi and Kannada.
+
+121
+00:06:23,254 --> 00:06:27,358
+The match was not as neat as the
+word-for-word model suggests.
+
+122
+00:06:27,378 --> 00:06:31,205
+Younger speakers of Kupwar Marathi
+have swung back toward standard Marathi
+
+123
+00:06:31,225 --> 00:06:35,863
+genders, and Marathi words now
+flow freely into the other two.
+
+124
+00:06:35,883 --> 00:06:39,872
+The restudy points to a
+likely cause: borders.
+
+125
+00:06:39,892 --> 00:06:44,139
+From 1956, India redrew its
+states along language lines,
+
+126
+00:06:44,159 --> 00:06:48,603
+and in 1960 Maharashtra became
+a state for Marathi speakers.
+
+127
+00:06:48,702 --> 00:06:52,767
+Kupwar now sits near the border
+with Kannada-speaking Karnataka.
+
+128
+00:06:52,787 --> 00:06:56,043
+That redrawing may have started to
+pull the village's languages back
+
+129
+00:06:56,063 --> 00:06:57,308
+apart.
+
+130
+00:06:57,406 --> 00:07:01,089
+If the grammar converged because
+people switched languages all day,
+
+131
+00:07:01,140 --> 00:07:04,517
+anything that changes who talks
+to whom can start to undo it.
+
+132
+00:07:05,287 --> 00:07:09,429
+So, do languages always trade words first?
+
+133
+00:07:09,449 --> 00:07:11,838
+As a rule of thumb, yes.
+
+134
+00:07:11,858 --> 00:07:14,207
+But the rule depends on the people.
+
+135
+00:07:14,306 --> 00:07:17,410
+Where speaking someone's language
+means joining their household,
+
+136
+00:07:17,430 --> 00:07:21,493
+words become badges,
+and grammar becomes the shared ground.
+
+137
+00:07:21,973 --> 00:07:25,200
+In Kupwar, nobody gave their language up.
+
+138
+00:07:25,220 --> 00:07:27,991
+The grammar met in the middle.
+
+139
+00:07:28,011 --> 00:07:29,941
+So here's a question for you.
+
+140
+00:07:30,039 --> 00:07:32,305
+If you grew up with
+more than one language,
+
+141
+00:07:32,325 --> 00:07:34,407
+which one does your grammar think in?
+
