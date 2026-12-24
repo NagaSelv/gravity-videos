@@ -3,7 +3,7 @@
     "https://raw.githubusercontent.com/NagaSelv/gravity-videos/ef15b1e8cc0309175b3849334d3bda63e9afc80a/video04i-1440p.mp4.part00",
     "https://raw.githubusercontent.com/NagaSelv/gravity-videos/ef15b1e8cc0309175b3849334d3bda63e9afc80a/video04i-1440p.mp4.part01"
   ],
-  "thumbnail": "linguistics/2027-01-02-video04-thumb.jpg",
+  "thumbnail": "linguistics/2026-12-26-video04i-thumb-b.jpg",
   "publishAt": "2026-12-26T18:00:00+08:00",
   "youtube": {
     "channel": "Linguist Explains",
@@ -37,8 +37,7 @@
       "url": "https://youtube.com/shorts/knwH8nxZHQs",
       "publishAt": "2026-12-26T10:00:00.000Z",
       "privacy": "private",
-      "uploadedAt": "2026-12-23T05:52:38.051Z",
-      "thumbnail": "set"
+      "uploadedAt": "2026-12-23T05:52:38.051Z"
     }
   }
 }
