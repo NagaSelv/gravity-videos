@@ -1,0 +1,309 @@
+{
+ "raw": "/home/claude/w29/rawc.mp4",
+ "day": 29,
+ "label": "day 29 · wordle #2014",
+ "layout": "split",
+ "crops": [
+  [
+   420,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x111111",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2014",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2014. four guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 150.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w29/k150.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x111111",
+  "tag": "day 29 · wordle",
+  "words": [
+   "a-?-o-?-e, plus a d.",
+   "two common words fit."
+  ],
+  "words_y": 160,
+  "words_size": 76,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 18 tomorrow?",
+ "pieces": [
+  {
+   "s": 0.6,
+   "e": 5.6,
+   "dur": 3.0,
+   "cap": "wordle #2014. react.|e, a yellow. r, c, t out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.0,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 9.4,
+   "e": 11.9,
+   "dur": 1.8,
+   "cap": "then sound.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 11.9,
+   "e": 15.0,
+   "dur": 2.8,
+   "cap": "o, d yellow.|four letters, none in place.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 15.0,
+   "e": 70.2,
+   "dur": 3.0,
+   "cap": "nearly a minute.|nothing typed.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.8,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 70.4,
+   "e": 79.0,
+   "dur": 2.4,
+   "cap": "dea... deleted.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 79.3,
+   "e": 83.9,
+   "dur": 2.4,
+   "cap": "dream, then.|(the r was already out.)",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.4,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 83.9,
+   "e": 87.0,
+   "dur": 2.8,
+   "cap": "d, e, a: still yellow.|still none in place.",
+   "reacts": [
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 87.0,
+   "e": 129.3,
+   "dur": 2.6,
+   "cap": "forty more seconds.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.4,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 129.4,
+   "e": 143.0,
+   "dur": 2.8,
+   "cap": "alo... alone?",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 143.0,
+   "e": 147.0,
+   "dur": 3.0,
+   "cap": "three greens at once.|l, n out.",
+   "reacts": [
+    [
+     1.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 147.0,
+   "e": 156.0,
+   "dur": 3.0,
+   "cap": "seen it yet?|a-?-o-?-e. where does the d go?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 156.0,
+   "e": 159.5,
+   "dur": 1.7,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 159.5,
+   "e": 162.4,
+   "dur": 2.2,
+   "cap": "abode?|(adobe fits too.)",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 162.4,
+   "e": 166.5,
+   "dur": 3.4,
+   "cap": "abode it is. in five.",
+   "reacts": [
+    [
+     1.8,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 166.9,
+   "e": 171.2,
+   "dur": 3.2,
+   "cap": "streak 17.|a new best.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.2,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     360,
+     1660
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "abode: from 'abide'.",
+    "as road is from 'ride'."
+   ],
+   "small": [
+    "adobe: same letters, no relation.",
+    "arabic for 'the brick', via spanish."
+   ]
+  }
+ ]
+}
