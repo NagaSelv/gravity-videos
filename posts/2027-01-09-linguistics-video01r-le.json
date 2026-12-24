@@ -31,5 +31,17 @@
     "categoryId": "27",
     "madeForKids": false,
     "privacy": "public"
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "9Au38-NPb8I",
+      "url": "https://youtube.com/shorts/9Au38-NPb8I",
+      "publishAt": "2027-01-09T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-24T10:11:39.599Z",
+      "thumbnail": "set"
+    }
   }
 }
