@@ -1,0 +1,325 @@
+{
+ "raw": "/home/claude/w30/rawc.mp4",
+ "day": 30,
+ "label": "day 30 · wordle #2015",
+ "layout": "split",
+ "crops": [
+  [
+   420,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x111111",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2015",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2015. three guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 70.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w30/k70.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x111111",
+  "tag": "day 30 · wordle",
+  "words": [
+   "s-?-i-?-t, plus an f.",
+   "two answers fit."
+  ],
+  "words_y": 160,
+  "words_size": 76,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 19 tomorrow?",
+ "pieces": [
+  {
+   "s": 0.4,
+   "e": 5.4,
+   "dur": 3.0,
+   "cap": "wordle #2015. react.|t green. r, e, a, c out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 7.2,
+   "e": 11.2,
+   "dur": 2.4,
+   "cap": "soni... deleted.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 11.2,
+   "e": 13.6,
+   "dur": 1.8,
+   "cap": "sound instead.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 13.6,
+   "e": 16.2,
+   "dur": 2.8,
+   "cap": "s green. nothing else.|eight letters out.",
+   "reacts": [
+    [
+     0.4,
+     "hopeful"
+    ],
+    [
+     1.7,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 16.2,
+   "e": 26.4,
+   "dur": 2.4,
+   "cap": "ten seconds of staring.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 26.4,
+   "e": 36.6,
+   "dur": 2.8,
+   "cap": "pli... deleted.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.8,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 38.8,
+   "e": 46.6,
+   "dur": 2.6,
+   "cap": "pl. pi. deleted.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.6,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 47.0,
+   "e": 52.8,
+   "dur": 2.4,
+   "cap": "plow. almost.|deleted.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     1.5,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 52.8,
+   "e": 62.5,
+   "dur": 2.6,
+   "cap": "pli, again. deleted, again.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 62.6,
+   "e": 65.7,
+   "dur": 2.4,
+   "cap": "flint.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 65.7,
+   "e": 68.2,
+   "dur": 3.0,
+   "cap": "f yellow. i, t green.|l out. n already was.",
+   "reacts": [
+    [
+     1.5,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 68.2,
+   "e": 71.2,
+   "dur": 3.0,
+   "cap": "got it yet?|s-?-i-?-t, and an f.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 71.2,
+   "e": 72.3,
+   "dur": 1.6,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 72.3,
+   "e": 74.7,
+   "dur": 2.4,
+   "cap": "swift?|(shift fits too.)",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 74.7,
+   "e": 78.6,
+   "dur": 3.8,
+   "cap": "swift it is. in four.",
+   "reacts": [
+    [
+     1.9,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 79.6,
+   "e": 83.9,
+   "dur": 3.4,
+   "cap": "the streak continues.|18, a new best.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.3,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     360,
+     1660
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "swift: five sounds.",
+    "shift: four sounds."
+   ],
+   "small": [
+    "same number of letters. but sh is one sound,",
+    "spelled with two. a digraph."
+   ]
+  }
+ ]
+}
