@@ -1,0 +1,21 @@
+[
+{"s": 3.6, "e": 5.8, "text": "S, C, D, O.|*1 word*, 30."},
+{"s": 5.8, "e": 8.3, "text": "*DUD!* +30.|*Best possible drop!*"},
+{"s": 8.3, "e": 15.7, "text": "C, O, E, R.|*2 words*, 120. Hmm..."},
+{"s": 15.7, "e": 17.8, "text": "*COY.* +30.|One of the two."},
+{"s": 17.8, "e": 24.1, "text": "V, T, E, R.|*2 words*, 180 points!"},
+{"s": 24.1, "e": 26.4, "text": "*VEER!* +60.|One of the two again."},
+{"s": 26.4, "e": 45.7, "text": "O, T, R, S. *2 words*.|Both would win the +300 bonus!"},
+{"s": 45.7, "e": 48.2, "text": "*COT.* +30. Just the one.|*1 more* for the bonus..."},
+{"s": 48.2, "e": 53.4, "text": "N, E, D, T. *1 word*.|Don't lose the streak now..."},
+{"s": 53.4, "e": 55.6, "text": "*NET!* +30.|*Best possible drop!*"},
+{"s": 55.6, "e": 58.0, "text": "*STREAK BONUS +300!*|*480!*"},
+{"s": 58.0, "e": 60.9, "text": "F, M, W, I:|*no word possible.*"},
+{"s": 60.9, "e": 63.9, "text": "O, F, E, N.|*1 word*, 30."},
+{"s": 63.9, "e": 66.4, "text": "*WIN!* +30.|*Best possible drop!*"},
+{"s": 66.4, "e": 82.9, "text": "N, S, E, T. *1 word*, 30.|Where is it?"},
+{"s": 82.9, "e": 85.6, "text": "*NEE!* +30.|Best possible again!"},
+{"s": 85.6, "e": 111.4, "text": "Last block: E, C, N, P.|*1 word*, 60. Where?!"},
+{"s": 111.4, "e": 113.6, "text": "Dropped it... *no word.*|I never found it."},
+{"s": 113.6, "e": 116.3, "text": "*540* on my first try.|Better than yesterday. Not great."}
+]
