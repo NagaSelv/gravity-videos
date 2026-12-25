@@ -1,0 +1,362 @@
+{
+ "raw": "/home/claude/n30/rawc.mp4",
+ "day": 30,
+ "label": "day 30 · 275 daily #28",
+ "layout": "split",
+ "crops": [
+  [
+   150,
+   2060
+  ]
+ ],
+ "scale": 0.8,
+ "pad": "0xF6EFD9",
+ "sfx": 0,
+ "accent": [
+  232,
+  160,
+  20
+ ],
+ "card": {
+  "name": "275",
+  "sub": "number merge puzzle",
+  "pill": "spoiler warning · solution ahead"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "I couldn't. can you? comment.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 62.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "two tries earlier."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/n30/t62s.png",
+  "crops": [
+   [
+    283,
+    1420,
+    775
+   ]
+  ],
+  "pad": "0xF6EFD9",
+  "tag": "day 30 · 275",
+  "words": [
+   "8, 8, 16, 16, 8.",
+   "three 275s?"
+  ],
+  "words_y": 160,
+  "words_size": 90,
+  "pose": "sweating",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "another puzzle tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 1.5,
+   "dur": 2.8,
+   "cap": "daily #28: make three 275s.|each 275 is one star.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 1.5,
+   "e": 13.4,
+   "dur": 2.4,
+   "cap": "try number nine.|best so far: two stars.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 13.8,
+   "e": 16.3,
+   "dur": 2.2,
+   "cap": "8 + 8: 16.|the next 8 goes left.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 24.6,
+   "e": 27.2,
+   "dur": 3.6,
+   "cap": "16 + 16: 32.|32 next to 243 makes 275.",
+   "reacts": [
+    [
+     1.9,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 35.8,
+   "e": 39.5,
+   "dur": 3.0,
+   "cap": "another 32.|nowhere near a 243.",
+   "reacts": [
+    [
+     0.3,
+     "hopeful"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 39.8,
+   "e": 41.7,
+   "dur": 1.6,
+   "cap": "one star.",
+   "reacts": [
+    [
+     0.2,
+     "unimpressed"
+    ]
+   ]
+  },
+  {
+   "s": 42,
+   "e": 49,
+   "dur": 2.6,
+   "cap": "try ten. same start.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 55.2,
+   "e": 57.8,
+   "dur": 2.4,
+   "cap": "16, then 8.|nothing merged.",
+   "reacts": [
+    [
+     1.2,
+     "side-eye"
+    ]
+   ]
+  },
+  {
+   "s": 58.0,
+   "e": 58.9,
+   "dur": 1.5,
+   "cap": "one star. again.",
+   "reacts": [
+    [
+     0.2,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 59.4,
+   "e": 65.2,
+   "dur": 3.2,
+   "cap": "can you do better?|8, 8, 16, 16, 8. three 275s.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 65.2,
+   "e": 67.6,
+   "dur": 2.4,
+   "cap": "try eleven. an 8 on the left,|then 8 + 8.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 70.4,
+   "e": 72.3,
+   "dur": 3.2,
+   "cap": "16 + 16 in the middle: 32.|it touches a 243.",
+   "reacts": [
+    [
+     1.8,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 72.4,
+   "e": 73.3,
+   "dur": 1.4,
+   "cap": "first star.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 73.3,
+   "e": 75.3,
+   "dur": 2.2,
+   "cap": "the two 8s fall and merge.|chain x3.",
+   "reacts": [
+    [
+     0.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 75.3,
+   "e": 80.0,
+   "dur": 2.0,
+   "cap": "a 16. left or right?",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 80.0,
+   "e": 82.0,
+   "dur": 3.0,
+   "cap": "left. 32 on a 243.",
+   "reacts": [
+    [
+     1.7,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 82.0,
+   "e": 83.2,
+   "dur": 1.6,
+   "cap": "second star. one to go.",
+   "reacts": [
+    [
+     0.2,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 83.3,
+   "e": 84.7,
+   "dur": 2.2,
+   "cap": "last drop: an 8.|no other 8s.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 84.7,
+   "e": 85.6,
+   "dur": 2.0,
+   "cap": "three 16s and an 8.|nothing merges.",
+   "reacts": [
+    [
+     0.8,
+     "falling over"
+    ]
+   ]
+  },
+  {
+   "s": 85.8,
+   "e": 87.9,
+   "dur": 3.8,
+   "cap": "two stars, eleven tries.|it bested me.",
+   "reacts": [
+    [
+     0.3,
+     "unimpressed"
+    ],
+    [
+     2.5,
+     "yawn"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 5.5,
+   "big": [
+    "it bested me.",
+    "it worsted me."
+   ],
+   "small": [
+    "best and worst are opposites. as verbs,",
+    "both mean 'to defeat'."
+   ]
+  }
+ ],
+ "end_play": [
+  "play it free on android",
+  "275: number merge puzzle",
+  [
+   253,
+   238,
+   196
+  ],
+  [
+   176,
+   110,
+   0
+  ]
+ ],
+ "header": "compact"
+}
