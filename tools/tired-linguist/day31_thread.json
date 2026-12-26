@@ -1,0 +1,297 @@
+{
+ "day": 31,
+ "game": "thread",
+ "raw": "/home/claude/t31/rec_clean.mp4",
+ "raw_y": 430,
+ "accent": [
+  138,
+  62,
+  196
+ ],
+ "layout": "full",
+ "crop": [
+  420,
+  1690
+ ],
+ "end_play": [
+  "play thread free",
+  "liminawordgame.com/thread"
+ ],
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "label": "day 31 · thread #20",
+  "lines": [],
+  "ask_y": 1600,
+  "sub": [
+   "(yes, I made this game.)"
+  ],
+  "ask": "comment the word. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 40.0,
+   "to": 0.0,
+   "diag": "NONE",
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1060
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/t31/f40.png",
+  "crops": [
+   [
+    930,
+    1645,
+    700
+   ]
+  ],
+  "pad": "0xE7ECF4",
+  "tag": "day 31 · thread",
+  "words": [
+   "two threads, one end.",
+   "one letter missing."
+  ],
+  "words_y": 320,
+  "words_size": 88,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "pose_frame_t": 1.4,
+  "mascot_size": 220,
+  "mascot_xy": [
+   800,
+   1182
+  ],
+  "dim": 0.95
+ },
+ "aside": [],
+ "end_s": 2.0,
+ "end_line": "another puzzle tomorrow.",
+ "pieces": [
+  {
+   "s": 0,
+   "e": 1.8,
+   "dur": 1.8,
+   "cap": "thread #20. weekend: harder.|(yes, I made this one too.)",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 1.8,
+   "e": 5.4,
+   "dur": 3.4,
+   "cap": "reacts. great, two arrows.|a, e, r. c, t, s out.",
+   "reacts": [
+    [
+     1.9,
+     "sitting up"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 5.4,
+   "e": 8.2,
+   "dur": 2.2,
+   "cap": "mighy. fixing that.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ],
+    [
+     1.2,
+     "side-eye"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 8.2,
+   "e": 12.0,
+   "dur": 3.6,
+   "cap": "mighty. a g, order unknown.|m, i, h, y out.",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ],
+    [
+     2.2,
+     "hopeful"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 12.0,
+   "e": 17.3,
+   "dur": 1.8,
+   "cap": "g, but where?",
+   "reacts": [
+    [
+     0.2,
+     "thinking"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 17.3,
+   "e": 19.4,
+   "dur": 2.1,
+   "cap": "ground.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 19.4,
+   "e": 22.6,
+   "dur": 3.2,
+   "cap": "great. d, then g, then r.|o, u, n out.",
+   "reacts": [
+    [
+     1.9,
+     "sitting up"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 22.6,
+   "e": 28.0,
+   "dur": 3.4,
+   "cap": "seen it yet?|five letters found. one to go.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 28.0,
+   "e": 70.0,
+   "dur": 3.2,
+   "cap": "forty seconds.|nothing typed.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.8,
+     "unimpressed"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 70.0,
+   "e": 109.5,
+   "dur": 3.2,
+   "cap": "ninety, now.|still nothing typed.",
+   "reacts": [
+    [
+     0.3,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 109.5,
+   "e": 111.4,
+   "dur": 1.8,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 111.4,
+   "e": 114.3,
+   "dur": 2.9,
+   "cap": "badger.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 114.3,
+   "e": 117.8,
+   "dur": 3.5,
+   "cap": "got it in four.",
+   "reacts": [
+    [
+     1.7,
+     "jumping"
+    ]
+   ],
+   "diag": "NONE"
+  },
+  {
+   "s": 118.0,
+   "e": 121.7,
+   "dur": 3.6,
+   "cap": "better than most, says the game.|beat 74% of the benchmark.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.4,
+     "yawn"
+    ]
+   ],
+   "diag": "NONE"
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "to hound: act like a hound.",
+    "to badger: not like a badger."
+   ],
+   "small": [
+    "the verb comes from badger-baiting. dogs did",
+    "the pestering. the badger was the victim."
+   ]
+  }
+ ]
+}
