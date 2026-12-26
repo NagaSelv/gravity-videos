@@ -1,0 +1,23 @@
+[
+{"s": 3.0, "e": 16.9, "text": "First block: R, E, N, A.|*No word possible* yet."},
+{"s": 16.9, "e": 27.0, "text": "E, R, O, C.|*2 words*, 120. Can I get both?"},
+{"s": 27.0, "e": 29.8, "text": "*ERA + RAN!* +120.|*Best possible drop!*"},
+{"s": 29.8, "e": 37.6, "text": "I, T, O, W.|*2 words* again. Come on..."},
+{"s": 37.6, "e": 40.2, "text": "*TIC + WOE!* +120.|Best possible again!"},
+{"s": 40.2, "e": 47.8, "text": "*1 more* for the +300 bonus...|and *no word possible*. Argh!"},
+{"s": 47.8, "e": 50.4, "text": "*Streak gone.*|Nothing I could do."},
+{"s": 50.4, "e": 68.0, "text": "L, E, N, I.|*2 words*, 180 points."},
+{"s": 68.0, "e": 70.3, "text": "*URN.* +30.|One of the two."},
+{"s": 70.3, "e": 75.3, "text": "E, I, H, D.|*3 words*, 360 points!"},
+{"s": 75.3, "e": 77.9, "text": "*HEEL + EEL!* +180.|Two of the three. *450.*"},
+{"s": 77.9, "e": 99.4, "text": "A, P, T, C.|*3 words*, 270. Where are they?"},
+{"s": 99.4, "e": 101.9, "text": "*HAT.* +30. One of the three,|but it's *1 more* for the bonus!"},
+{"s": 101.9, "e": 115.0, "text": "S, K, W, A.|*3 words*, 360 points!"},
+{"s": 115.0, "e": 129.0, "text": "Any word wins the bonus.|But I want *all 3*..."},
+{"s": 129.0, "e": 131.8, "text": "*WADI + WAD + SKA!*|*+360!* Best possible drop!"},
+{"s": 131.8, "e": 134.4, "text": "*STREAK BONUS +300!*|*1,140!* Back over 1,000!"},
+{"s": 134.4, "e": 137.2, "text": "W, L, O, D:|*no word possible.*"},
+{"s": 137.2, "e": 151.0, "text": "Last block: E, T, L, N.|*2 words*, 180."},
+{"s": 151.0, "e": 153.6, "text": "*DOT.* +30.|One of the two."},
+{"s": 153.6, "e": 156.6, "text": "*1,170* on my first try.|Back in four figures!"}
+]
