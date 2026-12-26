@@ -27,5 +27,17 @@
     "shareToFeed": true,
     "thumbOffset": 2500,
     "isAiGenerated": true
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "vU-QO00yijo",
+      "url": "https://youtube.com/shorts/vU-QO00yijo",
+      "publishAt": "2026-12-30T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-26T15:23:52.084Z",
+      "thumbnail": "set"
+    }
   }
 }

@@ -30,10 +30,14 @@
   },
   "results": {
     "youtube:Linguist Explains": {
-      "status": "failed",
-      "error": "Could not download https://raw.githubusercontent.com/NagaSelv/gravity-videos/cf2fa28e44e8226a834320582c835ac85df91d19/v04s-polite.mp4: 503",
-      "attempts": 1,
-      "lastTry": "2026-12-26T15:19:31.052Z"
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "xmqORryWPdk",
+      "url": "https://youtube.com/shorts/xmqORryWPdk",
+      "publishAt": "2026-12-29T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-26T15:23:44.877Z",
+      "thumbnail": "set"
     }
   }
 }
