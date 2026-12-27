@@ -30,5 +30,17 @@
     "categoryId": "27",
     "madeForKids": false,
     "privacy": "public"
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "QoMRfi2_ieE",
+      "url": "https://youtube.com/shorts/QoMRfi2_ieE",
+      "publishAt": "2027-01-02T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-27T16:19:08.432Z",
+      "thumbnail": "set"
+    }
   }
 }
