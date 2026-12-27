@@ -28,5 +28,17 @@
     "shareToFeed": true,
     "thumbOffset": 4200,
     "isAiGenerated": true
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "Hryen-T5BtE",
+      "url": "https://youtube.com/shorts/Hryen-T5BtE",
+      "publishAt": "2027-01-08T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-27T16:30:38.179Z",
+      "thumbnail": "set"
+    }
   }
 }
