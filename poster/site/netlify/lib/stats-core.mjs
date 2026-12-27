@@ -44,6 +44,31 @@ export async function loadPosts() {
   return posts.filter(Boolean);
 }
 
+// Same title, ignoring case, punctuation and hashtags.
+export const titleKey = (t) => String(t || "").toLowerCase().replace(/#\S+/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+// A video that was deleted and uploaded again by hand has a new id: find it by its title among the channel's uploads.
+async function findReplacements(channelId, token, wanted, known) {
+  const found = new Map(); // old id → new id
+  let page = "";
+  for (let i = 0; i < 4 && found.size < wanted.size; i++) {
+    const res = await fetch(
+      `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=UU${channelId.slice(2)}${page && `&pageToken=${page}`}`,
+      { headers: { authorization: `Bearer ${token}` } }
+    );
+    const data = await res.json();
+    if (!res.ok) throw new Error(data?.error?.message || `YouTube ${res.status}`);
+    for (const it of data.items || []) {
+      const id = it.snippet?.resourceId?.videoId;
+      if (!id || known.has(id)) continue;
+      for (const [old, key] of wanted) if (key && !found.has(old) && titleKey(it.snippet.title) === key) found.set(old, id);
+    }
+    page = data.nextPageToken || "";
+    if (!page) break;
+  }
+  return found;
+}
+
 async function youtubeStats(posts) {
   // videoId → channel title, grouped by channel so each channel's token reads its own videos.
   const byChannel = new Map();
@@ -95,9 +120,49 @@ async function youtubeStats(posts) {
           }
           for (const id of batch) if (!found.has(id)) out[id] = { state: "deleted" };
         }
+        // Deleted and re-uploaded by hand: carry on with the new video, unless another post file already has it.
+        try {
+          const wanted = new Map();
+          for (const p of posts)
+            for (const [key, r] of Object.entries(p.results || {}))
+              if (key.startsWith("youtube:") && out[r?.videoId]?.state === "deleted" && ids.includes(r.videoId))
+                wanted.set(r.videoId, titleKey([].concat(p.youtube || [])[0]?.title));
+          if (wanted.size) {
+            const swaps = await findReplacements(ch.id, token, wanted, new Set(ids));
+            const fresh = [...new Set(swaps.values())];
+            if (fresh.length) {
+              const res = await fetch(
+                `https://www.googleapis.com/youtube/v3/videos?part=statistics,status,contentDetails&id=${fresh.slice(0, 50).join(",")}`,
+                { headers: { authorization: `Bearer ${token}` } }
+              );
+              const data = await res.json();
+              if (!res.ok) throw new Error(data?.error?.message || `YouTube ${res.status}`);
+              const byId = new Map((data.items || []).map((v) => [v.id, v]));
+              const taken = new Set();
+              for (const [old, id] of swaps) {
+                const v = byId.get(id);
+                if (!v || v.status?.privacyStatus !== "public" || taken.has(id)) continue;
+                taken.add(id);
+                out[old] = {
+                  id,
+                  url: `https://youtube.com/watch?v=${id}`,
+                  replaces: old,
+                  views: +v.statistics?.viewCount || 0,
+                  likes: +v.statistics?.likeCount || 0,
+                  comments: +v.statistics?.commentCount || 0,
+                  state: "public",
+                  durationSec: isoSeconds(v.contentDetails?.duration),
+                };
+              }
+            }
+          }
+        } catch (e) {
+          errors.push(`${name} replaced videos: ${e.message}`);
+        }
         // Watch time comes from the YouTube Analytics API (needs the yt-analytics.readonly permission).
         try {
           const live = ids.filter((id) => out[id] && out[id].state !== "deleted");
+          const slot = new Map(live.map((id) => [out[id].id || id, id])); // current id → id in the post file
           for (let i = 0; i < live.length; i += 50) {
             const batch = live.slice(i, i + 50);
             const qs = new URLSearchParams({
@@ -106,7 +171,7 @@ async function youtubeStats(posts) {
               endDate: new Date().toISOString().slice(0, 10),
               metrics: "views,averageViewDuration,averageViewPercentage",
               dimensions: "video",
-              filters: `video==${batch.join(",")}`,
+              filters: `video==${batch.map((id) => out[id].id || id).join(",")}`,
               maxResults: "200",
             });
             const res = await fetch(`https://youtubeanalytics.googleapis.com/v2/reports?${qs}`, {
@@ -120,9 +185,10 @@ async function youtubeStats(posts) {
               break;
             }
             for (const [vid, , avgDur, avgPct] of rep.rows || []) {
-              if (!out[vid]) continue;
-              out[vid].avgWatch = avgDur;
-              out[vid].watchPct = avgPct;
+              const row = out[slot.get(vid)];
+              if (!row) continue;
+              row.avgWatch = avgDur;
+              row.watchPct = avgPct;
             }
           }
         } catch (e) {
