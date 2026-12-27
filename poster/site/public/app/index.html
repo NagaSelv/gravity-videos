@@ -134,6 +134,7 @@ async function loadChannels() {
         <div class="id">${esc(c.id)}</div>
       </div>
       ${c.needsReconnect ? `<a class="pill bad" href="/auth/youtube/start">Reconnect</a>` : `<span class="pill ok">Connected</span>`}
+      ${c.canEdit ? `<span class="pill ok">Can edit</span>` : ""}
       <button class="link" data-remove="${esc(c.id)}" data-title="${esc(c.title)}">Remove</button>
     </div>`).join("");
 }

@@ -4,7 +4,11 @@ export const SCOPES = [
   "https://www.googleapis.com/auth/youtube.upload",
   "https://www.googleapis.com/auth/youtube.readonly",
   "https://www.googleapis.com/auth/yt-analytics.readonly", // watch time (Stats page)
+  "https://www.googleapis.com/auth/youtube.force-ssl", // edit and delete videos (/api/youtube/edit, /api/youtube/delete)
 ];
+
+// Channels connected before editing was added lack this permission until they are connected again.
+export const canEdit = (ch) => String(ch?.scopes || "").split(/\s+/).includes("https://www.googleapis.com/auth/youtube.force-ssl");
 
 export function siteUrl(req) {
   return process.env.URL || new URL(req.url).origin;

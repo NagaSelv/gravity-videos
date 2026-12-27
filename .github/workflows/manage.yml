@@ -1,0 +1,79 @@
+name: Edit, delete or replace a YouTube video
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options: [edit, delete, replace]
+        default: edit
+      channel:
+        description: "Channel name"
+        required: true
+        default: "Linguist Explains"
+      video_id:
+        description: "YouTube video id"
+        required: true
+      title:
+        description: "Edit: new title (empty = keep)"
+      description:
+        description: "Edit: new description (empty = keep)"
+      tags:
+        description: "Edit: new tags, comma separated (empty = keep)"
+      confirm_title:
+        description: "Delete: the video's exact current title. This can't be undone."
+      new_video:
+        description: "Replace (scheduled videos only): the new file's URL or repo path"
+      new_thumbnail:
+        description: "Replace: new thumbnail's repo path (empty = keep)"
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            posts
+            poster
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run
+        env:
+          POSTER_URL: https://tired-linguist-poster.netlify.app
+          POSTER_API_KEY: ${{ secrets.POSTER_API_KEY }}
+          ACTION: ${{ inputs.action }}
+          CHANNEL: ${{ inputs.channel }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          TITLE: ${{ inputs.title }}
+          DESCRIPTION: ${{ inputs.description }}
+          TAGS: ${{ inputs.tags }}
+          CONFIRM_TITLE: ${{ inputs.confirm_title }}
+          NEW_VIDEO: ${{ inputs.new_video }}
+          NEW_THUMBNAIL: ${{ inputs.new_thumbnail }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node poster/manage.mjs
+      - name: Update the post file
+        if: always()
+        run: |
+          [ -s .poster-changed ] || { echo "Nothing to save."; exit 0; }
+          git config user.name "poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$(cat .poster-changed)"
+          git commit -m "poster: YouTube video changed" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1

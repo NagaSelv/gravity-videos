@@ -1,7 +1,7 @@
 import { json, requireAuth, requireOwnerOrKey } from "../lib/session.mjs";
-import { channelsStore } from "../lib/google.mjs";
+import { channelsStore, canEdit } from "../lib/google.mjs";
 
-const publicView = ({ refreshToken, ...rest }) => rest;
+const publicView = ({ refreshToken, ...rest }) => ({ ...rest, canEdit: canEdit(rest) });
 
 export default async (req) => {
   const store = channelsStore();

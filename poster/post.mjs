@@ -6,6 +6,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
 const POSTS_DIR = "posts";
 const MAX_ATTEMPTS = 3;
@@ -415,7 +416,9 @@ async function main() {
   if (failures) process.exitCode = 1;
 }
 
-main().catch((e) => {
+export { loadVideo, loadThumbnail, hasThumbnail, setThumbnail, uploadToYouTube }; // used by manage.mjs
+
+if (import.meta.url === pathToFileURL(process.argv[1] || "").href) main().catch((e) => {
   console.error(e);
   process.exit(1);
 });
