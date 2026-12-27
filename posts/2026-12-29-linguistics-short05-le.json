@@ -20,7 +20,18 @@
     "privacy": "public"
   },
   "thumbnail": "linguistics/2027-01-03-short05-doc-thumb.jpg",
-  "results": {},
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "STd9pbMBQ_Y",
+      "url": "https://youtube.com/shorts/STd9pbMBQ_Y",
+      "publishAt": "2027-01-03T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-27T15:02:30.011Z",
+      "thumbnail": "set"
+    }
+  },
   "instagram": {
     "account": "@linguistexplains",
     "caption": "What if English made you say how you know? In Turkish, it does: Ahmet geldi (\"Ahmet came\", I saw it) vs Ahmet gelmiş (\"Ahmet came, apparently\"). You can still lie, but then you're lying in the grammar. About a quarter of the world's languages mark how you know; Tuyuca has five ways.\n\nWhat's the juiciest rumour you know, and how do you know it?\n\nSources: WALS ch. 77 (de Haan); Aikhenvald 2004, Evidentiality; Aikhenvald 2023, Studies in Language; Barnes 1984 (via Kroeger, Analyzing Meaning); Wikipedia (Mediative; Tuyuca language).\n\n#linguistics #grammar #turkish #language #evidentiality",
