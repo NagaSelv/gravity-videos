@@ -1,0 +1,23 @@
+[
+{"s": 3.0, "e": 22.4, "text": "First block: B, T, O, E.|*No word possible* yet."},
+{"s": 22.4, "e": 30.4, "text": "N, E, L, S.|*3 words*, 360 points!"},
+{"s": 30.4, "e": 32.8, "text": "*SEE.* +30.|One word, not three."},
+{"s": 32.8, "e": 41.5, "text": "E, N, O, H.|*1 word* to find."},
+{"s": 41.5, "e": 44.4, "text": "*HOT!* +30.|That was the one."},
+{"s": 44.4, "e": 63.0, "text": "H, R, U, L.|*No word possible.* Argh!"},
+{"s": 63.0, "e": 65.2, "text": "*Streak gone.*|Nothing I could do."},
+{"s": 65.2, "e": 71.4, "text": "T, D, E, K.|*2 words*, 120 points."},
+{"s": 71.4, "e": 74.2, "text": "*OLD + BUT!* +120.|*Best possible drop!*"},
+{"s": 74.2, "e": 84.0, "text": "O, I, D, R.|*4 words*! 600 points!"},
+{"s": 84.0, "e": 95.5, "text": "Four words in one drop...|*Where are they?*"},
+{"s": 95.5, "e": 98.2, "text": "*EON.* +30.|That was not 600 points. Ouch."},
+{"s": 98.2, "e": 107.5, "text": "E, T, N, S.|*1 word* to find."},
+{"s": 107.5, "e": 110.4, "text": "*TEE!* Best possible.|*1 more* for the +300 bonus!"},
+{"s": 110.4, "e": 119.4, "text": "E, R, W, T. *1 word.*|It has to be here..."},
+{"s": 119.4, "e": 121.5, "text": "*WED!* +30.|Found it!"},
+{"s": 121.5, "e": 123.4, "text": "*STREAK BONUS +300!*|That's *570.*"},
+{"s": 123.4, "e": 125.4, "text": "T, B, M, E:|*no word possible.*"},
+{"s": 125.4, "e": 132.4, "text": "Last block: R, W, H, O.|*2 words*, 120."},
+{"s": 132.4, "e": 135.3, "text": "*MEW.* +30.|One word, not two."},
+{"s": 135.3, "e": 138.3, "text": "*600* on my first try. But where|were those *4 words*?"}
+]
