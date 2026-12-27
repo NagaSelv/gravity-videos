@@ -1,0 +1,273 @@
+{
+ "raw": "/home/claude/w32/rawc.mp4",
+ "day": 32,
+ "label": "day 32 · wordle #2017",
+ "layout": "split",
+ "crops": [
+  [
+   420,
+   1720
+  ]
+ ],
+ "scale": 1.0,
+ "pad": "0x111111",
+ "sfx": 0,
+ "accent": [
+  83,
+  141,
+  78
+ ],
+ "card": {
+  "name": "wordle",
+  "sub": "#2017",
+  "pill": "spoiler warning · answer at the end"
+ },
+ "coldopen": {
+  "style": "thumb",
+  "dur": 3.0,
+  "pill_at": 1.3,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "ask_y": 590,
+  "sub": [
+   "wordle #2017. three guesses in."
+  ],
+  "ask": "comment your guess. answer at the end.",
+  "rewind": {
+   "dur": 0.6,
+   "from": 35.0,
+   "to": 0.0,
+   "lines": [
+    "rewind.",
+    "how I got here."
+   ],
+   "arrow_fill": [
+    250,
+    245,
+    233
+   ]
+  },
+  "push": 0.06,
+  "push_centre": [
+   540,
+   1200
+  ]
+ },
+ "thumb": {
+  "img": "/home/claude/w32/k35.png",
+  "crops": [
+   [
+    530,
+    1650,
+    780
+   ]
+  ],
+  "pad": "0x111111",
+  "tag": "day 32 · wordle",
+  "words": [
+   "u, i, g: wrong places.",
+   "only one word fits."
+  ],
+  "words_y": 160,
+  "words_size": 76,
+  "pose": "thinking",
+  "pose_t": 0.6,
+  "mascot_size": 220,
+  "mascot_xy": [
+   850,
+   130
+  ],
+  "dim": 0.95
+ },
+ "end_s": 2.0,
+ "end_line": "streak 21 tomorrow?",
+ "pieces": [
+  {
+   "s": 1.3,
+   "e": 4.4,
+   "dur": 2.4,
+   "cap": "wordle #2017. react, again.|(yesterday it was the answer.)",
+   "reacts": [
+    [
+     0.3,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 4.4,
+   "e": 7.6,
+   "dur": 3.0,
+   "cap": "not today.|t green. r, e, a, c out.",
+   "reacts": [
+    [
+     0.4,
+     "unimpressed"
+    ],
+    [
+     1.8,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 8.3,
+   "e": 10.8,
+   "dur": 2.0,
+   "cap": "sound.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 10.8,
+   "e": 14.2,
+   "dur": 3.2,
+   "cap": "u yellow.|s, o, n, d out.",
+   "reacts": [
+    [
+     1.4,
+     "hopeful"
+    ]
+   ]
+  },
+  {
+   "s": 14.2,
+   "e": 20.6,
+   "dur": 2.4,
+   "cap": "eight seconds of staring.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 20.6,
+   "e": 23.1,
+   "dur": 2.2,
+   "cap": "might.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 23.1,
+   "e": 26.4,
+   "dur": 3.4,
+   "cap": "i and g, both yellow.|m, h out.",
+   "reacts": [
+    [
+     1.6,
+     "sitting up"
+    ]
+   ]
+  },
+  {
+   "s": 26.4,
+   "e": 30.5,
+   "dur": 3.6,
+   "cap": "your guess?|u, i, g, then a t at the end.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "s": 30.5,
+   "e": 40.5,
+   "dur": 3.0,
+   "cap": "eighteen seconds in total.|nothing typed.",
+   "reacts": [
+    [
+     0.3,
+     "thinking"
+    ],
+    [
+     1.7,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 40.5,
+   "e": 42.4,
+   "dur": 1.9,
+   "cap": "last chance to guess.",
+   "reacts": [
+    [
+     0.2,
+     "sweating"
+    ]
+   ]
+  },
+  {
+   "s": 42.4,
+   "e": 44.5,
+   "dur": 2.2,
+   "cap": "guilt.",
+   "reacts": [
+    [
+     0.2,
+     "focused"
+    ]
+   ]
+  },
+  {
+   "s": 44.5,
+   "e": 48.8,
+   "dur": 4.2,
+   "cap": "in four. splendid,|says the game.",
+   "reacts": [
+    [
+     1.8,
+     "jumping"
+    ]
+   ]
+  },
+  {
+   "s": 49.5,
+   "e": 52.2,
+   "dur": 3.6,
+   "cap": "twenty in a row.|a new best.",
+   "reacts": [
+    [
+     0.3,
+     "jumping"
+    ],
+    [
+     2.4,
+     "yawn"
+    ]
+   ],
+   "crops": [
+    [
+     360,
+     1660
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dur": 6.0,
+   "big": [
+    "guilt: the u is silent.",
+    "it keeps the g hard."
+   ],
+   "small": [
+    "old english: gylt. no u needed yet.",
+    "same trick in guess, guest, guild."
+   ]
+  }
+ ]
+}
