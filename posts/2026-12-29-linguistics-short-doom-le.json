@@ -27,5 +27,17 @@
     "shareToFeed": true,
     "thumbOffset": 2200,
     "isAiGenerated": true
+  },
+  "results": {
+    "youtube:Linguist Explains": {
+      "status": "scheduled",
+      "channel": "Linguist Explains",
+      "videoId": "Acp-oKizQWU",
+      "url": "https://youtube.com/shorts/Acp-oKizQWU",
+      "publishAt": "2026-12-29T10:00:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-28T18:50:03.028Z",
+      "thumbnail": "set"
+    }
   }
 }
