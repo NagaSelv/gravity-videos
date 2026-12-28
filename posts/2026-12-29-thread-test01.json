@@ -22,5 +22,17 @@
     "shareToFeed": true,
     "coverUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/main/tired-linguist/thread_test01_thumb.png",
     "caption": "What word do you see first: CLO_ER?\n\nComment the one you saw first. I make Thread, a free daily word game: liminawordgame.com/thread\n\n#wordgame #wordpuzzle #brainteaser #dailypuzzle"
+  },
+  "results": {
+    "youtube:@thetiredlinguist": {
+      "status": "scheduled",
+      "channel": "The Tired Linguist",
+      "videoId": "x4LSKMAFaLs",
+      "url": "https://youtube.com/shorts/x4LSKMAFaLs",
+      "publishAt": "2026-12-29T00:15:00.000Z",
+      "privacy": "private",
+      "uploadedAt": "2026-12-28T06:10:11.826Z",
+      "thumbnail": "set"
+    }
   }
 }
