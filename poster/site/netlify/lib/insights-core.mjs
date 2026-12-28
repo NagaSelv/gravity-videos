@@ -60,14 +60,19 @@ async function analytics(token, videos, errors) {
     const filters = `video==${v.id}`;
     const [curve, sources] = await Promise.all([
       report(token, { metrics: "audienceWatchRatio", dimensions: "elapsedVideoTimeRatio", filters }).catch((e) => void (curveError ??= e.message)),
-      report(token, { metrics: "views", dimensions: "insightTrafficSourceType", filters }).catch((e) => void (sourceError ??= e.message)),
+      report(token, { metrics: "views,engagedViews", dimensions: "insightTrafficSourceType", filters }).catch((e) => void (sourceError ??= e.message)),
     ]);
     if (curve?.rows?.length) {
       out[v.id].retention = curve.rows;
       out[v.id].at3s = watchingAt(curve.rows, 3, v.durationSec);
       out[v.id].at30s = watchingAt(curve.rows, 30, v.durationSec);
     }
-    if (sources?.rows?.length) out[v.id].sources = Object.fromEntries(sources.rows);
+    if (sources?.rows?.length) {
+      out[v.id].sources = Object.fromEntries(sources.rows.map(([name, views]) => [name, views]));
+      // Studio's "Stayed to watch" isn't in the API; engaged views / views from the Shorts feed is the same idea.
+      const feed = sources.rows.find(([name]) => name === "SHORTS");
+      if (feed?.[1] > 0) out[v.id].feed = { views: feed[1], engaged: feed[2] };
+    }
   });
   if (curveError) errors.push(`YouTube retention: ${curveError}`);
   if (sourceError) errors.push(`YouTube traffic sources: ${sourceError}`);
