@@ -1,5 +1,5 @@
 {
-  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/9b0e469a5a1252bdc0638d302905a730f53d1246/doom-accent.mp4",
+  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/b30666ed02598570237b4b7b8e4f84eea2a50206/doom-accent-v2.mp4",
   "publishAt": "2026-12-29T18:00:00+08:00",
   "youtube": {
     "channel": "Linguist Explains",
@@ -28,16 +28,5 @@
     "thumbOffset": 2200,
     "isAiGenerated": true
   },
-  "results": {
-    "youtube:Linguist Explains": {
-      "status": "scheduled",
-      "channel": "Linguist Explains",
-      "videoId": "Acp-oKizQWU",
-      "url": "https://youtube.com/shorts/Acp-oKizQWU",
-      "publishAt": "2026-12-29T10:00:00.000Z",
-      "privacy": "private",
-      "uploadedAt": "2026-12-28T18:50:03.028Z",
-      "thumbnail": "set"
-    }
-  }
+  "results": {}
 }
