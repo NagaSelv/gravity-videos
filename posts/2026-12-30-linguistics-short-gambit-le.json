@@ -1,5 +1,5 @@
 {
-  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/3f099e037b11bc98a5caf26a7d799d7de5050732/gambit-accent.mp4",
+  "videoUrl": "https://raw.githubusercontent.com/NagaSelv/gravity-videos/106c6121058d57901c51d4bb8354e23b438e5317/gambit-accent-v3.mp4",
   "publishAt": "2026-12-30T18:00:00+08:00",
   "youtube": {
     "channel": "Linguist Explains",
@@ -20,24 +20,12 @@
     "madeForKids": false,
     "privacy": "public"
   },
-  "thumbnail": "linguistics/2026-12-30-short-gambit-thumb.jpg",
+  "thumbnail": "linguistics/2026-12-30-short-gambit-v3-thumb.jpg",
   "instagram": {
     "account": "@linguistexplains",
     "caption": "Gambit's accent almost died out. He's Cajun, from Louisiana, and there was a time when being Cajun was looked down on and \"dat\" was turning into \"that\". Researchers expected it to keep fading. But by the nineties, being Cajun was something to be proud of, and \"dat\" was how young Cajuns showed it. Gambit first appeared in the comics in 1990, as a young man, so that's his generation.\n\nSo listen again. Does he say \"tell you that\", or \"tell you dat\"?\n\nSources: Dubois & Horvath 1998, Language Variation and Change (St. Landry Parish, Louisiana); US Census Bureau (map). Clip: Avengers: Doomsday official clip.\n\nNarration, music and illustrations: AI-generated.\n\n#gambit #linguistics #accents #cajun #louisiana",
     "shareToFeed": true,
     "thumbOffset": 1200,
     "isAiGenerated": true
-  },
-  "results": {
-    "youtube:Linguist Explains": {
-      "status": "scheduled",
-      "channel": "Linguist Explains",
-      "videoId": "ZMqcpdNCSGc",
-      "url": "https://youtube.com/shorts/ZMqcpdNCSGc",
-      "publishAt": "2026-12-30T10:00:00.000Z",
-      "privacy": "private",
-      "uploadedAt": "2026-12-29T15:16:53.485Z",
-      "thumbnail": "set"
-    }
   }
 }
