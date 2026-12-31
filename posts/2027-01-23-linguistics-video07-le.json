@@ -1,0 +1,35 @@
+{
+  "videoParts": [
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/7f8800fa33256e0df204dd0ab976ab8124bb110d/video07-1440p.mp4.part00",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/7f8800fa33256e0df204dd0ab976ab8124bb110d/video07-1440p.mp4.part01",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/7f8800fa33256e0df204dd0ab976ab8124bb110d/video07-1440p.mp4.part02",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/7f8800fa33256e0df204dd0ab976ab8124bb110d/video07-1440p.mp4.part03",
+    "https://raw.githubusercontent.com/NagaSelv/gravity-videos/7f8800fa33256e0df204dd0ab976ab8124bb110d/video07-1440p.mp4.part04"
+  ],
+  "thumbnail": "linguistics/2027-01-23-video07-thumb.jpg",
+  "publishAt": "2027-01-23T18:00:00+08:00",
+  "youtube": {
+    "channel": "Linguist Explains",
+    "title": "The Words That Look Related Are Lying to You",
+    "description": "English \"have\" and Latin \"habere\" mean the same thing and look like the same word. They're not related. But \"have\" does have a real relative in Latin, and it looks nothing like it.\n\nIn this video we take four pairs of words that only look like family, and for each one we go and find the real relative. It ends in Armenian, with a word that looks like nothing you know and is related to one you use every day.\n\nWatch next: how Mbabaram, an Aboriginal language, ended up with the word \"dog\"\nhttps://www.youtube.com/watch?v=XKXFaxlGXL0\n\nChapters\n0:00 They look related. They're not.\n1:04 Have and habere\n2:40 Day and dies\n4:08 Theos and deus\n5:15 Island and isle\n6:22 The language in the wrong family\n7:32 Erku\n8:30 How to spot a fake\n\nSources\n• Online Etymology Dictionary (have, habit, capture, hundred, day, ten, two, Tuesday, enthusiasm, fanatic, island, isle, menu, restaurant).\n• Wiktionary (capio, cornu, canis, día, deus, fanum, island, erku).\n• Grimm's law, on the sound changes behind horn, hundred, hound, two and ten.\n• University of Texas Linguistics Research Center: Indo-European Lexicon.\n• Hübschmann, H. (1875). On the position of Armenian in the sphere of the Indo-European languages. English translation, University of Texas Linguistics Research Center.\n• Matasović, R. (2020). A Grammatical Sketch of Classical Armenian.\n• Dixon, R. M. W. Searching for Aboriginal Languages: Memoirs of a Field Worker. (Albert Bennett and Mbabaram.)\n\nThe origin of \"day\" and the steps from \"dw\" to Armenian \"erk\" are still debated. The family tree is simplified. Map data: Terrain Tiles (Mapzen/AWS). The people in the pictures are illustrations, not likenesses, and the museum is invented.\n\nNarration and music are AI-generated (ElevenLabs), and some illustrations were made with AI image tools. Script researched and fact-checked by a linguist.\n\nWhich two words were you sure were related? Tell me in the comments.\n\n#linguistics #etymology #language",
+    "tags": [
+      "linguistics",
+      "language",
+      "languages",
+      "etymology",
+      "false cognates",
+      "cognates",
+      "word origins",
+      "Latin",
+      "Armenian",
+      "Indo-European",
+      "Grimm's law",
+      "sound change",
+      "historical linguistics",
+      "Linguist Explains"
+    ],
+    "categoryId": "27",
+    "madeForKids": false,
+    "privacy": "public"
+  }
+}
